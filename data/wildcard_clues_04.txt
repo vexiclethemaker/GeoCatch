@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 4 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+31. Cameroon (cm)
+- Variant 1:
+  - 60s-30s: Often called "Africa in miniature" because its terrain spans deserts, highlands, rainforests, and beaches.
+  - 30s-15s: Features an active volcanic peak rising directly from the Gulf of Guinea to over 4,000 meters.
+  - <=15s: Central-West African nation bordering Nigeria, Chad, CAR, Equatorial Guinea, Gabon, and Republic of the Congo.
+- Variant 2:
+  - 60s-30s: Hosts a rare crater lake known for a deadly 1986 carbon-dioxide gas release event.
+  - 30s-15s: Produces prolific football talent and is famous for brightly patterned *ndop* indigo textiles.
+  - <=15s: Home to Lake Nyos and the Bamenda Highlands, just east of Nigeria.
+- Variant 3:
+  - 60s-30s: Its flag is a green-red-yellow vertical tricolor with a single golden star in the center band.
+  - 30s-15s: Contains basalt columns, savanna reserves, and cocoa-growing southern forests.
+  - <=15s: Gulf of Guinea nation sitting just southeast of Nigeria.
+
+32. Canada (ca)
+- Variant 1:
+  - 60s-30s: Contains more lakes than the rest of the world combined and the longest coastline of any country.
+  - 30s-15s: Known for maple syrup harvests, hockey rinks, and a red 11-pointed leaf emblem.
+  - <=15s: Second-largest country on Earth, occupying most of northern North America.
+- Variant 2:
+  - 60s-30s: Hosts the world's highest tides inside a funnel-shaped bay where ocean water surges twice daily.
+  - 30s-15s: Stretches across six time zones from the Pacific to the Atlantic and Arctic oceans.
+  - <=15s: Borders the United States to the south and west (Alaska), featuring the Bay of Fundy.
+- Variant 3:
+  - 60s-30s: Home to a massive boreal shield of ancient granite rock and turquoise glacial mountain lakes.
+  - 30s-15s: Its national parks protect grizzlies, moose, polar bears, and hundreds of kilometers of wilderness trails.
+  - <=15s: Famous for the Rocky Mountains, Niagara Falls (shared), and Arctic islands.
+
+33. Central African Republic (cf)
+- Variant 1:
+  - 60s-30s: Sits almost dead-center on the African continent, completely landlocked with no ocean access.
+  - 30s-15s: Contains a biodiverse rainforest reserve known for forest elephants, lowland gorillas, and bongo antelopes.
+  - <=15s: Landlocked Central African nation bordering Chad, Sudan, South Sudan, DRC, Republic of the Congo, and Cameroon.
+- Variant 2:
+  - 60s-30s: Its flag mixes blue, white, green, and yellow stripes with a vertical red band and a single star.
+  - 30s-15s: Holds alluvial diamond deposits, timberlands, and savanna plateaus along the Ubangi River basin.
+  - <=15s: Home to Dzanga-Sangha Special Reserve in Central Africa.
+- Variant 3:
+  - 60s-30s: Features massive granite inselberg domes and remote river corridors used for transport.
+  - 30s-15s: One of the least densely populated countries in Africa despite its large geographic footprint.
+  - <=15s: Interior African nation north of the Democratic Republic of the Congo.
+
+34. Chad (td)
+- Variant 1:
+  - 60s-30s: Home to dramatic sandstone arches and canyons carved by wind inside a Saharan desert reserve.
+  - 30s-15s: Contains a shrinking freshwater lake that meets the borders of four different countries.
+  - <=15s: Landlocked North-Central African nation sharing a shrinking lake with Cameroon, Niger, and Nigeria.
+- Variant 2:
+  - 60s-30s: Its flag looks nearly identical to Romania's—a blue, yellow, and red vertical tricolor.
+  - 30s-15s: Transitions from arid desert in the north to grassy Sahelian plains and southern savannas.
+  - <=15s: Borders Libya, Sudan, Central African Republic, Cameroon, Nigeria, and Niger.
+- Variant 3:
+  - 60s-30s: Features the highest peaks of the Sahara in its northern volcanic massif.
+  - 30s-15s: Known for nomadic herding routes, millet staples, and seasonal oasis lakes.
+  - <=15s: Central African country famous for the Ennedi Massif.
+
+35. Chile (cl)
+- Variant 1:
+  - 60s-30s: Stretches over 4,200 kilometers north-to-south while averaging under 180 kilometers wide.
+  - 30s-15s: Contains the driest non-polar desert on Earth alongside subpolar fjords and glaciers.
+  - <=15s: Long, narrow South American nation wedged between the Andes and the Pacific.
+- Variant 2:
+  - 60s-30s: Administers a remote Pacific island famous for nearly 1,000 monumental carved stone heads.
+  - 30s-15s: One of the world's top copper producers and a powerhouse of cool-climate wine valleys.
+  - <=15s: Home to the Atacama Desert and Rapa Nui (Easter Island).
+- Variant 3:
+  - 60s-30s: Sits along a major subduction zone, producing frequent earthquakes and chains of snow-capped volcanoes.
+  - 30s-15s: Features granite towers rising above turquoise lakes in its southern national parks.
+  - <=15s: South American country known for Torres del Paine and Valparaíso hills.
+
+36. China (cn)
+- Variant 1:
+  - 60s-30s: Built a multi-thousand-kilometer defensive fortification system across ridges, deserts, and steppe borders.
+  - 30s-15s: Native habitat of the giant panda and birthplace of gunpowder, paper, and porcelain.
+  - <=15s: East Asian giant with the Yellow and Yangtze rivers.
+- Variant 2:
+  - 60s-30s: Contains a buried army of thousands of life-sized clay soldiers, each with distinct facial details.
+  - 30s-15s: Spans five geographical time zones internally while operating on a single national clock.
+  - <=15s: Home to the Terracotta Army, karst peaks of Guilin, and the Taklamakan Desert.
+- Variant 3:
+  - 60s-30s: Features towering sandstone pillars that inspired floating-mountain fantasy landscapes.
+  - 30s-15s: Operates the world's largest high-speed rail network linking megacities and interior hubs.
+  - <=15s: Most populous East Asian nation bordering 14 countries.
+
+37. Colombia (co)
+- Variant 1:
+  - 60s-30s: The only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea.
+  - 30s-15s: Supplies a massive share of the world's finest emeralds and high-grown washed arabica coffee.
+  - <=15s: Northwestern South American nation bordering Panama, Venezuela, Brazil, Peru, and Ecuador.
+- Variant 2:
+  - 60s-30s: Its name honors Christopher Columbus, and its flag uses a wide yellow band above blue and red.
+  - 30s-15s: Splits the Andes into three dramatic ranges enclosing cloud forests and high-altitude paramos.
+  - <=15s: Known for Cartagena's walled coast, cumbia music, and towering wax palms.
+- Variant 3:
+  - 60s-30s: Ranks near the top globally for bird and orchid biodiversity across Amazonian and Andean zones.
+  - 30s-15s: Features a colorful multi-hued river dubbed a "liquid rainbow" during wet months.
+  - <=15s: South American country famous for Caño Cristales and Cocora Valley.
+
+38. Comoros (km)
+- Variant 1:
+  - 60s-30s: An Indian Ocean island nation featuring a crescent and four stars on a four-stripe flag.
+  - 30s-15s: Ranks among the world's top producers of ylang-ylang flower oil used in luxury perfumes.
+  - <=15s: Volcanic archipelago located between Mozambique and northern Madagascar.
+- Variant 2:
+  - 60s-30s: Dominated by an active shield volcano with one of the widest craters on Earth.
+  - 30s-15s: Known for clove and vanilla farming across steep, fragrant tropical hillsides.
+  - <=15s: Small East African island nation in the Mozambique Channel.
+- Variant 3:
+  - 60s-30s: Its waters have historically been linked to sightings of the "living fossil" coelacanth fish.
+  - 30s-15s: Composed of three main autonomous islands plus coral reefs and beaches.
+  - <=15s: Indian Ocean archipelago just northwest of Mayotte.
+
+39. Congo, Democratic Republic of the (cd)
+- Variant 1:
+  - 60s-30s: Contains the second-largest tropical rainforest on Earth and is home to bonobos and okapis.
+  - 30s-15s: Anchored by a massive river that crosses the equator twice and drops through dramatic rapids.
+  - <=15s: Second-largest country in Africa, bordering nine neighbors in Central Africa.
+- Variant 2:
+  - 60s-30s: Holds vast reserves of cobalt, copper, and coltan essential to modern batteries and electronics.
+  - 30s-15s: Hosts one of the world's largest active lava lakes atop a steep volcanic cone.
+  - <=15s: Central African nation home to Virunga National Park and Mount Nyiragongo.
+- Variant 3:
+  - 60s-30s: Its national flag is sky blue with a diagonal red stripe bordered in yellow and a yellow star.
+  - 30s-15s: Reaches the Atlantic through a coastline only about 40 kilometers long, at the mouth of Africa's deepest river.
+  - <=15s: Large Central African nation sitting south of the Central African Republic and north of Angola.
+
+40. Congo, Republic of the (cg)
+- Variant 1:
+  - 60s-30s: Sits directly across the river from a much larger neighbor sharing almost the same country name.
+  - 30s-15s: Over two-thirds of its territory is blanketed by dense equatorial rainforest and peat swamps.
+  - <=15s: Central African nation on the Atlantic coast between Gabon and DR Congo.
+- Variant 2:
+  - 60s-30s: Features a diagonal green-yellow-red tricolor flag with no stars or emblems.
+  - 30s-15s: Protects lowland gorillas and forest elephants in remote northern sanctuaries.
+  - <=15s: Central African nation lying west of a great river, with Gabon along its western border.
+- Variant 3:
+  - 60s-30s: Relies heavily on offshore oil production alongside timber and river-port trade.
+  - 30s-15s: Straddles the equator and hosts sandy Atlantic beaches near Pointe-Noire.
+  - <=15s: Compact Central African country bordering Cameroon and Angola's Cabinda exclave.

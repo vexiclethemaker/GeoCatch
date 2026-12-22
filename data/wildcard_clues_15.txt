@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 15 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+141. Russia (ru)
+- Variant 1:
+  - 60s-30s: Transcontinental rail corridors crossing eleven time zones.
+  - 30s-15s: Deepest freshwater rift lake and taiga wilderness.
+  - <=15s: Largest country on Earth by land area.
+- Variant 2:
+  - 60s-30s: Onion-domed cathedrals, imperial palaces, and frozen harbors.
+  - 30s-15s: Kamchatka volcano arcs and Bering Strait frontiers.
+  - <=15s: Eurasian federation bordering China, Finland, and Ukraine.
+- Variant 3:
+  - 60s-30s: Plain white, blue, and red horizontal tricolor.
+  - 30s-15s: Black-earth steppes and Arctic permafrost basins.
+  - <=15s: Country spanning Eastern Europe and Northern Asia.
+
+142. Rwanda (rw)
+- Variant 1:
+  - 60s-30s: Steep terraced hills and mountain gorilla cloud forests.
+  - 30s-15s: Clean paved boulevards and monthly community cleanup days.
+  - <=15s: Landlocked Great Lakes nation south of Uganda.
+- Variant 2:
+  - 60s-30s: High-altitude coffee ridges and volcanic crater lakes.
+  - 30s-15s: Rift-valley shoreline shared with the DRC.
+  - <=15s: Compact East African country bordering Burundi and Tanzania.
+- Variant 3:
+  - 60s-30s: Blue, yellow, and green bands with a golden sun.
+  - 30s-15s: Canopy walkways and savanna wildlife parks.
+  - <=15s: Highland republic between Uganda and Burundi.
+
+143. Saint Kitts and Nevis (kn)
+- Variant 1:
+  - 60s-30s: Twin volcanic islands separated by a narrow channel.
+  - 30s-15s: Fortress ruins overlooking Caribbean trade channels.
+  - <=15s: Smallest sovereign state in the Americas.
+- Variant 2:
+  - 60s-30s: Former sugar estates, rainforest ridges, and reef coves.
+  - 30s-15s: Uses the Eastern Caribbean dollar.
+  - <=15s: Dual-island federation northwest of Guadeloupe.
+- Variant 3:
+  - 60s-30s: Diagonal green-and-red bands divided by black with stars.
+  - 30s-15s: Black-sand beaches and dormant crater rims.
+  - <=15s: Lesser Antilles nation south of Sint Maarten.
+
+144. Saint Lucia (lc)
+- Variant 1:
+  - 60s-30s: Twin volcanic spires rising straight from the Caribbean Sea.
+  - 30s-15s: Drive-in volcano mud baths and banana valleys.
+  - <=15s: Windward Island nation south of Martinique.
+- Variant 2:
+  - 60s-30s: Cocoa groves, sulfur springs, and sheltered yacht bays.
+  - 30s-15s: Eastern Caribbean currency zone member.
+  - <=15s: Eastern Caribbean island north of Saint Vincent.
+- Variant 3:
+  - 60s-30s: Cerulean field with a yellow triangle and black arrowhead.
+  - 30s-15s: Rainforest zip-lines and coral reefs.
+  - <=15s: Volcanic island country northwest of Barbados.
+
+145. Saint Vincent and the Grenadines (vc)
+- Variant 1:
+  - 60s-30s: Active stratovolcano paired with a string of yachting cays.
+  - 30s-15s: Turquoise lagoons and black-sand coves.
+  - <=15s: Windward island nation west of Barbados.
+- Variant 2:
+  - 60s-30s: Breadfruit groves, reef sanctuaries, and charter fleets.
+  - 30s-15s: Uses the Eastern Caribbean dollar.
+  - <=15s: Multi-island state between Saint Lucia and Grenada.
+- Variant 3:
+  - 60s-30s: Blue, gold, and green vertical bands with three diamonds.
+  - 30s-15s: Steep forested ridges and coral drop-offs.
+  - <=15s: Eastern Caribbean archipelago in the Lesser Antilles.
+
+146. Samoa (ws)
+- Variant 1:
+  - 60s-30s: Lava-tube swimming holes, blowholes, and fale beach huts.
+  - 30s-15s: Traditional tattooing heritage and rugby passion.
+  - <=15s: Polynesian island nation east of Fiji.
+- Variant 2:
+  - 60s-30s: Waterfall gorges and volcanic ridge trails across two main islands.
+  - 30s-15s: Crossed the International Date Line to skip a day.
+  - <=15s: South Pacific country northeast of Tonga.
+- Variant 3:
+  - 60s-30s: Red field with a navy canton holding five white stars.
+  - 30s-15s: Fringing coral lagoons and coastal villages.
+  - <=15s: Independent Pacific nation centred on Upolu and Savaiʻi.
+
+147. San Marino (sm)
+- Variant 1:
+  - 60s-30s: Three fortress towers perched along a limestone ridge.
+  - 30s-15s: Winding cobblestone lanes and postage-stamp coinage.
+  - <=15s: Oldest surviving sovereign republic, inside Italy.
+- Variant 2:
+  - 60s-30s: Cable-car views across Apennine foothills to the Adriatic.
+  - 30s-15s: Uses the euro without being an EU member.
+  - <=15s: Enclave microstate near Rimini.
+- Variant 3:
+  - 60s-30s: White-over-blue horizontal flag with a fortified crest.
+  - 30s-15s: Medieval walls and cliffside viewpoints.
+  - <=15s: Mountain enclave surrounded by Emilia-Romagna and Marche.
+
+148. Sao Tome and Principe (st)
+- Variant 1:
+  - 60s-30s: Volcanic needle peaks, cocoa estates, and jungle waterfalls.
+  - 30s-15s: Sea-turtle nesting beaches and colonial roças.
+  - <=15s: Gulf of Guinea island nation west of Gabon.
+- Variant 2:
+  - 60s-30s: Equatorial offshore islets and shade-grown coffee slopes.
+  - 30s-15s: Compact two-island republic in Central Africa.
+  - <=15s: Equatorial archipelago south of Nigeria.
+- Variant 3:
+  - 60s-30s: Green-yellow-green stripes with a red triangle and two stars.
+  - 30s-15s: Cloud-draped ridges and calm coves.
+  - <=15s: Two main islands off the west coast of Central Africa.
+
+149. Saudi Arabia (sa)
+- Variant 1:
+  - 60s-30s: Endless red-sand dunes of the Empty Quarter and sandstone tombs.
+  - 30s-15s: Red Sea coral walls and desert highway megaprojects.
+  - <=15s: Largest country on the Arabian Peninsula.
+- Variant 2:
+  - 60s-30s: Mud-brick oasis quarters and falconry heritage.
+  - 30s-15s: Major oil reserves along the eastern Gulf coast.
+  - <=15s: Kingdom bordering Jordan, Iraq, Yemen, and Oman.
+- Variant 3:
+  - 60s-30s: Green field with white script and a horizontal sword.
+  - 30s-15s: High-altitude southwestern escarpments and dry plateaus.
+  - <=15s: Middle Eastern monarchy south of Kuwait.
+
+150. Senegal (sn)
+- Variant 1:
+  - 60s-30s: Pastel coastal facades, fishing pirogues, and baobab groves.
+  - 30s-15s: Pink-tinted salt lagoon and offshore heritage island.
+  - <=15s: Westernmost country on mainland Africa.
+- Variant 2:
+  - 60s-30s: Delta bird sanctuaries and Sahelian thorn scrub.
+  - 30s-15s: Surrounds a river nation on three sides.
+  - <=15s: West African nation wrapping around The Gambia.
+- Variant 3:
+  - 60s-30s: Vertical green, yellow, and red stripes with a green star.
+  - 30s-15s: Atlantic surf breaks and desert rally history.
+  - <=15s: Country south of Mauritania and west of Mali.

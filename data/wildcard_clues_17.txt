@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 17 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+161. Spain (es)
+- Variant 1:
+  - 60s-30s: Sun-baked meseta plateaus, flamenco plazas, and Gothic cathedrals.
+  - 30s-15s: Long-distance pilgrimage trails crossing northern hills.
+  - <=15s: Iberian nation bordering Portugal and France.
+- Variant 2:
+  - 60s-30s: Moorish courtyard palaces, olive groves, and tapas bars.
+  - 30s-15s: Balearic and Canary archipelagos across two seas.
+  - <=15s: Country facing Morocco across a narrow strait.
+- Variant 3:
+  - 60s-30s: Red-yellow-red horizontal bands with a quartered crest.
+  - 30s-15s: High Pyrenees passes and Mediterranean coves.
+  - <=15s: Southwestern European monarchy.
+
+162. Sri Lanka (lk)
+- Variant 1:
+  - 60s-30s: Lion-rock fortress ruins, tea-draped hills, and coastal trains.
+  - 30s-15s: Ancient reservoir tanks and elephant reserves.
+  - <=15s: Teardrop island nation south of India.
+- Variant 2:
+  - 60s-30s: Cinnamon plantations, temple tooth shrines, and surf points.
+  - 30s-15s: Central highlands dropping into palm-lined lagoons.
+  - <=15s: Indian Ocean republic across the Gulf of Mannar from India.
+- Variant 3:
+  - 60s-30s: Maroon lion panel beside green and saffron vertical stripes.
+  - 30s-15s: Monsoon rainforests and coral-rimmed bays.
+  - <=15s: Island country southeast of Tamil Nadu.
+
+163. Sudan (sd)
+- Variant 1:
+  - 60s-30s: Where the Blue and White Niles merge into a single artery.
+  - 30s-15s: Steep-sided desert pyramids and Nubian river bends.
+  - <=15s: Northeast African nation on the Red Sea.
+- Variant 2:
+  - 60s-30s: Gum-arabic acacia belts and arid savanna plains.
+  - 30s-15s: Country bordering Egypt, Chad, Libya, and Eritrea.
+  - <=15s: Nile-basin republic spanning Nubia and the eastern Sahel.
+- Variant 3:
+  - 60s-30s: Red, white, and black stripes with a green hoist triangle.
+  - 30s-15s: Sahara-to-Sahel transition across wide plateaus.
+  - <=15s: Country facing Saudi Arabia across the Red Sea.
+
+164. Suriname (sr)
+- Variant 1:
+  - 60s-30s: Timber-framed canal houses and vast unbroken rainforest.
+  - 30s-15s: Bauxite hills, river rapids, and sea-turtle beaches.
+  - <=15s: Smallest sovereign nation in South America by area.
+- Variant 2:
+  - 60s-30s: Maroon river settlements and interior savanna reserves.
+  - 30s-15s: Guiana Shield country between Guyana and French Guiana.
+  - <=15s: Atlantic nation north of Brazil.
+- Variant 3:
+  - 60s-30s: Green, white, and red horizontal bands with a yellow star.
+  - 30s-15s: Wide estuaries and tropical biodiversity corridors.
+  - <=15s: Northern South American republic.
+
+165. Sweden (se)
+- Variant 1:
+  - 60s-30s: Tens of thousands of islands in Baltic and west-coast archipelagos.
+  - 30s-15s: Boreal forests, elk trails, and fika coffee breaks.
+  - <=15s: Largest Nordic country by area.
+- Variant 2:
+  - 60s-30s: Red wooden cottages, inland lakes, and ice-hotel winters.
+  - 30s-15s: Long border shared with Norway and a northern one with Finland.
+  - <=15s: Scandinavian monarchy across the Oresund from Denmark.
+- Variant 3:
+  - 60s-30s: Blue field with a crossed golden Nordic emblem.
+  - 30s-15s: Iron-ore highlands and coastal industrial ports.
+  - <=15s: Northern European EU member.
+
+166. Switzerland (ch)
+- Variant 1:
+  - 60s-30s: Cogwheel trains, glaciated passes, and cowbells on alpine meadows.
+  - 30s-15s: Precision watchmaking, chocolate guilds, and deep lakes.
+  - <=15s: Landlocked Alpine country in central Europe.
+- Variant 2:
+  - 60s-30s: Tunnel networks piercing granite massifs and cantonal valleys.
+  - 30s-15s: Longstanding neutrality and direct-democracy referendums.
+  - <=15s: Confederation bordering Germany, France, Italy, and Austria.
+- Variant 3:
+  - 60s-30s: Square crimson field with a centered white cross.
+  - 30s-15s: Rhine and Rhone headwaters in high ice fields.
+  - <=15s: Mountain republic north of Lombardy.
+
+167. Syria (sy)
+- Variant 1:
+  - 60s-30s: Colonnaded desert ruins, citadel hills, and covered souks.
+  - 30s-15s: Euphrates river basins and fertile Mediterranean plains.
+  - <=15s: Levantine nation bordering Turkey, Iraq, and Jordan.
+- Variant 2:
+  - 60s-30s: Crusader castles, mosaic courtyards, and ancient trade crossroads.
+  - 30s-15s: Country bordering Lebanon and the Golan heights.
+  - <=15s: Eastern Mediterranean republic north of Israel.
+- Variant 3:
+  - 60s-30s: Green, white, and black bands with three red stars in the center.
+  - 30s-15s: Steppe margins meeting coastal mountain ranges.
+  - <=15s: Middle Eastern state on the Levant coast.
+
+168. Tajikistan (tj)
+- Variant 1:
+  - 60s-30s: High-altitude Pamir highways, yaks, and turquoise mountain lakes.
+  - 30s-15s: Over ninety percent covered by rugged peaks and glaciers.
+  - <=15s: Most mountainous nation in Central Asia.
+- Variant 2:
+  - 60s-30s: Silk-Road valley oases and Soviet-era boulevards.
+  - 30s-15s: Landlocked country bordering Afghanistan and China.
+  - <=15s: Republic south of Kyrgyzstan and east of Uzbekistan.
+- Variant 3:
+  - 60s-30s: Red, white, and green horizontal bands with a gold crown.
+  - 30s-15s: Fast snowmelt rivers feeding cotton lowlands.
+  - <=15s: Central Asian mountain state.
+
+169. Tanzania (tz)
+- Variant 1:
+  - 60s-30s: Snow-capped volcanic peak rising above tropical plains.
+  - 30s-15s: Endless migration savannas and rift-valley crater rims.
+  - <=15s: Largest country in East Africa.
+- Variant 2:
+  - 60s-30s: Spice-scented coral islands and carved wooden doors.
+  - 30s-15s: Shares shorelines with Lakes Victoria, Tanganyika, and Nyasa.
+  - <=15s: Nation bordering Kenya, Uganda, Mozambique, and Zambia.
+- Variant 3:
+  - 60s-30s: Green and blue triangles split by a diagonal black-and-gold band.
+  - 30s-15s: Coastal mangrove deltas and Indian Ocean reefs.
+  - <=15s: United republic south of Kenya.
+
+170. Thailand (th)
+- Variant 1:
+  - 60s-30s: Gilded temple roofs, floating markets, and limestone sea stacks.
+  - 30s-15s: Chao Phraya river ferries and street-food night lanes.
+  - <=15s: Mainland Southeast Asian kingdom never colonized by Europe.
+- Variant 2:
+  - 60s-30s: Northern misty hills, teak forests, and southern island bays.
+  - 30s-15s: Kra Isthmus separating the Andaman Sea from a shallow gulf.
+  - <=15s: Country bordering Myanmar, Laos, Cambodia, and Malaysia.
+- Variant 3:
+  - 60s-30s: Five horizontal stripes in red, white, navy, white, and red.
+  - 30s-15s: Khorat plateau rice plains and coral archipelagos.
+  - <=15s: Southeast Asian monarchy south of Yunnan.

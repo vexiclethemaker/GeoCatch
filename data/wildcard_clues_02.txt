@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 2 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+11. Azerbaijan (az)
+- Variant 1:
+  - 60s-30s: Home to nearly half of all the world's mud volcanoes, some of which erupt flames.
+  - 30s-15s: Known as the "Land of Fire" due to natural gas vents that burn continuously on hillsides.
+  - <=15s: Sits on the western coast of the Caspian Sea in the South Caucasus.
+- Variant 2:
+  - 60s-30s: Features an ancient petroglyph reserve with over 6,000 rock engravings dating back 40,000 years.
+  - 30s-15s: Famous for a distinctive hand-woven carpet tradition and a unique oil-bath spa town.
+  - <=15s: Borders Russia, Georgia, Armenia, and Iran along the Caspian Sea.
+- Variant 3:
+  - 60s-30s: Its modern skyline features three flame-shaped skyscrapers overlooking a curved waterfront bay.
+  - 30s-15s: Holds a landlocked exclave separated from the mainland by neighboring Armenia.
+  - <=15s: Energy-rich Caucasus nation known for Yanar Dag and the Gobustan rock art.
+
+12. Bahamas (bs)
+- Variant 1:
+  - 60s-30s: Contains an underwater cave system with one of the deepest known "blue holes" on Earth.
+  - 30s-15s: An archipelago of roughly 700 islands where wild swimming pigs attract tourists on uninhabited cays.
+  - <=15s: Atlantic island chain located just southeast of Florida.
+- Variant 2:
+  - 60s-30s: Hosts a vibrant annual street parade filled with goatskin drums, cowbells, and feathered costumes called Junkanoo.
+  - 30s-15s: Its crystal-clear shallows are home to vast pink-sand beaches and coral reefs.
+  - <=15s: Known for Exuma Cays, Dean's Blue Hole, and turquoise waters east of Miami.
+- Variant 3:
+  - 60s-30s: Historically served as a notorious hideout and base for 18th-century pirates.
+  - 30s-15s: Most of its land sits only a few meters above sea level on a limestone platform.
+  - <=15s: Island nation directly north of Cuba in the western Atlantic.
+
+13. Bahrain (bh)
+- Variant 1:
+  - 60s-30s: Was once the center of the ancient Dilmun civilization, famous in antiquity as a pearl-diving hub.
+  - 30s-15s: Linked to its massive desert neighbor by a 25-kilometer causeway over shallow gulf waters.
+  - <=15s: Tiny island nation in the Persian Gulf east of Saudi Arabia.
+- Variant 2:
+  - 60s-30s: Home to a lone 400-year-old mesquite tree thriving in the middle of an arid desert with no visible water source.
+  - 30s-15s: Hosts a major annual nighttime Formula 1 Grand Prix on a desert circuit.
+  - <=15s: Gulf archipelago known for the Tree of Life and pearl-fishing heritage.
+- Variant 3:
+  - 60s-30s: One of the first Gulf states to discover oil in the 1930s, transforming its economy early.
+  - 30s-15s: Its name translates to "Two Seas," referring to freshwater springs bubbling beneath saltwater.
+  - <=15s: Small Middle Eastern island country sitting between Qatar and Saudi Arabia.
+
+14. Bangladesh (bd)
+- Variant 1:
+  - 60s-30s: Contains the world's largest continuous mangrove forest, prowled by swimming tigers.
+  - 30s-15s: Formed by a massive river delta where hundreds of waterways converge before hitting the sea.
+  - <=15s: South Asian nation almost entirely surrounded by India on the Bay of Bengal.
+- Variant 2:
+  - 60s-30s: Features one of the longest uninterrupted natural sandy sea beaches in the world.
+  - 30s-15s: One of the world's largest producers of ready-made garments and jute fiber.
+  - <=15s: Home to the Sundarbans, Cox's Bazar, and Royal Bengal tigers.
+- Variant 3:
+  - 60s-30s: Its flat, low-lying terrain experiences intense annual monsoons and is crisscrossed by colorful cycle rickshaws.
+  - 30s-15s: Has six distinct traditional seasons rather than four, shaped by shifting rains.
+  - <=15s: Densely populated delta country situated east of India.
+
+15. Barbados (bb)
+- Variant 1:
+  - 60s-30s: Considered the birthplace of rum, with a distillery operating here since 1703.
+  - 30s-15s: Formed primarily of uplifted coral limestone rather than volcanic rock, unlike most nearby islands.
+  - <=15s: Easternmost island nation in the Caribbean, sitting out in the Atlantic.
+- Variant 2:
+  - 60s-30s: Its flag features a broken black trident head in the center symbolizing independence.
+  - 30s-15s: Home to a passionate cricket culture and a famous annual harvest festival called Crop Over.
+  - <=15s: Caribbean island famous for coral beaches, rum heritage, and Mount Gay.
+- Variant 3:
+  - 60s-30s: Its eastern coast is pounded by strong Atlantic swells popular with international surfers.
+  - 30s-15s: Contains an active subterranean cave system filled with limestone stalactites and rushing streams.
+  - <=15s: Single-island Caribbean country located northeast of Trinidad and Tobago.
+
+16. Belarus (by)
+- Variant 1:
+  - 60s-30s: Over 40% of its land is covered by forests and vast peat wetlands known as the "lungs of Europe."
+  - 30s-15s: Home to one of the largest surviving herds of wild European bison in an ancient primeval forest.
+  - <=15s: Landlocked Eastern European nation bordering Poland, Ukraine, and Russia.
+- Variant 2:
+  - 60s-30s: Known for its thousands of glacial lakes, medieval brick castles, and a red-and-green flag with a woven pattern.
+  - 30s-15s: Produces a massive share of the world's potash fertilizer and heavy mining dump trucks.
+  - <=15s: Flat European country containing the Białowieża Forest and Mir Castle.
+- Variant 3:
+  - 60s-30s: Its cuisine leans heavily on potatoes—including crispy grated pancakes cooked on skillets.
+  - 30s-15s: Has no mountains, with its highest point barely topping 345 meters above sea level.
+  - <=15s: Eastern European state sitting directly south of Lithuania and Latvia.
+
+17. Belgium (be)
+- Variant 1:
+  - 60s-30s: Has the densest railway network in the world and a highway system bright enough to be spotted from space at night.
+  - 30s-15s: Famous for a small bronze statue of a boy in a fountain that gets dressed in hundreds of rotating costumes.
+  - <=15s: Western European nation known for waffles, chocolate, and comic strips like Tintin.
+- Variant 2:
+  - 60s-30s: Houses the world's diamond-cutting capital, handling a huge share of rough stones globally.
+  - 30s-15s: Renowned for abbey-brewed Trappist beers and double-fried potato strips served in paper cones.
+  - <=15s: Low-lying European country sandwiched between France, the Netherlands, and Germany.
+- Variant 3:
+  - 60s-30s: Home to medieval canal cities, ornate guildhalls, and the inventor of the saxophone.
+  - 30s-15s: Its cycling culture revolves around punishing cobblestone spring classics.
+  - <=15s: Famous for Bruges canals, Ghent, and the Ardennes forest.
+
+18. Belize (bz)
+- Variant 1:
+  - 60s-30s: Features a giant circular marine sinkhole over 300 meters wide visible from space.
+  - 30s-15s: Created the world's first dedicated jaguar preserve deep inside its tropical broadleaf jungle.
+  - <=15s: Central American nation on the Caribbean coast known for the Great Blue Hole.
+- Variant 2:
+  - 60s-30s: Home to towering ancient Maya stone temples hidden beneath thick rainforest canopy.
+  - 30s-15s: Protected by the second-longest barrier reef system on the planet.
+  - <=15s: Sits directly south of Mexico and east of Guatemala along the Caribbean Sea.
+- Variant 3:
+  - 60s-30s: Its national flag is the only one in the world that features human figures prominently on its emblem.
+  - 30s-15s: Nearly half of its land and coastal waters are designated as protected parks or reserves.
+  - <=15s: Small Caribbean-facing Central American country famous for scuba diving and Caracol ruins.
+
+19. Benin (bj)
+- Variant 1:
+  - 60s-30s: Features an entire village built on wooden stilts in the middle of a coastal lagoon, founded to escape raiders centuries ago.
+  - 30s-15s: Considered the historical birthplace of Vodun (Voodoo), celebrated with a major annual national festival every January.
+  - <=15s: Narrow West African nation sitting directly between Togo and Nigeria on the Gulf of Guinea.
+- Variant 2:
+  - 60s-30s: Once home to the powerful Dahomey kingdom, famous for its elite all-female military unit.
+  - 30s-15s: Its northern savanna hosts one of West Africa's best-preserved national parks for elephants and lions.
+  - <=15s: West African country known for Ganvié stilt village and the Pendjari National Park.
+- Variant 3:
+  - 60s-30s: Its coastal history includes the "Door of No Return," a stark monument marking the transatlantic slave trade.
+  - 30s-15s: Keyhole-shaped on a map, widening in the north and tapering down to a short Atlantic shoreline.
+  - <=15s: Small West African nation bordering Nigeria, Niger, Burkina Faso, and Togo.
+
+20. Bhutan (bt)
+- Variant 1:
+  - 60s-30s: Measures national progress through "Gross National Happiness" instead of focusing solely on GDP.
+  - 30s-15s: The world's first carbon-negative country, constitutionally required to keep at least 60% of its land forested.
+  - <=15s: Himalayan kingdom nestled between India and China, known as the Land of the Thunder Dragon.
+- Variant 2:
+  - 60s-30s: Home to a famous 17th-century monastery clinging impossibly to a sheer cliffside 900 meters above a valley floor.
+  - 30s-15s: Has no traffic lights in the entire country—a uniformed officer directs cars with hand signals instead.
+  - <=15s: Mountainous South Asian kingdom famous for the Tiger's Nest monastery (Paro Taktsang).
+- Variant 3:
+  - 60s-30s: Prohibits climbing its highest mountain peaks out of spiritual respect for the spirits believed to dwell there.
+  - 30s-15s: Its national sport is archery, played over much longer distances than standard Olympic rounds.
+  - <=15s: Landlocked Eastern Himalayan nation known for colorful prayer flags and dzong fortresses.

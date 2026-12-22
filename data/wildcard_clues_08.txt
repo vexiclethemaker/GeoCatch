@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 8 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+71. Guinea-Bissau (gw)
+- Variant 1:
+  - 60s-30s: Features a rare archipelago of over 80 islands where saltwater hippopotamuses swim between mangrove beaches.
+  - 30s-15s: Ranks among the world's top exporters of raw cashew nuts, which dominate its rural farmland.
+  - <=15s: Small West African nation sandwiched between Senegal and Guinea.
+- Variant 2:
+  - 60s-30s: Its flag uses pan-African red, yellow, and green blocks with a single black star on the vertical red stripe.
+  - 30s-15s: Low-lying coastal terrain crisscrossed by tidal estuaries, rice paddies, and dense palm groves.
+  - <=15s: Atlantic-facing West African country home to the Bijagós Archipelago.
+- Variant 3:
+  - 60s-30s: Known for vibrant island carnival traditions featuring hand-carved bull and shark masks.
+  - 30s-15s: Its offshore biosphere reserve protects nesting green sea turtles and West African manatees.
+  - <=15s: Compact coastal nation in West Africa, south of Senegal.
+
+72. Guyana (gy)
+- Variant 1:
+  - 60s-30s: Contains the world's largest single-drop waterfall by volume, plunging over 226 meters inside dense rainforest.
+  - 30s-15s: Over 80% of its landmass is untouched tropical jungle, home to giant river otters and harpy eagles.
+  - <=15s: South American nation on the northern Atlantic coast between Venezuela and Suriname.
+- Variant 2:
+  - 60s-30s: Its name derives from an indigenous word meaning "Land of Many Waters."
+  - 30s-15s: Recently experienced one of the fastest economic booms on Earth following massive offshore oil discoveries.
+  - <=15s: Home to Kaieteur Falls and the Essequibo River.
+- Variant 3:
+  - 60s-30s: Its bold green flag features a red triangle pointing right, outlined in black, yellow, and white arrowheads.
+  - 30s-15s: Culturally tied closely to the Caribbean, with a massive passion for cricket and rum production.
+  - <=15s: Northern South American country bordering Brazil to the south.
+
+73. Haiti (ht)
+- Variant 1:
+  - 60s-30s: Became the world's first Black-led republic and the first independent nation in Latin America and the Caribbean in 1804.
+  - 30s-15s: Crowns a steep mountaintop peak with a massive 19th-century stone fortress, the largest in the Americas.
+  - <=15s: Caribbean nation occupying the western third of the island of Hispaniola.
+- Variant 2:
+  - 60s-30s: Its name originates from an indigenous Taíno word meaning "Land of High Mountains."
+  - 30s-15s: Famous for vibrant metal-drum sculpture art, colorful tap-tap buses, and bold folk painting.
+  - <=15s: Home to Citadelle Laferrière, sitting directly west of the Dominican Republic.
+- Variant 3:
+  - 60s-30s: Features dramatic turquoise terraced waterfalls nestled inside lush pine and broadleaf hillsides.
+  - 30s-15s: Its horizontal blue-and-red flag carries a central white panel with a palm tree and stacked cannons.
+  - <=15s: Mountainous Caribbean country located east of Cuba and Jamaica.
+
+74. Honduras (hn)
+- Variant 1:
+  - 60s-30s: One town here experiences a baffling annual weather phenomenon where small fish fall from the sky during heavy storms.
+  - 30s-15s: Contains an ancient Maya archaeological site renowned for intricate high-relief stone stelae and a hieroglyphic stairway.
+  - <=15s: Central American nation bordering Guatemala, El Salvador, and Nicaragua.
+- Variant 2:
+  - 60s-30s: Its northern Caribbean coast includes the Bay Islands, a premier destination for swimming with whale sharks.
+  - 30s-15s: Protects a vast untouched rainforest biosphere home to scarlet macaws—its national bird.
+  - <=15s: Known for Copán ruins, Roatán diving reefs, and the Mosquito Coast.
+- Variant 3:
+  - 60s-30s: Its flag displays two turquoise-blue horizontal bands framing a white stripe with five arranged stars.
+  - 30s-15s: Has coastlines on both the Caribbean Sea and a brief stretch of the Pacific Gulf of Fonseca.
+  - <=15s: Mountainous Central American country east of Guatemala.
+
+75. Hungary (hu)
+- Variant 1:
+  - 60s-30s: Birthplace of the Rubik's Cube, the ballpoint pen, and the discovery of vitamin C.
+  - 30s-15s: Sits atop one of the richest geothermal spring networks on Earth, fueling grand historic public bathhouses.
+  - <=15s: Landlocked Central European nation crossed by the Danube River.
+- Variant 2:
+  - 60s-30s: Contains the largest freshwater lake in Central Europe, so big that locals treat it as their seaside.
+  - 30s-15s: Famous for bright red paprika spice, hearty goulash stews, and sweet Tokaji dessert wines.
+  - <=15s: Home to Lake Balaton, the Puszta plains, and thermal baths.
+- Variant 3:
+  - 60s-30s: Its horizontal flag combines red, white, and green bands, representing strength, faithfulness, and hope.
+  - 30s-15s: Borders seven European neighbors, including Austria, Slovakia, Ukraine, Romania, and Serbia.
+  - <=15s: Central European country known for neo-Gothic riverside architecture and Tokaj wine.
+
+76. Iceland (is)
+- Variant 1:
+  - 60s-30s: Was long famous for having no mosquitoes, and generates nearly all of its electricity and heating from geothermal and hydro power.
+  - 30s-15s: Sits directly on top of the Mid-Atlantic Ridge, where the North American and Eurasian plates actively drift apart.
+  - <=15s: North Atlantic Nordic island famous for geysers, glaciers, and black-sand beaches.
+- Variant 2:
+  - 60s-30s: Home to one of the world's oldest surviving parliamentary assembly sites, founded outdoors in a rift valley in 930 AD.
+  - 30s-15s: Known for milky blue geothermal lagoons, puffin colonies, and frequent dramatic volcanic eruptions.
+  - <=15s: Island nation just below the Arctic Circle, home to the Blue Lagoon and Ring Road.
+- Variant 3:
+  - 60s-30s: Most residents still use a patronymic naming system rather than inherited family surnames.
+  - 30s-15s: Features Europe's largest glacier by volume alongside thundering waterfalls and Northern Lights skies.
+  - <=15s: Subarctic volcanic island positioned between Greenland and Norway.
+
+77. India (in)
+- Variant 1:
+  - 60s-30s: Birthplace of chess, the concept of zero, and the decimal numeral system used globally today.
+  - 30s-15s: Contains the wettest inhabited place on Earth, receiving over 11 meters of monsoon rainfall annually.
+  - <=15s: South Asian giant home to the Taj Mahal and the Himalayas.
+- Variant 2:
+  - 60s-30s: Features a massive white marble mausoleum inlaid with semi-precious stones along the Yamuna River.
+  - 30s-15s: Produces more feature films each year than any other nation, driven by sprawling regional cinema industries.
+  - <=15s: Most populous country in the world, forming a vast peninsula on the Indian Ocean.
+- Variant 3:
+  - 60s-30s: Its flag displays saffron, white, and green horizontal bands with a 24-spoke navy blue wheel in the center.
+  - 30s-15s: Known for vast tea estates, spice markets, stepwells, and the sacred Ganges River.
+  - <=15s: Borders Pakistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.
+
+78. Indonesia (id)
+- Variant 1:
+  - 60s-30s: The largest archipelagic country on Earth, spanning over 17,000 islands across three time zones.
+  - 30s-15s: Exclusive natural habitat of the Komodo dragon, the world's largest living lizard species.
+  - <=15s: Southeast Asian island nation home to Bali, Java, and Sumatra.
+- Variant 2:
+  - 60s-30s: Houses the world's largest Buddhist temple monument, built with over two million volcanic stone blocks.
+  - 30s-15s: Sits squarely on the Pacific Ring of Fire, packing more than 120 active volcanoes.
+  - <=15s: Known for Borobudur, orangutans, and terraced emerald rice paddies.
+- Variant 3:
+  - 60s-30s: Its simple red-over-white horizontal bicolor flag shares its colors with Monaco's, though wider in proportion.
+  - 30s-15s: Home to the world's largest flower, Rafflesia arnoldii, and vibrant wax-resist batik textiles.
+  - <=15s: Sprawling island nation positioned between the Indian and Pacific oceans, north of Australia.
+
+79. Iran (ir)
+- Variant 1:
+  - 60s-30s: Historic home to ancient qanat underground irrigation canals and massive windcatcher towers that cool desert homes without electricity.
+  - 30s-15s: Produces around 90% of the world's saffron harvest from purple crocus flowers picked by hand.
+  - <=15s: Middle Eastern nation formerly known internationally as Persia.
+- Variant 2:
+  - 60s-30s: Contains the monumental stone ruins of Persepolis, once the ceremonial center of the Achaemenid Empire.
+  - 30s-15s: Celebrates its spring new year, Nowruz, with symbolic table displays and bonfires.
+  - <=15s: Large country spanning between the Caspian Sea and the Persian Gulf.
+- Variant 3:
+  - 60s-30s: Renowned for intricate hand-knotted carpets, turquoise-tiled mosque domes, and classical poetry traditions.
+  - 30s-15s: Borders seven countries including Iraq, Turkey, Armenia, Azerbaijan, Turkmenistan, Afghanistan, and Pakistan.
+  - <=15s: Home to the Zagros and Alborz mountains and ancient Shiraz heritage.
+
+80. Iraq (iq)
+- Variant 1:
+  - 60s-30s: Encompasses ancient Mesopotamia—the "Cradle of Civilization"—where writing, the wheel, and early legal codes emerged.
+  - 30s-15s: Shaped by two legendary parallel rivers that converge before emptying into the Persian Gulf.
+  - <=15s: Middle Eastern nation crossed by the Tigris and Euphrates rivers.
+- Variant 2:
+  - 60s-30s: Contains vast southern wetlands where indigenous communities build arched reed houses over floating islands.
+  - 30s-15s: Home to the towering stepped mudbrick Ziggurat of Ur and the archaeological site of ancient Babylon.
+  - <=15s: Borders Iran, Turkey, Syria, Jordan, Saudi Arabia, and Kuwait.
+- Variant 3:
+  - 60s-30s: Historically one of the world's foremost producers of date palms alongside massive crude oil reserves.
+  - 30s-15s: Features rugged, snow-capped Kurdish mountains in its northern region contrasting sharply with flat southern plains.
+  - <=15s: West Asian country famous for Mesopotamian heritage and ancient Sumer.

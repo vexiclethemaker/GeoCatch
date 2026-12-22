@@ -1,0 +1,144 @@
+# GeoCatch Wildcard Clues — Batch 9 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+81. Ireland (ie)
+- Variant 1:
+  - 60s-30s: Hosts a June literary festival built around pub crawls and readings.
+  - 30s-15s: Western karst plateau where Arctic and Mediterranean flowers grow.
+  - <=15s: Emerald Isle known for stout, cliffs, and Celtic roots.
+- Variant 2:
+  - 60s-30s: Prehistoric stone monument aligned to winter solstice sunrise.
+  - 30s-15s: Long coastal route past sea stacks and Gaeltacht villages.
+  - <=15s: Green North Atlantic island famed for shamrocks and folk music.
+- Variant 3:
+  - 60s-30s: Displays a golden harp rather than a lion or eagle.
+  - 30s-15s: Beehive stone huts perched on remote Atlantic crags.
+  - <=15s: Island republic whose only land border is with the UK.
+
+82. Israel (il)
+- Variant 1:
+  - 60s-30s: Lowest dry land on Earth beside a hypersaline lake.
+  - 30s-15s: Pioneered drip irrigation and large-scale desalination.
+  - <=15s: Eastern Mediterranean nation by the Dead Sea.
+- Variant 2:
+  - 60s-30s: Flat-topped desert mesa from an ancient Roman siege.
+  - 30s-15s: Bauhaus urban core nicknamed the "White City."
+  - <=15s: Middle Eastern country from the Mediterranean to Aqaba.
+- Variant 3:
+  - 60s-30s: Two blue stripes framing a central hexagram on white.
+  - 30s-15s: Cratered Negev desert and busy coastal boardwalks.
+  - <=15s: Levant nation on the Mediterranean and Red Sea.
+
+83. Italy (it)
+- Variant 1:
+  - 60s-30s: Encloses two independent microstates inside its borders.
+  - 30s-15s: Stratovolcano whose 79 CE eruption buried two towns.
+  - <=15s: Boot-shaped nation known for the Colosseum and pizza.
+- Variant 2:
+  - 60s-30s: Valley of conical whitewashed limestone cottages.
+  - 30s-15s: Birthplace of opera, modern ledgers, and the Renaissance.
+  - <=15s: Peninsula famed for Venice canals, Tuscany, and pasta.
+- Variant 3:
+  - 60s-30s: Limestone range prized for via ferrata climbing routes.
+  - 30s-15s: Leaning bell tower and terraced Cinque Terre cliffs.
+  - <=15s: Green-white-red tricolor bordering France and Austria.
+
+84. Jamaica (jm)
+- Variant 1:
+  - 60s-30s: Only national flag with no red, white, or blue.
+  - 30s-15s: Produced sprinting's first three-peat Olympic 100m champion.
+  - <=15s: Caribbean island known for reggae, coffee, and jerk.
+- Variant 2:
+  - 60s-30s: Cockpit karst hills that sheltered Maroon communities.
+  - 30s-15s: Glowing bioluminescent lagoon at night.
+  - <=15s: Greater Antilles island south of Cuba.
+- Variant 3:
+  - 60s-30s: Pioneered sound-system culture, ska, and dub.
+  - 30s-15s: Dunn's River terraced falls and north-coast bays.
+  - <=15s: Gold, green, and black saltire flag in the Caribbean.
+
+85. Japan (jp)
+- Variant 1:
+  - 60s-30s: Punctual high-speed rail along the Pacific Ring of Fire.
+  - 30s-15s: Nail-free timber joinery and ceremonial tea houses.
+  - <=15s: East Asian archipelago famous for Fuji and sushi.
+- Variant 2:
+  - 60s-30s: Sacred torii gate standing in tidal waters.
+  - 30s-15s: Snow monkeys bathing in steaming hot springs.
+  - <=15s: Four main islands: Honshu, Hokkaido, Kyushu, Shikoku.
+- Variant 3:
+  - 60s-30s: Crimson disc centered on a white field.
+  - 30s-15s: Cherry blossom viewing, neon districts, and ryokans.
+  - <=15s: Pacific island nation called Land of the Rising Sun.
+
+86. Jordan (jo)
+- Variant 1:
+  - 60s-30s: Nabataean city carved into rose-red cliffs past a gorge.
+  - 30s-15s: Mars-like red canyons and rock arches used in sci-fi films.
+  - <=15s: Kingdom bordering Saudi Arabia, Iraq, Syria, and Israel.
+- Variant 2:
+  - 60s-30s: Desert residence with early surviving Umayyad frescoes.
+  - 30s-15s: Single narrow Red Sea port wedged between coasts.
+  - <=15s: Home to Petra, Wadi Rum, and the Dead Sea.
+- Variant 3:
+  - 60s-30s: Pan-Arab tricolor with a red chevron and seven-pointed star.
+  - 30s-15s: Roman colonnades in Jerash and desert castles.
+  - <=15s: Arid Arab nation reaching the Gulf of Aqaba.
+
+87. Kazakhstan (kz)
+- Variant 1:
+  - 60s-30s: World's largest landlocked country by area.
+  - 30s-15s: Spaceport that launched humanity's first crewed orbit.
+  - <=15s: Vast Central Asian nation between Russia and China.
+- Variant 2:
+  - 60s-30s: High steppe where golden eagles hunt on command.
+  - 30s-15s: Huge lake that is fresh in west, brackish in east.
+  - <=15s: Ninth-largest country, spanning steppe and Tien Shan.
+- Variant 3:
+  - 60s-30s: Sky-blue flag with sun, eagle, and vertical border pattern.
+  - 30s-15s: Singing sand dunes and Charyn canyon gorges.
+  - <=15s: Central Asian republic south of Russia.
+
+88. Kenya (ke)
+- Variant 1:
+  - 60s-30s: Rift valley dotted with soda lakes and flamingos.
+  - 30s-15s: Annual wildebeest and zebra savanna migration.
+  - <=15s: East African nation known for safaris and runners.
+- Variant 2:
+  - 60s-30s: Equatorial extinct volcano holding glacial remnants.
+  - 30s-15s: Pioneered mobile-money transfers across East Africa.
+  - <=15s: Indian Ocean nation bordering Somalia, Uganda, and Tanzania.
+- Variant 3:
+  - 60s-30s: Black, red, and green bands with Maasai shield and spears.
+  - 30s-15s: Coral-stone old towns, dhow harbors, and tea highlands.
+  - <=15s: Home to Lake Turkana and the Maasai Mara.
+
+# 89-90 were drafted by Claude: the supplied Batch 9 file ended at 88. Review before launch.
+
+89. Kiribati (ki)
+- Variant 1:
+  - 60s-30s: Only country with land in all four hemispheres.
+  - 30s-15s: Moved the Date Line so all its islands share one calendar day.
+  - <=15s: Central Pacific atoll nation straddling the equator.
+- Variant 2:
+  - 60s-30s: Holds one of the world's largest coral atolls by land area.
+  - 30s-15s: Its Line Islands are among the first places to see each New Year.
+  - <=15s: Low-lying Pacific islands threatened by rising seas.
+- Variant 3:
+  - 60s-30s: Flag shows a frigatebird over a rising sun and ocean waves.
+  - 30s-15s: Phoenix Islands marine reserve is a vast UNESCO ocean site.
+  - <=15s: Scattered nation of the Gilbert, Phoenix, and Line island groups.
+
+90. Kuwait (kw)
+- Variant 1:
+  - 60s-30s: Skyline icon: slender towers bearing blue-green spheres.
+  - 30s-15s: Retreating troops set hundreds of its oil wells ablaze in 1991.
+  - <=15s: Small oil-rich Gulf state between Iraq and Saudi Arabia.
+- Variant 2:
+  - 60s-30s: Desert state with no permanent rivers or natural lakes.
+  - 30s-15s: Its dinar is the world's highest-valued currency unit.
+  - <=15s: Emirate at the northwestern head of the Gulf.
+- Variant 3:
+  - 60s-30s: Pearl-diving heritage is revived with voyages by wooden dhow.
+  - 30s-15s: Failaka Island holds Bronze Age and Hellenistic ruins.
+  - <=15s: Gulf nation whose green, white, and red flag has a black trapezoid.

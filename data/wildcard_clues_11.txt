@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 11 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+101. Madagascar (mg)
+- Variant 1:
+  - 60s-30s: Avenue of towering baobab trees along a dirt track.
+  - 30s-15s: Lemurs and chameleons evolved in long isolation.
+  - <=15s: Huge island nation off southeastern Africa.
+- Variant 2:
+  - 60s-30s: Razor-sharp limestone pinnacles called tsingy.
+  - 30s-15s: World's top producer of natural vanilla pods.
+  - <=15s: Indian Ocean island east of Mozambique.
+- Variant 3:
+  - 60s-30s: Red-earth highlands and spiny southern scrub.
+  - 30s-15s: White hoist band beside red and green stripes.
+  - <=15s: Home of the world's fourth-largest island.
+
+102. Malawi (mw)
+- Variant 1:
+  - 60s-30s: Rift lake packed with hundreds of cichlid species.
+  - 30s-15s: Tea estates on misty Mulanje slopes.
+  - <=15s: Narrow Southern African nation along a great rift lake.
+- Variant 2:
+  - 60s-30s: Nicknamed the Warm Heart of Africa.
+  - 30s-15s: Shire River links its lake to the Zambezi.
+  - <=15s: Landlocked country between Zambia and Mozambique.
+- Variant 3:
+  - 60s-30s: Rising red sun over black, red, and green bands.
+  - 30s-15s: Tobacco and tea highlands along the rift.
+  - <=15s: Long thin country south of Tanzania.
+
+103. Malaysia (my)
+- Variant 1:
+  - 60s-30s: Split across a peninsula and northern Borneo.
+  - 30s-15s: Ancient rainforests, orangutans, and soaring twin towers.
+  - <=15s: Southeast Asian nation on the Strait of Malacca.
+- Variant 2:
+  - 60s-30s: Limestone caves reached by a steep rainbow stair.
+  - 30s-15s: Street-food hawker hubs and tea-covered hills.
+  - <=15s: Country bordering Thailand, Indonesia, and Brunei.
+- Variant 3:
+  - 60s-30s: Red-and-white stripes with a yellow crescent and star.
+  - 30s-15s: Tin, palm oil, and coral dive islands.
+  - <=15s: Federation split between a peninsula and Borneo.
+
+104. Maldives (mv)
+- Variant 1:
+  - 60s-30s: Lowest-lying country on Earth by maximum elevation.
+  - 30s-15s: Coral atolls, overwater bungalows, and manta rays.
+  - <=15s: Indian Ocean island chain southwest of India.
+- Variant 2:
+  - 60s-30s: Bioluminescent shores and seagrass lagoons.
+  - 30s-15s: Seaplane hops between tiny reef islands.
+  - <=15s: Coral-atoll republic in South Asia.
+- Variant 3:
+  - 60s-30s: Green rectangle centered inside a red border with crescent.
+  - 30s-15s: Tuna fishing and ring-shaped reef chains.
+  - <=15s: Tropical archipelago south of Lakshadweep.
+
+105. Mali (ml)
+- Variant 1:
+  - 60s-30s: Mud-brick mosque replastered every spring by locals.
+  - 30s-15s: Ancient manuscript libraries on the desert edge.
+  - <=15s: West African nation along the Niger bend.
+- Variant 2:
+  - 60s-30s: Sandstone escarpment with cliffside Dogon villages.
+  - 30s-15s: Historic gold-and-salt caravan crossroads.
+  - <=15s: Landlocked Sahel country south of Algeria.
+- Variant 3:
+  - 60s-30s: Green, gold, and red vertical tricolor.
+  - 30s-15s: Desert dunes in north, savanna rivers in south.
+  - <=15s: Borders Mauritania, Niger, and Burkina Faso.
+
+106. Malta (mt)
+- Variant 1:
+  - 60s-30s: Prehistoric megalithic temples older than the pyramids.
+  - 30s-15s: Limestone harbours and honey-colored fortifications.
+  - <=15s: Tiny Mediterranean island nation south of Sicily.
+- Variant 2:
+  - 60s-30s: Knights' stronghold with deep natural bays.
+  - 30s-15s: Traditional painted wooden boats called luzzu.
+  - <=15s: EU microstate archipelago in the central Med.
+- Variant 3:
+  - 60s-30s: White-and-red halves with a George Cross canton.
+  - 30s-15s: Cliffside coves and rocky swimming inlets.
+  - <=15s: Island country between Tunisia and Italy.
+
+107. Marshall Islands (mh)
+- Variant 1:
+  - 60s-30s: Nuclear testing lagoons turned into ghost-ship dive sites.
+  - 30s-15s: Low coral atolls scattered across the Pacific.
+  - <=15s: Micronesian nation using the US dollar.
+- Variant 2:
+  - 60s-30s: Traditional stick charts mapped ocean swells.
+  - 30s-15s: Ratak and Ralik parallel atoll chains.
+  - <=15s: Pacific republic north of Nauru and Kiribati.
+- Variant 3:
+  - 60s-30s: Blue field with a diagonal orange-and-white stripe.
+  - 30s-15s: Copra trading and vast pelagic waters.
+  - <=15s: Atoll country in the central-west Pacific.
+
+108. Mauritania (mr)
+- Variant 1:
+  - 60s-30s: Giant bullseye crater in the Sahara seen from orbit.
+  - 30s-15s: One of the world's longest iron-ore freight trains.
+  - <=15s: Mostly desert nation on the northwest African coast.
+- Variant 2:
+  - 60s-30s: Ancient caravan towns beneath shifting dunes.
+  - 30s-15s: Rich Atlantic upwelling fisheries off its shelf.
+  - <=15s: Borders Western Sahara, Algeria, Mali, and Senegal.
+- Variant 3:
+  - 60s-30s: Green field with crescent and star framed by red bands.
+  - 30s-15s: Vast Saharan interior and Banc d'Arguin coast.
+  - <=15s: West-Northwest African republic south of Western Sahara.
+
+109. Mauritius (mu)
+- Variant 1:
+  - 60s-30s: Former home of the extinct dodo bird.
+  - 30s-15s: Seven-colored volcanic dunes and coral lagoons.
+  - <=15s: Mascarene island nation east of Madagascar.
+- Variant 2:
+  - 60s-30s: Sugarcane fields, volcanic craters, and waterfalls.
+  - 30s-15s: Underwater waterfall illusion off its southwest tip.
+  - <=15s: Indian Ocean island republic.
+- Variant 3:
+  - 60s-30s: Red, blue, yellow, and green horizontal stripes.
+  - 30s-15s: Reef-ringed beaches and a rich multicultural heritage.
+  - <=15s: Island country in the southwest Indian Ocean.
+
+110. Mexico (mx)
+- Variant 1:
+  - 60s-30s: Stepped Maya pyramids and sinkhole cenotes.
+  - 30s-15s: Birthplace of chocolate, chilies, and corn tortillas.
+  - <=15s: North American nation south of the United States.
+- Variant 2:
+  - 60s-30s: Monarch butterfly wintering forests in highlands.
+  - 30s-15s: Silver mines, murals, and Pacific surf towns.
+  - <=15s: Country bordering Guatemala and Belize.
+- Variant 3:
+  - 60s-30s: Green, white, and red tricolor with eagle on cactus.
+  - 30s-15s: Baja peninsula, a vast Gulf coast, and Sierra Madre.
+  - <=15s: Populous nation in southern North America.

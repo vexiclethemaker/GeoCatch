@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 6 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+51. Ecuador (ec)
+- Variant 1:
+  - 60s-30s: Its highest volcanic peak is the point on Earth farthest from the planet's center due to the equatorial bulge.
+  - 30s-15s: Administers a volcanic archipelago famous for giant tortoises, marine iguanas, and evolutionary history.
+  - <=15s: South American nation named after the equator, home to the Galápagos Islands.
+- Variant 2:
+  - 60s-30s: Origin of the classic woven "Panama hat," which is traditionally crafted here from toquilla palm straw.
+  - 30s-15s: One of the world's largest exporters of bananas, cut roses, and fine-flavor cacao.
+  - <=15s: Compact Andean country nestled between Colombia and Peru on the Pacific coast.
+- Variant 3:
+  - 60s-30s: Its flag matches Colombia's yellow-blue-red bands but adds a centered coat of arms topped by an Andean condor.
+  - 30s-15s: Adopted the US dollar as its official currency in 2000 while keeping dramatic Amazon and cloud-forest terrain.
+  - <=15s: Home to Cotopaxi volcano, Chimborazo, and the Avenue of the Volcanoes.
+
+52. Egypt (eg)
+- Variant 1:
+  - 60s-30s: Ancient builders here aligned massive limestone tombs with cardinal compass points over 4,500 years ago.
+  - 30s-15s: Nearly its entire population lives along a narrow green fertile ribbon cut through vast arid sand.
+  - <=15s: North African nation famous for the Pyramids of Giza, the Sphinx, and the Nile River.
+- Variant 2:
+  - 60s-30s: Controls a crucial 193-kilometer artificial waterway linking the Mediterranean Sea to the Red Sea.
+  - 30s-15s: Its Red Sea coastline draws divers worldwide to vibrant coral walls and historic shipwrecks.
+  - <=15s: Transcontinental country spanning the Nile valley and the Sinai Peninsula.
+- Variant 3:
+  - 60s-30s: Home to colossal rock-cut temples that were dismantled and moved uphill in the 1960s to avoid flooding.
+  - 30s-15s: Known for papyrus origins, hieroglyphic carvings, and the Valley of the Kings.
+  - <=15s: Borders Libya, Sudan, and Israel/Gaza in northeastern Africa.
+
+53. El Salvador (sv)
+- Variant 1:
+  - 60s-30s: Nicknamed the "Land of Volcanoes," packing over 20 volcanic peaks into a tiny geographic footprint.
+  - 30s-15s: Famous for a thick corn flatbread stuffed with cheese, beans, or pork and topped with pickled cabbage.
+  - <=15s: Smallest and most densely populated country in Central America.
+- Variant 2:
+  - 60s-30s: Features a shimmering volcanic crater lake whose turquoise waters change hue seasonally.
+  - 30s-15s: Became a global headline destination for consistent Pacific right-hand surf breaks.
+  - <=15s: Only Central American nation with no Caribbean coastline, facing solely the Pacific.
+- Variant 3:
+  - 60s-30s: In 2021 it became the first country to adopt Bitcoin as legal tender, a policy it scaled back in 2025.
+  - 30s-15s: Its flag shows two blue horizontal bands framing a white stripe with a triangular coat of arms.
+  - <=15s: Borders Guatemala and Honduras along the Pacific Ocean.
+
+54. Equatorial Guinea (gq)
+- Variant 1:
+  - 60s-30s: Its territory is split between a rectangular mainland region and several volcanic offshore islands.
+  - 30s-15s: Rich in offshore oil reserves, giving it one of the highest nominal GDPs per capita in sub-Saharan Africa.
+  - <=15s: Small Central African nation bordering Cameroon and Gabon on the Gulf of Guinea.
+- Variant 2:
+  - 60s-30s: Features a rare volcanic crater lake and black-sand beaches on its largest northern island, Bioko.
+  - 30s-15s: Its flag combines green, white, and red stripes with a blue triangle and a silk-cotton tree emblem.
+  - <=15s: Central African country tucked between Cameroon and Gabon.
+- Variant 3:
+  - 60s-30s: Protects dense tropical rainforests home to lowland gorillas, forest elephants, and rare primates.
+  - 30s-15s: Includes the remote tiny volcanic island of Annobón sitting south of the equator in the Atlantic.
+  - <=15s: Compact Gulf of Guinea nation named for its proximity to the equator.
+
+55. Eritrea (er)
+- Variant 1:
+  - 60s-30s: Preserves an unusually intact collection of 1930s Italian Art Deco buildings, cinemas, and cafes.
+  - 30s-15s: Features an extreme sunken desert depression with salt flats and hot volcanic springs.
+  - <=15s: Horn of Africa nation lining the western coast of the Red Sea.
+- Variant 2:
+  - 60s-30s: Passionately devoted to competitive road cycling, producing multiple Grand Tour stage winners.
+  - 30s-15s: Controls the Dahlak Archipelago, over 100 arid coral islands known for untouched reefs and pearl diving.
+  - <=15s: Borders Sudan, Ethiopia, and Djibouti along the Red Sea.
+- Variant 3:
+  - 60s-30s: Its flag features a red triangle extending across green and blue sections, holding a golden olive wreath.
+  - 30s-15s: Drops abruptly from cool mountain plateaus down to scorching coastal desert plains.
+  - <=15s: Northeast African country directly north of Ethiopia.
+
+56. Estonia (ee)
+- Variant 1:
+  - 60s-30s: One of the most digitally advanced societies on Earth, pioneering e-residency and online voting nationwide.
+  - 30s-15s: Home to over 2,000 Baltic Sea islands and a remarkably preserved medieval walled merchant core.
+  - <=15s: Northernmost of the three Baltic states, just south of Finland.
+- Variant 2:
+  - 60s-30s: Invented kiiking, a sport in which athletes swing a giant pendulum through a full 360-degree loop.
+  - 30s-15s: Over half of its territory is blanketed by forests, raised peat bogs, and wooden boardwalk trails.
+  - <=15s: Famous for its bold blue-black-white horizontal tricolor flag.
+- Variant 3:
+  - 60s-30s: Birthplace of Skype and home to massive outdoor choral festivals featuring tens of thousands of singers.
+  - 30s-15s: Borders Latvia to the south and Russia to the east along Lake Peipus.
+  - <=15s: Baltic nation connected across the Gulf of Finland by frequent ferries.
+
+57. Eswatini (sz)
+- Variant 1:
+  - 60s-30s: Formerly known globally as Swaziland until officially changing its name in 2018.
+  - 30s-15s: Famous for a dramatic annual royal reed dance ceremony attended by tens of thousands of participants.
+  - <=15s: Tiny landlocked Southern African monarchy bordered by South Africa and Mozambique.
+- Variant 2:
+  - 60s-30s: Features one of the oldest known mines in the world, dating back over 40,000 years for red ochre pigment.
+  - 30s-15s: Its flag displays a traditional Nguni ox-hide shield paired with two spears and colorful feather tassels.
+  - <=15s: Small highland kingdom tucked inside eastern South Africa.
+- Variant 3:
+  - 60s-30s: Home to Sibebe Rock, one of the largest exposed granite pluton domes on Earth.
+  - 30s-15s: Packs mountain reserves, sugar-cane valleys, and white-rhino sanctuaries into a compact footprint.
+  - <=15s: Landlocked monarchy in Southern Africa, west of Mozambique.
+
+58. Ethiopia (et)
+- Variant 1:
+  - 60s-30s: Follows its own unique calendar with 13 months, keeping the year roughly seven to eight years behind the Gregorian count.
+  - 30s-15s: Widely considered the birthplace of coffee, which is still celebrated in elaborate daily roasting ceremonies.
+  - <=15s: Large landlocked Horn of Africa nation home to the Simien Mountains.
+- Variant 2:
+  - 60s-30s: Contains 11 medieval churches carved downward out of solid volcanic rock monoliths.
+  - 30s-15s: Never formally colonized by a European power, preserving its own ancient script and royal heritage.
+  - <=15s: Known for Lalibela rock churches, injera flatbread, and distance runners.
+- Variant 3:
+  - 60s-30s: Home to the Danakil Depression, one of the hottest, lowest, and most volcanically colorful places on Earth.
+  - 30s-15s: The Blue Nile originates here at Lake Tana before flowing north toward Sudan.
+  - <=15s: Borders Eritrea, Djibouti, Somalia, Kenya, South Sudan, and Sudan.
+
+59. Fiji (fj)
+- Variant 1:
+  - 60s-30s: An archipelago of over 330 islands bisected by the 180-degree meridian separating East and West.
+  - 30s-15s: Famous globally for elite rugby sevens dominance, winning multiple Olympic gold medals.
+  - <=15s: South Pacific island nation known for turquoise lagoons and soft coral reefs.
+- Variant 2:
+  - 60s-30s: Traditional welcoming ceremonies center on sharing kava, a mildly sedative drink brewed from pepper-plant roots.
+  - 30s-15s: Its light blue flag carries a Union Jack in the corner and a shield featuring sugarcane, coconut palms, and a dove.
+  - <=15s: Melanesian island country located northeast of New Zealand and east of Vanuatu.
+- Variant 3:
+  - 60s-30s: Known as the "Soft Coral Capital of the World" for vivid underwater dive walls and mangrove coasts.
+  - 30s-15s: Most of its population lives on the two largest volcanic islands, Viti Levu and Vanua Levu.
+  - <=15s: Tropical Pacific nation famous for island resorts and "Bula!" greetings.
+
+60. Finland (fi)
+- Variant 1:
+  - 60s-30s: Has more saunas than cars—roughly three million of them for a population of around 5.5 million.
+  - 30s-15s: Ranks at the very top globally for heavy metal bands per capita and daily coffee consumption.
+  - <=15s: Nordic nation known as the "Land of a Thousand Lakes," east of Sweden.
+- Variant 2:
+  - 60s-30s: Its northern Lapland region hosts herds of reindeer, the Northern Lights, and an iconic Santa Claus village.
+  - 30s-15s: Features over 180,000 lakes and vast subarctic spruce forests covering nearly three-quarters of the land.
+  - <=15s: Home to the blue Nordic cross flag, Nokia heritage, and winter ice swimming.
+- Variant 3:
+  - 60s-30s: Hosts quirky annual world championships including wife-carrying, mobile-phone throwing, and air guitar.
+  - 30s-15s: Borders Sweden, Norway, and Russia along the Baltic Sea and Arctic Circle.
+  - <=15s: Northern European country famous for Moomins and birch-whisk saunas.

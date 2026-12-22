@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 5 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+41. Costa Rica (cr)
+- Variant 1:
+  - 60s-30s: Abolished its standing military in 1948, redirecting that funding into education and conservation.
+  - 30s-15s: Generates nearly all of its electricity from renewable sources like hydro, wind, and geothermal power.
+  - <=15s: Central American nation known for cloud forests, sloths, and "pura vida."
+- Variant 2:
+  - 60s-30s: Over a quarter of its land is protected as national parks and wildlife reserves, hosting huge biodiversity.
+  - 30s-15s: Features perfectly symmetrical active volcanoes surrounded by hot springs and rainforest trails.
+  - <=15s: Borders Nicaragua and Panama, with both Pacific and Caribbean coastlines.
+- Variant 3:
+  - 60s-30s: Home to mysterious pre-Columbian giant stone spheres carved with near-perfect roundness.
+  - 30s-15s: Famous for eco-tourism, surfing breaks, and high-altitude coffee plantations.
+  - <=15s: Known for Arenal Volcano, Monteverde, and Tortuguero sea turtles.
+
+42. Côte d'Ivoire (ci)
+- Variant 1:
+  - 60s-30s: Produces roughly 40% of the world's cocoa beans, forming the backbone of global chocolate supply.
+  - 30s-15s: Houses one of the largest Christian basilicas on Earth, modeled after Rome's St. Peter's.
+  - <=15s: West African coastal nation on the Gulf of Guinea, sitting between Ghana and Liberia.
+- Variant 2:
+  - 60s-30s: Its flag is a vertical orange, white, and green tricolor—the exact mirror image of Ireland's.
+  - 30s-15s: Contains dense western rainforest protecting endangered pygmy hippopotamuses and chimpanzees.
+  - <=15s: Borders Liberia, Guinea, Mali, Burkina Faso, and Ghana.
+- Variant 3:
+  - 60s-30s: Known for a vibrant street-side music genre called coupé-décalé and modern skyscraper lagoon skylines.
+  - 30s-15s: Historically named by European traders after the elephant tusks traded along its shore.
+  - <=15s: Major West African hub famous for Taï National Park and cocoa exports.
+
+43. Croatia (hr)
+- Variant 1:
+  - 60s-30s: Credited as the historical origin of the modern necktie, worn by 17th-century mercenary soldiers.
+  - 30s-15s: Features a tiered system of 16 turquoise lakes linked by cascading waterfalls and wooden boardwalks.
+  - <=15s: Adriatic nation famous for Dubrovnik's walled old town and Plitvice Lakes.
+- Variant 2:
+  - 60s-30s: Its coastline includes over 1,000 islands and islets scattered across clear Mediterranean waters.
+  - 30s-15s: Home to the namesake breed of spotted white-and-black carriage dogs.
+  - <=15s: Crescent-shaped Balkan country bordering Slovenia, Hungary, Serbia, and Bosnia and Herzegovina.
+- Variant 3:
+  - 60s-30s: Contains one of the best-preserved Roman amphitheaters outside Italy along its northern peninsula.
+  - 30s-15s: Its red-and-white checkerboard crest is famously worn on national sports jerseys worldwide.
+  - <=15s: Southeastern European coastal nation known for Split and Dalmatian beaches.
+
+44. Cuba (cu)
+- Variant 1:
+  - 60s-30s: Home to the world's smallest bird—the bee hummingbird—measuring roughly 5 centimeters long.
+  - 30s-15s: Its streets are famous for brightly painted 1950s American classic cars kept running for decades.
+  - <=15s: Largest island in the Caribbean, situated just south of Florida.
+- Variant 2:
+  - 60s-30s: Known for hand-rolled tobacco exports grown inside lush limestone-hill valleys.
+  - 30s-15s: Birthplace of musical styles like son, mambo, and cha-cha-cha.
+  - <=15s: Caribbean nation famous for Viñales Valley, cigars, and Varadero beaches.
+- Variant 3:
+  - 60s-30s: Its flag features alternating blue and white stripes with a white star inside a red triangle.
+  - 30s-15s: Has a historically high literacy rate and a vast network of colonial plazas lined with pastel facades.
+  - <=15s: Long island nation sitting north of Jamaica and west of Haiti.
+
+45. Cyprus (cy)
+- Variant 1:
+  - 60s-30s: Its flag is one of the very few in the world that displays the actual silhouette map of the country.
+  - 30s-15s: Famous for a firm, brined white cheese that holds its shape when grilled or pan-fried.
+  - <=15s: Eastern Mediterranean island nation famous for halloumi and ancient ruins.
+- Variant 2:
+  - 60s-30s: Mythological birthplace of Aphrodite, marked by dramatic sea stacks along its southern coast.
+  - 30s-15s: Contains a forested central mountain range dotted with medieval painted fresco churches.
+  - <=15s: Island country located south of Turkey and west of Syria and Lebanon.
+- Variant 3:
+  - 60s-30s: Has one of the oldest continuously produced named wines in the world, dating back centuries.
+  - 30s-15s: Politically divided since 1974 by a UN-patrolled buffer zone running across the island.
+  - <=15s: Third-largest island in the Mediterranean, east of Greece.
+
+46. Czechia (cz)
+- Variant 1:
+  - 60s-30s: Has the highest per-capita beer consumption in the world and gave its name to the golden pilsner style.
+  - 30s-15s: Home to one of the largest ancient castle complexes on Earth overlooking a river of arched bridges.
+  - <=15s: Landlocked Central European nation that split peacefully from its eastern neighbor in 1993.
+- Variant 2:
+  - 60s-30s: The word "robot" originated here in a 1920 sci-fi stage play written by Karel Čapek.
+  - 30s-15s: Contains a 600-year-old astronomical clock that performs an hourly mechanical figure procession.
+  - <=15s: Borders Germany, Poland, Slovakia, and Austria.
+- Variant 3:
+  - 60s-30s: Renowned for Bohemian cut crystal glassware and fairytale spa towns tucked in wooded valleys.
+  - 30s-15s: Features more than 2,000 castles and châteaux scattered across Bohemia and Moravia.
+  - <=15s: Known for Charles Bridge, Karlovy Vary, and Český Krumlov.
+
+47. Denmark (dk)
+- Variant 1:
+  - 60s-30s: Birthplace of interlocking plastic toy bricks and a cozy cultural concept centered on warmth and comfort.
+  - 30s-15s: Its flat landscape averages just 31 meters above sea level, making cycling a daily national habit.
+  - <=15s: Scandinavian nation sitting on the Jutland Peninsula north of Germany.
+- Variant 2:
+  - 60s-30s: Holds the world's oldest continuously used national flag—a red banner with an off-center white cross.
+  - 30s-15s: Includes a massive Arctic island territory alongside the Faroe Islands in the North Atlantic.
+  - <=15s: Nordic country known for LEGO, hygge, and Hans Christian Andersen.
+- Variant 3:
+  - 60s-30s: Connected to neighboring Sweden by a landmark combination bridge and underwater tunnel.
+  - 30s-15s: A global pioneer in offshore wind turbine energy and minimalist Nordic design.
+  - <=15s: Southernmost Scandinavian country separating the North and Baltic seas.
+
+48. Djibouti (dj)
+- Variant 1:
+  - 60s-30s: Contains a hyper-saline crater lake sitting over 150 meters below sea level—the lowest point in Africa.
+  - 30s-15s: Features surreal limestone chimney spires rising out of steam vents near its southern desert border.
+  - <=15s: Small Horn of Africa nation at the entrance to the Red Sea.
+- Variant 2:
+  - 60s-30s: Guards one of the busiest maritime chokepoints on Earth, where the Red Sea meets the Gulf of Aden.
+  - 30s-15s: Its coastal waters are famous for seasonal whale shark migrations that attract divers.
+  - <=15s: Compact East African country bordering Eritrea, Ethiopia, and Somalia.
+- Variant 3:
+  - 60s-30s: Sits at a rare triple junction where three major tectonic plates are actively pulling apart.
+  - 30s-15s: Hosts several foreign military bases due to its strategic shipping-lane location.
+  - <=15s: Known for Lake Assal and Lake Abbe in the Horn of Africa.
+
+49. Dominica (dm)
+- Variant 1:
+  - 60s-30s: One of only two national flags in the world that incorporates the color purple—featuring a local parrot.
+  - 30s-15s: Contains the second-largest thermally active boiling lake on Earth, hidden inside a volcanic crater.
+  - <=15s: Mountainous Caribbean island nicknamed the "Nature Island."
+- Variant 2:
+  - 60s-30s: Famous for boasting "365 rivers, one for every day of the year," alongside lush cloud forests.
+  - 30s-15s: Hosts a resident population of sperm whales off its steep western drop-off year-round.
+  - <=15s: Lesser Antilles island nation situated between Guadeloupe and Martinique.
+- Variant 3:
+  - 60s-30s: Known for black volcanic sand beaches, hot springs, and long-distance rainforest hiking trails.
+  - 30s-15s: Home to the last remaining indigenous Kalinago territory in the Eastern Caribbean.
+  - <=15s: Small Lesser Antilles nation of steep volcanic peaks and very few sandy beaches.
+
+50. Dominican Republic (do)
+- Variant 1:
+  - 60s-30s: Contains both the highest mountain peak and the lowest elevation point in the entire Caribbean.
+  - 30s-15s: Exclusive source of larimar, a rare sky-blue volcanic gemstone found nowhere else on Earth.
+  - <=15s: Caribbean nation sharing the island of Hispaniola with Haiti.
+- Variant 2:
+  - 60s-30s: Passionate baseball powerhouse that has produced more Major League players per capita than almost anywhere else.
+  - 30s-15s: Birthplace of energetic merengue and romantic bachata music and partner dances.
+  - <=15s: Known for Punta Cana resorts, whale watching in Samaná Bay, and amber fossils.
+- Variant 3:
+  - 60s-30s: Its flag is divided into red and blue quarters by a white cross bearing a coat of arms with a Bible.
+  - 30s-15s: Occupies the eastern two-thirds of a major Greater Antilles island east of Cuba.
+  - <=15s: Famous for Pico Duarte, Lake Enriquillo, and Caribbean beach coastlines.

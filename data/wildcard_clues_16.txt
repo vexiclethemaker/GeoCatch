@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 16 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+151. Serbia (rs)
+- Variant 1:
+  - 60s-30s: Danube river fortresses, wine hills, and gilded monastery domes.
+  - 30s-15s: Basket-ball-mad plazas and café-lined avenues.
+  - <=15s: Landlocked Balkan nation south of Hungary.
+- Variant 2:
+  - 60s-30s: Limestone canyons, ski ridges, and thermal spa towns.
+  - 30s-15s: River-barge nightlife along the Sava and Danube.
+  - <=15s: Country bordering Romania, Bulgaria, and Bosnia.
+- Variant 3:
+  - 60s-30s: Red, blue, and white tricolor with a crowned double eagle.
+  - 30s-15s: Pannonian grain plains in the north.
+  - <=15s: Western Balkan republic north of North Macedonia.
+
+152. Seychelles (sc)
+- Variant 1:
+  - 60s-30s: Giant granite boulders framing turquoise Indian Ocean coves.
+  - 30s-15s: Coco-de-mer palms and giant land tortoises.
+  - <=15s: East African island nation northeast of Madagascar.
+- Variant 2:
+  - 60s-30s: Outer coral atolls, bird sanctuaries, and reef lagoons.
+  - 30s-15s: Compact archipelago off East Africa.
+  - <=15s: Indian Ocean republic east of Kenya.
+- Variant 3:
+  - 60s-30s: Five radiating bands in blue, yellow, red, white, and green.
+  - 30s-15s: Steep jungle peaks dropping into clear bays.
+  - <=15s: Granitic and coralline archipelago in the western Indian Ocean.
+
+153. Sierra Leone (sl)
+- Variant 1:
+  - 60s-30s: Deep natural harbor, rainforest hills, and palm-fringed beaches.
+  - 30s-15s: Alluvial diamond fields and mangrove estuaries.
+  - <=15s: West African nation between Guinea and Liberia.
+- Variant 2:
+  - 60s-30s: Chimpanzee sanctuaries and historic cotton-tree squares.
+  - 30s-15s: Peninsula peaks rising right off the Atlantic coast.
+  - <=15s: Coastal country between Guinea and Liberia on the Atlantic.
+- Variant 3:
+  - 60s-30s: Horizontal green, white, and blue stripes with no emblem.
+  - 30s-15s: Ferry crossings linking peninsular beaches to the mainland.
+  - <=15s: Mano River Union state on the Atlantic.
+
+154. Singapore (sg)
+- Variant 1:
+  - 60s-30s: Supertree groves, rooftop infinity pools, and hawker centers.
+  - 30s-15s: One of the world's busiest container straits and port hubs.
+  - <=15s: Island city-state at the southern tip of the Malay Peninsula.
+- Variant 2:
+  - 60s-30s: Shophouse arcades, botanical gardens, and strict civic rules.
+  - 30s-15s: Causeway and bridge links across a narrow channel.
+  - <=15s: Compact Southeast Asian republic south of Johor.
+- Variant 3:
+  - 60s-30s: Red-over-white flag with a crescent and five stars.
+  - 30s-15s: High-rise transit corridors and offshore terminals.
+  - <=15s: Maritime microstate at the eastern gateway to the Strait of Malacca.
+
+155. Slovakia (sk)
+- Variant 1:
+  - 60s-30s: Jagged High Tatras, wooden churches, and hilltop castles.
+  - 30s-15s: Limestone ice caves and thermal valley resorts.
+  - <=15s: Central European nation formed after Czechoslovakia split.
+- Variant 2:
+  - 60s-30s: Danube riverfront bridges bordering Austria and Hungary.
+  - 30s-15s: Forested Carpathian ridges and ski bowls.
+  - <=15s: Landlocked EU country east of Czechia.
+- Variant 3:
+  - 60s-30s: White-blue-red tricolor with a double-barred cross shield.
+  - 30s-15s: Mining heritage towns and sheep-cheese pastures.
+  - <=15s: Country bordering Poland and Ukraine.
+
+156. Slovenia (si)
+- Variant 1:
+  - 60s-30s: Emerald alpine lake with a church island and castle cliff.
+  - 30s-15s: Karst cave systems, Lipizzaner stables, and wine hills.
+  - <=15s: Alpine-Adriatic nation south of Austria.
+- Variant 2:
+  - 60s-30s: Julian Alps passes, dragon bridges, and short coast.
+  - 30s-15s: First former Yugoslav republic to join the eurozone.
+  - <=15s: Country bordering Italy, Croatia, and Hungary.
+- Variant 3:
+  - 60s-30s: White-blue-red stripes with Triglav's silhouette crest.
+  - 30s-15s: Soča valley rapids and forest-covered plateaus.
+  - <=15s: Central-Southeastern European republic.
+
+157. Solomon Islands (sb)
+- Variant 1:
+  - 60s-30s: WWII jungle ridges, sunken fleets, and lagoon villages.
+  - 30s-15s: Dugout canoes and coral drop-offs across six main islands.
+  - <=15s: Melanesian archipelago east of Papua New Guinea.
+- Variant 2:
+  - 60s-30s: Active arc volcanoes and dense tropical rainforests.
+  - 30s-15s: South Pacific nation northwest of Vanuatu.
+  - <=15s: Island country in the Coral and Solomon seas.
+- Variant 3:
+  - 60s-30s: Blue and green triangles split by gold with five stars.
+  - 30s-15s: Outer atolls and traditional shell-money heritage.
+  - <=15s: Pacific state south of Nauru.
+
+158. Somalia (so)
+- Variant 1:
+  - 60s-30s: Longest coastline on mainland Africa wrapping around the Horn.
+  - 30s-15s: Frankincense hills, camel herds, and monsoon ports.
+  - <=15s: East African nation bordering Ethiopia and Kenya.
+- Variant 2:
+  - 60s-30s: Gulf of Aden shipping lanes and arid coastal plains.
+  - 30s-15s: Pastoral clan traditions and coastal dhows.
+  - <=15s: Horn of Africa country facing Yemen.
+- Variant 3:
+  - 60s-30s: Pale-blue field with a single five-pointed white star.
+  - 30s-15s: Shabelle and Jubba river valleys in the south.
+  - <=15s: Indian Ocean nation east of Ethiopia.
+
+159. South Africa (za)
+- Variant 1:
+  - 60s-30s: Flat-topped coastal mountain, cape vineyards, and safari savannas.
+  - 30s-15s: Two oceans converging near rocky southern headlands.
+  - <=15s: Southernmost nation on mainland Africa.
+- Variant 2:
+  - 60s-30s: Highveld gold mines, canyon overlooks, and penguin colonies.
+  - 30s-15s: Three separate seat-of-government cities.
+  - <=15s: Country completely surrounding Lesotho.
+- Variant 3:
+  - 60s-30s: Six-color Y-shaped flag combining black, gold, green, red, white, and blue.
+  - 30s-15s: Drakensberg escarpment and Kruger bushveld.
+  - <=15s: Republic bordering Namibia, Botswana, Zimbabwe, and Eswatini.
+
+160. South Sudan (ss)
+- Variant 1:
+  - 60s-30s: Vast White Nile wetlands and seasonal floodplains.
+  - 30s-15s: World's youngest sovereign state by independence date.
+  - <=15s: Landlocked East-Central African nation south of Sudan.
+- Variant 2:
+  - 60s-30s: Cattle-herding grasslands and savanna river basins.
+  - 30s-15s: Borders six countries without any sea access.
+  - <=15s: Country bordering Uganda, Kenya, DRC, CAR, and Ethiopia.
+- Variant 3:
+  - 60s-30s: Black, red, and green bands with a blue hoist triangle and gold star.
+  - 30s-15s: Equatorial forests in the south meeting marshlands north.
+  - <=15s: Nile-basin republic in Northeast/East Africa.
