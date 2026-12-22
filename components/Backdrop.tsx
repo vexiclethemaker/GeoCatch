@@ -1,4 +1,5 @@
 'use client';
+import {storageKey} from '@/lib/launch';
 import {useEffect,useRef} from 'react';
 export type Season='winter'|'spring'|'summer'|'autumn';
 const W=480,H=270,GY=180;
@@ -81,7 +82,7 @@ const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const n=winter?160:season==='spring'?60:season==='autumn'?50:0;
 const ps=Array.from({length:n},(_,i)=>({x:hh(i)*W,y:hh(i+99)*H,v:.3+hh(i+7)*.5,ph:hh(i+3)*6}));
 const F=(x:number,y:number,w:number,h:number,col:string)=>{g.fillStyle=col;g.fillRect(x|0,y|0,w,h)};
-let lit=true;try{lit=localStorage.getItem('geocue:v1:lights')!=='off'}catch{}
+let lit=true;try{lit=localStorage.getItem(storageKey('lights'))!=='off'}catch{}
 let scene=build(season,dark,lit);
 // one visitor at a time: each leg is [x0,y0,x1,y1,ms]; a leg that stays put is perching
 let legs:number[][]=[],t1=0,wait=performance.now()+4000;
@@ -99,7 +100,7 @@ const draw=()=>{g.drawImage(scene,0,0)};
 // the UI sits above the canvas, so listen on window and ignore anything over UI
 const hit=(e:MouseEvent)=>{const n=e.target as HTMLElement;if(!n.matches('html,body,main,canvas'))return false;const cv=ref.current!,cw=cv.clientWidth,ch=cv.clientHeight,k=Math.max(cw/W,ch/H),x=(e.clientX-(cw-W*k)*(window.innerWidth<640?.18:.5))/k,y=(e.clientY-(ch-H*k))/k;return x>=60&&x<=147&&y>=154&&y<=238};
 const move=(e:MouseEvent)=>{document.body.style.cursor=hit(e)?'pointer':''};
-const click=(e:MouseEvent)=>{if(!hit(e))return;lit=!lit;try{localStorage.setItem('geocue:v1:lights',lit?'on':'off')}catch{}scene=build(season,dark,lit);if(still)draw()};
+const click=(e:MouseEvent)=>{if(!hit(e))return;lit=!lit;try{localStorage.setItem(storageKey('lights'),lit?'on':'off')}catch{}scene=build(season,dark,lit);if(still)draw()};
 window.addEventListener('mousemove',move);window.addEventListener('click',click);
 let id=0,last=performance.now();
 const tick=(t:number)=>{const dt=Math.max(0,Math.min(50,t-last))/16.7;last=t;draw();

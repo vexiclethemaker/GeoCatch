@@ -1,8 +1,9 @@
 'use client';
+import {storageKey} from '@/lib/launch';
 // First-time practice round + spotlight tutorial (v19.1), played in Daily / Standard mode: 60s clock, 6,000 pts, -100/s, -250 per wrong
 // guess, three 💡 hint buttons (5s apart), three clue cards. Constants come from lib/standardRules.ts, the same file Game.tsx uses.
 //
-// Isolation: never touches geocue:v1:streak, geocue:v1:done:*, geocue:v1:start:*, geocue:v1:run:* or geocue:v1:rush_best. Its ONLY persistence is TUTORIAL_KEY,
+// Isolation: never touches daily streak, done:*, start:*, run:* or rush_best. Its ONLY persistence is TUTORIAL_KEY,
 // written when the tutorial is skipped or the practice round ends. The country is hardcoded (China), so no real round is consumed.
 //
 // Flow: Step 1 clue cards -> Step 2 hint buttons -> Step 3 guess box (clock hard-paused for all three: no interval exists, t0 is unset)
@@ -21,7 +22,7 @@ import {FlipCard,wordSize,STAG,FLIP,card} from './ClueCards';
 import GuessInput from './GuessInput';import type {GuessResult} from './GuessInput';
 import {DUR,START,DRAIN,PEN,CD,HINTS,fmt} from '@/lib/standardRules';
 
-export const TUTORIAL_KEY='geocue:v1:tutorial_done';
+export const TUTORIAL_KEY=storageKey('tutorial_done');
 const C=COUNTRIES.find(c=>c.id==='cn')!;
 type Stage=1|2|3|'live'|'result';
 type Res={solved:boolean;time:number;wrong:number;hints:number;pts:number};

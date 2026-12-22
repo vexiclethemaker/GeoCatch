@@ -1,5 +1,10 @@
-# GeoCue v33.2
+# GeoCue v33.3
 `npm i && npm run dev`. Push to GitHub, import in Vercel (zero config).
+## v33.3: Day 1 launch reset and GeoRush HARD badge
+- Set `NEXT_PUBLIC_LAUNCH_DATE=YYYY-MM-DD` in the production build environment to the planned UTC launch day (default: 2026-12-22). Day 1 begins at 00:00 UTC and future dates increment automatically. Set this once before launch; keep it stable on rebuilds. Before launch, the daily and GeoRush are unavailable.
+- Storage now uses `geocue:launch:<launch-date>:` (with separate development and Vercel preview namespaces). Earlier GeoCatch and GeoCue v33.2 test progress, tutorial flags, streaks, timers, preferences and best scores are ignored without deleting legacy data. Real results persist normally after launch.
+- The Test Run picker and mock Unlimited unlock are local-development only; production Unlimited is labelled Coming soon until a real checkout and entitlement system are wired. The production /dev route returns 404; local QA is retained. Fake histogram and percentile statistics were removed from the recap and shared image; only actual game results are shown.
+- High-contrast HARD badges appear on the GeoRush menu and HUD; its rules, penalties, timer, hints, round selection and scoring are unchanged.
 ## v33.2: GeoCue rebrand and daily result
 - Daily results persist the solve outcome independently of the awarded score. A correct zero-point answer is SOLVED (decay floor), whereas timeouts are MISSED. The recap, menu and shared scorecard show the outcome explicitly. The daily scoring formula, date numbering and deterministic seed salt are unchanged.
 - All client persistence now uses the `geocue:v1:` namespace. Legacy test data is neither copied nor deleted; the new namespace starts fresh (including tutorial, theme, audio, daily history and local mock unlock).

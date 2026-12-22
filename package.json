@@ -1,6 +1,6 @@
 {
-  "name": "geocue-v33.2",
-  "version": "33.2.0",
+  "name": "geocue-v33.3",
+  "version": "33.3.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

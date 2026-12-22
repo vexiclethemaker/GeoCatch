@@ -4,6 +4,7 @@ import {render,screen,fireEvent,act} from '@testing-library/react';
 import GeoRush from '@/components/GeoRush';
 import {COUNTRIES} from '@/data/countries';
 import {rng} from '@/lib/seed';
+import {storageKey} from '@/lib/launch';
 
 // Advance in 500ms slices so React commits between ticks (the clock interval is created by an effect after 'live' renders).
 const wait=(ms:number)=>{for(let left=ms;left>0;left-=500)act(()=>{vi.advanceTimersByTime(Math.min(500,left))})};
@@ -47,4 +48,21 @@ describe('GeoRush on the shared GuessInput',()=>{
     fireEvent.click(screen.getByText('⏭ Skip round'));wait(2400);        // result banner auto-advances to round 2
     expect(screen.getAllByText(/Round 2 \/ 10/).length).toBeGreaterThan(0);wait(2000);
     expect(box().value).toBe('');expect(box().placeholder).toBe('Guess the country…');expect(box().disabled).toBe(false)});
+});
+
+describe('launch high scores',()=>{
+  it('ignores the pre-launch best, then records and retains a genuinely completed run',()=>{
+    localStorage.setItem('geocue:v1:rush_best','{"score":20000}');
+    render(<GeoRush onMenu={()=>{}}/>);
+    expect(screen.getByText('HARD')).toBeTruthy();
+    wait(3000);type(answer);enter();
+    for(let n=2;n<=10;n++){
+      fireEvent.click(screen.getByRole('button',{name:`Round ${n} →`}));
+      fireEvent.click(screen.getByText('⏭ Skip round'));
+    }
+    fireEvent.click(screen.getByText('See recap →'));
+    expect(screen.getByText(/GeoRush recap/)).toBeTruthy();
+    expect(JSON.parse(localStorage.getItem(storageKey('rush_best'))!)).toEqual({score:1900});
+    expect(localStorage.getItem('geocue:v1:rush_best')).toBe('{"score":20000}');
+  });
 });
