@@ -31,7 +31,7 @@ describe('tutorial (Standard mode)',()=>{
     fireEvent.change(box(),{target:{value:'france'}});fireEvent.keyDown(box(),{key:'Enter'});wait(1100);   // wrong: -250, no cooldown in Standard
     fireEvent.change(box(),{target:{value:'china'}});fireEvent.keyDown(box(),{key:'Enter'});
     expect(screen.getByRole('dialog',{name:'Practice result'}).textContent).toMatch(/5,340 pts · 4\.1s · 1 wrong · 0 hints/);
-    expect(localStorage.getItem(TUTORIAL_KEY)).toBe('1');expect(localStorage.length).toBe(1);   // no gc-streak / gc-done-* / gc-run-* / dailyStartTime:* / geocatch_rush_best
+    expect(localStorage.getItem(TUTORIAL_KEY)).toBe('1');expect(localStorage.length).toBe(1);   // no geocue:v1:streak / geocue:v1:done:* / geocue:v1:run:* / geocue:v1:start:* / geocue:v1:rush_best
     click('Start playing →');expect(exit).toHaveBeenCalledTimes(1)});
   it('hints work in Step 4: cost points, unlock in order with a 5s cooldown',()=>{
     render(<Tutorial onExit={()=>{}}/>);toLive();wait(1000);

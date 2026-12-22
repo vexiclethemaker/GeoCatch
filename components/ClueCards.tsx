@@ -14,6 +14,6 @@ export function CardBack(){return <div className="card-back w-full h-full rounde
 <div className="flex flex-col items-center gap-1"><svg viewBox="0 0 120 120" className="w-32 h-32" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><g filter="url(#gc-sketch)">
 <circle cx="60" cy="60" r="42"/><ellipse cx="60" cy="60" rx="17" ry="42"/><ellipse cx="60" cy="60" rx="32" ry="42" opacity=".6"/><path d="M18 60h84"/><path d="M24 40q36 9 72 0M24 80q36-9 72 0" opacity=".7"/>
 <path d="M44 34q6 4 4 10t6 6-2 10-8 4-4-8-6-6 2-10z" strokeWidth="1.6"/><path d="M72 58q8-2 12 4t-2 12-8-2-4-8z" strokeWidth="1.6"/><path d="M96 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" strokeWidth="1.4"/></g></svg>
-<span className="text-sm font-bold tracking-widest uppercase">GeoCatch</span></div></div>}
+<span className="text-sm font-bold tracking-widest uppercase">GeoCue</span></div></div>}
 // Frosted card surface used by the hint row, the practice round and GeoRush.
 export const card='rounded-2xl border border-[#E5E5E0] dark:border-neutral-700 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md shadow-sm overflow-hidden text-neutral-900 dark:text-neutral-100';

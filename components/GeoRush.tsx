@@ -1,6 +1,6 @@
 'use client';
 // GeoRush (v18): 10 rounds x 20s, 20,000 starting score. Self-contained: it never touches standard-mode storage
-// (gc-streak, gc-done-*, dailyStartTime:*, gc-run-*) or Game.tsx state. Its only persistence is `geocatch_rush_best`.
+// (geocue:v1:streak, geocue:v1:done:*, geocue:v1:start:*, geocue:v1:run:*) or Game.tsx state. Its only persistence is `geocue:v1:rush_best`.
 //
 // Structure: <GeoRush> owns the run (10 rounds, results, recap). Each round is a <RushRound key=...> child that owns ALL
 // per-round state (lead-in timeout, flip timeout, 50ms ticker, wrong guesses, input text, arrow-key selection, hints).
@@ -20,7 +20,7 @@ import {ROUNDS,LIMIT,LEAD,START,ROUND_MAX,DRAIN,PEN,COOLDOWN,MIN_SOLVE,OUTLINE_A
 // --- format: constants live in lib/rushRules.ts (shared with the practice round) --------------------------------------
 const FLIP_AT=LEAD-(2*STAG+FLIP);                   // start flipping so the last card lands exactly as the 2s buffer ends
 const NEXT_AUTO=2400;                               // result banner auto-advances (Enter / button skips the wait)
-const BEST_KEY='geocatch_rush_best';
+const BEST_KEY='geocue:v1:rush_best';
 
 type RushRound={c:Country;word:Word;sign:string;seed:number};
 type Outcome='solved'|'timeout'|'skipped';

@@ -1,6 +1,6 @@
 {
-  "name": "geocatch-v33.1",
-  "version": "33.1.0",
+  "name": "geocue-v33.2",
+  "version": "33.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev",

@@ -9,6 +9,7 @@ import HeroGlobe from './HeroGlobe';import type {Season} from './Backdrop';impor
 import {generatePlate} from '@/lib/licensePlateGenerator';
 import {utcDate,hash,rng,dayNumber,lev,wildcardSeed,pickVariant} from '@/lib/seed';
 import {DUR,START,DRAIN,PEN,CD,HINTS,fmt} from '@/lib/standardRules';
+import {resultNote,type DailyResult} from '@/lib/dailyResult';
 const KOFI='https://ko-fi.com/vexthemaker';
 // Card reveal: stagger between cards, flip duration, and the longest we wait for assets before flipping anyway.
 const SAFE=2800;
@@ -24,16 +25,17 @@ const word=p(c.id+'w',c.words),plate=generatePlate(c.id,r);
 const seed=wildcardSeed(c.id,mode,roundIndex),avoid=fresh?lastVariant[c.id]:undefined;if(fresh)lastVariant[c.id]=pickVariant(seed,c.wildcardClues.length,avoid);
 return{c,word,sign:plate.src,signNote:plate.note,signHidden:plate.hidden,seed,avoid}}
 type Round=ReturnType<typeof make>;
+// Keep the v33.1 daily seed salt for reproducibility; it is not display branding.
 function pick(m:Mode){const daily=m==='daily';const r=daily?rng(hash('geocatch-'+utcDate())):Math.random;return make(COUNTRIES[Math.floor(r()*COUNTRIES.length)],r,!daily,m,daily?dayNumber():++roundSeq)}
 // Test Run walks a chosen slice of the active pool: one batch of 10 countries (in file order) or all of them.
 const ALL=COUNTRIES.map(c=>c.id),BATCH=10;
 const BATCHES=Array.from({length:Math.ceil(ALL.length/BATCH)},(_,i)=>{const ids=ALL.slice(i*BATCH,(i+1)*BATCH),nm=(id:string)=>COUNTRIES.find(c=>c.id===id)!.name;
   return {label:`Batch ${i+1} (${i*BATCH+1}–${i*BATCH+ids.length})`,sub:`${nm(ids[0])} → ${nm(ids[ids.length-1])}`,ids}});
 const ago=(n:number)=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
-function readStreak(){try{const s=JSON.parse(localStorage.getItem('gc-streak')||'null');return s&&(s.last===utcDate()||s.last===ago(1))?s.n as number:0}catch{return 0}}
-function bumpStreak(){try{const s=JSON.parse(localStorage.getItem('gc-streak')||'null'),t=utcDate();if(s&&s.last===t)return s.n as number;const n=s&&s.last===ago(1)?s.n+1:1;localStorage.setItem('gc-streak',JSON.stringify({last:t,n}));return n as number}catch{return 0}}
+function readStreak(){try{const s=JSON.parse(localStorage.getItem('geocue:v1:streak')||'null');return s&&(s.last===utcDate()||s.last===ago(1))?s.n as number:0}catch{return 0}}
+function bumpStreak(){try{const s=JSON.parse(localStorage.getItem('geocue:v1:streak')||'null'),t=utcDate();if(s&&s.last===t)return s.n as number;const n=s&&s.last===ago(1)?s.n+1:1;localStorage.setItem('geocue:v1:streak',JSON.stringify({last:t,n}));return n as number}catch{return 0}}
 // Daily run is stored per UTC date so leaving or refreshing can't reset the clock, hints or penalties
-const startKey=(d:string)=>'dailyStartTime:'+d,runKey=(d:string)=>'gc-run-'+d;
+const startKey=(d:string)=>'geocue:v1:start:'+d,runKey=(d:string)=>'geocue:v1:run:'+d;
 function readRun(d:string){try{return JSON.parse(localStorage.getItem(runKey(d))||'null')||{}}catch{return {}}}
 // Simulated histogram; swap for fetch('/api/distribution') backed by Supabase/Upstash
 function dist(c:Country){const r=rng(hash(c.id+utcDate()));return Array.from({length:10},(_,i)=>Math.exp(-Math.pow((i-(6-c.difficulty*4))/2.2,2))*80*(.8+r()*.4))}
@@ -48,12 +50,12 @@ const [zoom,setZoom]=useState('');
 const [pay,setPay]=useState(false);const [tut,setTut]=useState(false);const [streak,setStreak]=useState(0);const [won,setWon]=useState(false);const [locked,setLocked]=useState<string|null>(null);const [msg,setMsg]=useState('');
 const [testSel,setTestSel]=useState(false);const [pool,setPool]=useState<string[]>(ALL);const poolRef=useRef<string[]>(ALL);poolRef.current=pool;const firstBatch=useRef<HTMLButtonElement>(null);
 const [mounted,setMounted]=useState(false);const [rid,setRid]=useState(0);const [faceUp,setFaceUp]=useState(false);const [running,setRunning]=useState(false);const [base,setBase]=useState(0);
-useEffect(()=>{setMounted(true);setLocked(localStorage.getItem('gc-done-'+utcDate()));setStreak(readStreak());if(!localStorage.getItem(TUTORIAL_KEY))setPhase('tutorial');},[]);
+useEffect(()=>{setMounted(true);setLocked(localStorage.getItem('geocue:v1:done:'+utcDate()));setStreak(readStreak());if(!localStorage.getItem(TUTORIAL_KEY))setPhase('tutorial');},[]);
 // The clock only runs once every card is face-up; until then it holds at whatever the daily run had already used.
 const elapsed=running?Math.min(DUR,(now-t0)/1000):Math.min(DUR,base/1000);
 const score=Math.max(0,Math.round(START-DRAIN*elapsed-wrong*PEN-HINTS.slice(0,hints).reduce((a,b)=>a+b,0)));
 const final=useRef(0);const day=useRef('');const gotIt=useRef<HTMLButtonElement>(null);
-function closeTut(){localStorage.setItem('geocatch_has_seen_tutorial','1');setTut(false)}
+function closeTut(){localStorage.setItem('geocue:v1:has_seen_tutorial','1');setTut(false)}
 // Escape closes the how-to-play card; focus moves onto its button so Enter/Space also dismiss it.
 useEffect(()=>{if(!tut)return;gotIt.current?.focus();const onKey=(e:KeyboardEvent)=>{if(e.key==='Escape'){e.preventDefault();closeTut()}};window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)},[tut]);
 // Escape closes the Test Run batch picker; focus lands on its first option so Enter/Space pick it.
@@ -82,10 +84,10 @@ useEffect(()=>{if(mode!=='test')return;const onKey=(e:KeyboardEvent)=>{if(e.key!
 busy.current=true;e.preventDefault();startRef.current('test',(s.ti+1)%poolRef.current.length)};
 window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)},[mode]);
 useEffect(()=>{if(phase==='play'&&elapsed>=DUR)finish(false)});
-function finish(w:boolean){final.current=w?score:0;setWon(w);setPhase('done');if(mode==='daily')localStorage.setItem('gc-done-'+day.current,JSON.stringify({s:final.current}))}
-function menu(){timerOn.current=false;setFaceUp(false);setRunning(false);setLocked(localStorage.getItem('gc-done-'+utcDate()));setZoom('');setMsg('');setPhase('menu')}
-function start(m:'daily'|'unlimited'|'test',idx=0){setMode(m);setTi(idx);if(m==='unlimited'&&localStorage.getItem('gc-unlocked')!=='1'){setPay(true);return}const d=utcDate(),n=Date.now();let bs=0,run:{w?:number;h?:number}={};
-if(m==='daily'){if(localStorage.getItem('gc-done-'+d)){menu();return}day.current=d;const saved=Number(localStorage.getItem(startKey(d)));if(saved>0)bs=Math.max(0,n-Math.min(saved,n));run=readRun(d);setStreak(bumpStreak())}
+function finish(w:boolean){final.current=w?score:0;setWon(w);setPhase('done');if(mode==='daily')localStorage.setItem('geocue:v1:done:'+day.current,JSON.stringify({s:final.current,solved:w} satisfies DailyResult))}
+function menu(){timerOn.current=false;setFaceUp(false);setRunning(false);setLocked(localStorage.getItem('geocue:v1:done:'+utcDate()));setZoom('');setMsg('');setPhase('menu')}
+function start(m:'daily'|'unlimited'|'test',idx=0){setMode(m);setTi(idx);if(m==='unlimited'&&localStorage.getItem('geocue:v1:unlocked')!=='1'){setPay(true);return}const d=utcDate(),n=Date.now();let bs=0,run:{w?:number;h?:number}={};
+if(m==='daily'){if(localStorage.getItem('geocue:v1:done:'+d)){menu();return}day.current=d;const saved=Number(localStorage.getItem(startKey(d)));if(saved>0)bs=Math.max(0,n-Math.min(saved,n));run=readRun(d);setStreak(bumpStreak())}
 // New round: cards go straight back face-down and the clock stays paused until the reveal finishes.
 timerOn.current=false;setRid(x=>x+1);setFaceUp(false);setRunning(false);setBase(bs);
 setRound(m==='test'?make(COUNTRIES.find(c=>c.id===poolRef.current[idx])!,Math.random,true,'test',++roundSeq):pick(m));setWrong(run.w||0);setHints(run.h||0);setLastHint(0);setMsg('');setZoom('');setT0(n);setNow(n);setPhase('play')}
@@ -97,24 +99,24 @@ const cool=Math.max(0,CD-(now-lastHint)/1000);
 function hint(){if(!running||cool>0||hints>=3)return;setHints(hints+1);save(wrong,hints+1);setLastHint(Date.now())}
 const C=round?.c;const sil=useMemo(()=>C?outline(C.num):'',[C]);
 async function share(){if(!C)return;const fs=final.current,d=dist(C),ix=Math.min(9,Math.floor(fs/600));const tot=d.reduce((a,b)=>a+b,0);const top=Math.max(1,100-Math.round((d.slice(0,ix).reduce((a,b)=>a+b,0)+d[ix]/2)/tot*100));
-const url=window.location.origin,t=`GeoCatch #${dayNumber()} 🌍 | ${fs.toLocaleString()} pts | ⏱️ ${fmt(elapsed)} | 💡 ${hints} hint${hints===1?'':'s'}\nPlay: ${url}`;
+const url=window.location.origin,t=`GeoCue #${dayNumber()} 🌍 | ${resultNote({s:fs,solved:won})} | ⏱️ ${fmt(elapsed)} | 💡 ${hints} hint${hints===1?'':'s'}\nPlay: ${url}`;
 const W=900,H=560,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d')!,F='system-ui,sans-serif';
 g.fillStyle='#F4F4F2';g.fillRect(0,0,W,H);g.strokeStyle='#E5E5E0';g.lineWidth=3;g.strokeRect(20,20,W-40,H-40);
-g.fillStyle='#1E1E1E';g.font=`700 42px ${F}`;g.fillText('🌍 GeoCatch',54,92);g.textAlign='right';g.font=`600 34px ${F}`;g.fillText('#'+dayNumber(),W-54,92);g.textAlign='left';
-g.font=`800 130px ${F}`;g.fillText(fs.toLocaleString(),54,250);g.font=`500 28px ${F}`;g.fillStyle='#777';g.fillText('points',54,290);
+g.fillStyle='#1E1E1E';g.font=`700 42px ${F}`;g.fillText('🌍 GeoCue',54,92);g.textAlign='right';g.font=`600 34px ${F}`;g.fillText('#'+dayNumber(),W-54,92);g.textAlign='left';
+g.font=`800 130px ${F}`;g.fillText(fs.toLocaleString(),54,250);g.font=`500 28px ${F}`;g.fillStyle='#777';g.fillText(resultNote({s:fs,solved:won}),54,290);
 g.fillStyle='#1E1E1E';g.fillRect(W-250,190,196,56);g.fillStyle='#fff';g.font=`700 28px ${F}`;g.textAlign='center';g.fillText(`Top ${top}%`,W-152,228);g.textAlign='left';
 g.fillStyle='#E5E5E0';g.fillRect(54,330,W-108,30);g.fillStyle='#1E1E1E';g.fillRect(54,330,(W-108)*fs/START,30);
 g.fillStyle='#1E1E1E';g.font=`600 32px ${F}`;g.fillText(`⏱️ ${fmt(elapsed)}     💡 ${hints} hint${hints===1?'':'s'}     🎯 ${wrong+(won?1:0)} guess${wrong+(won?1:0)===1?'':'es'}`,54,430);
 g.fillStyle='#777';g.font=`500 26px ${F}`;g.fillText(url.replace(/^https?:\/\//,''),54,500);
 const bp=new Promise<Blob>((res,rej)=>cv.toBlob(b=>b?res(b):rej(),'image/png'));
 try{await navigator.clipboard.write([new ClipboardItem({'image/png':bp,'text/plain':new Blob([t],{type:'text/plain'})})]);setMsg('Scorecard image + link copied!')}
-catch{try{await navigator.clipboard.writeText(t)}catch{}try{const b=await bp;const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`geocatch-${dayNumber()}.png`;a.click()}catch{}setMsg('Link + caption copied; scorecard PNG downloaded.')}}
+catch{try{await navigator.clipboard.writeText(t)}catch{}try{const b=await bp;const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`geocue-${dayNumber()}.png`;a.click()}catch{}setMsg('Link + caption copied; scorecard PNG downloaded.')}}
 const card="rounded-2xl border border-[#E5E5E0] dark:border-neutral-700 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md shadow-sm overflow-hidden text-neutral-900 dark:text-neutral-100";
 const cf=card.replace(' backdrop-blur-md','');// backdrop-filter breaks backface-visibility in some browsers
 const Globes=<>
 <div className="fixed top-4 left-4 z-50 flex items-center gap-1 rounded-full border border-neutral-300 dark:border-neutral-600 dark:border-neutral-700 bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm px-2 py-1 shadow-sm text-xs text-neutral-900 dark:text-white">
-{([['winter','❄️','Winter'],['spring','🌸','Spring'],['summer','☀️','Summer'],['autumn','🍂','Autumn']] as [Season,string,string][]).map(([s,e,n])=><button key={s} title={n} onClick={()=>{setSeason(s);localStorage.setItem('geocatch_season',s)}} className={`px-2 py-1 rounded-full ${season===s?'bg-neutral-900 text-white dark:bg-emerald-600 dark:bg-white dark:text-neutral-900':''}`}>{e}<span className="hidden sm:inline"> {n}</span></button>)}
-<span className="w-px h-4 bg-neutral-300 dark:bg-neutral-600"/><button onClick={()=>{const d=!dark;setDark(d);localStorage.setItem('geocatch_theme',d?'dark':'light')}} className="px-2 py-1">{dark?'☀️':'🌙'}<span className="hidden sm:inline"> {dark?'Light':'Dark'}</span></button></div><Volume/>
+{([['winter','❄️','Winter'],['spring','🌸','Spring'],['summer','☀️','Summer'],['autumn','🍂','Autumn']] as [Season,string,string][]).map(([s,e,n])=><button key={s} title={n} onClick={()=>{setSeason(s);localStorage.setItem('geocue:v1:season',s)}} className={`px-2 py-1 rounded-full ${season===s?'bg-neutral-900 text-white dark:bg-emerald-600 dark:bg-white dark:text-neutral-900':''}`}>{e}<span className="hidden sm:inline"> {n}</span></button>)}
+<span className="w-px h-4 bg-neutral-300 dark:bg-neutral-600"/><button onClick={()=>{const d=!dark;setDark(d);localStorage.setItem('geocue:v1:theme',d?'dark':'light')}} className="px-2 py-1">{dark?'☀️':'🌙'}<span className="hidden sm:inline"> {dark?'Light':'Dark'}</span></button></div><Volume/>
 {tut&&<div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-[2px] grid place-items-center p-4"><div role="dialog" aria-modal="true" aria-labelledby="gc-help-title" className={card+' p-6 w-full max-w-sm max-h-[90vh] !overflow-y-auto space-y-3'}><h2 id="gc-help-title" className="text-xl font-bold">How to play</h2>
 <p><b>🎯 Goal:</b> name the country from three clue cards in 60 seconds.</p>
 <p><b>🃏 Wildcard clue:</b> a text clue that gets easier in 3 timed tiers: <b>60s–30s</b> (niche), <b>30s–15s</b> (clearer) and <b>≤15s</b> (the obvious one, marked “Hint +”). Earlier tiers stay on screen.</p>
@@ -130,10 +132,10 @@ if(phase==='rush')return <main className="min-h-screen flex flex-col justify-cen
 if(phase==='tutorial')return <main className="min-h-screen flex flex-col justify-center items-center relative px-4 pt-28 pb-20">{Globes}<Tutorial onExit={menu}/></main>;
 const dn=locked?pick('daily').c.num:undefined;
 if(phase==='menu')return <main className="min-h-screen flex flex-col justify-center items-center relative">{Globes}<div className={card+' p-8 z-10 text-center space-y-4 w-[24rem] max-w-full relative'}><HelpButton onClick={()=>setTut(true)}/><ShareButton/>
-<HeroGlobe num={dn} dark={dark}/><h1 className="text-3xl font-bold">🌍 GeoCatch</h1>
+<HeroGlobe num={dn} dark={dark}/><h1 className="text-3xl font-bold">🌍 GeoCue</h1>
 {streak>0&&<div className="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-sm font-semibold">🔥 {streak}-day streak</div>}
 <p className={locked?'text-lg font-semibold':'text-sm text-neutral-500 dark:text-neutral-400'}>Next puzzle in <Countdown/> <span className="text-xs font-normal">(00:00 UTC)</span></p>
-{locked?<p className="text-sm">Daily done: {JSON.parse(locked).s.toLocaleString()} pts</p>:<button onClick={()=>start('daily')} className="w-full py-3 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600 font-medium">{mounted&&localStorage.getItem(startKey(utcDate()))?'Resume ':''}Daily Challenge #{dayNumber()}</button>}
+{locked?<ResultStatus result={JSON.parse(locked) as DailyResult}/>:<button onClick={()=>start('daily')} className="w-full py-3 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600 font-medium">{mounted&&localStorage.getItem(startKey(utcDate()))?'Resume ':''}Daily Challenge #{dayNumber()}</button>}
 <button onClick={()=>start('unlimited')} className="w-full py-3 rounded-xl border-2 border-neutral-300 dark:border-neutral-600 font-medium">Unlimited 🔒</button>
 <button onClick={()=>setPhase('rush')} className="w-full py-3 rounded-xl border-2 border-amber-400 dark:border-amber-500 font-medium">⚡ GeoRush<span className="block text-xs font-normal text-neutral-500 dark:text-neutral-400">10 rounds · 20s each</span></button>
 <button onClick={()=>setTestSel(true)} className="w-full py-2 rounded-xl border-2 border-dashed border-neutral-300 dark:border-neutral-600 text-sm">🧪 Test Run ({ALL.length} Countries)</button>
@@ -141,7 +143,7 @@ if(phase==='menu')return <main className="min-h-screen flex flex-col justify-cen
 {testSel&&<div className="fixed inset-0 z-30 bg-black/40 backdrop-blur-[2px] grid place-items-center p-4" onClick={()=>setTestSel(false)}><div role="dialog" aria-modal="true" aria-labelledby="gc-test-title" onClick={e=>e.stopPropagation()} className={card+' p-6 w-[24rem] max-w-full max-h-[90vh] !overflow-y-auto text-center space-y-3'}><h2 id="gc-test-title" className="text-xl font-bold">🧪 Test Run</h2><p className="text-sm text-neutral-500 dark:text-neutral-400">Pick which countries to playtest.</p>
 {BATCHES.map((b,i)=><button key={b.label} ref={i===0?firstBatch:undefined} onClick={()=>runTest(b.ids)} className="w-full py-3 rounded-xl border-2 border-neutral-300 dark:border-neutral-600 font-medium hover:border-neutral-900 dark:hover:border-neutral-300">{b.label}<span className="block text-xs font-normal text-neutral-500 dark:text-neutral-400">{b.sub}</span></button>)}
 <button onClick={()=>runTest(ALL)} className="w-full py-3 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600 font-medium">All ({ALL.length})</button><button className="text-sm underline" onClick={()=>setTestSel(false)}>Close (Esc)</button></div></div>}
-{pay&&<div className="fixed inset-0 z-30 bg-black/40 grid place-items-center"><div className={card+' p-6 space-y-3 w-80'}><b>Unlock Unlimited — $2 one-time</b><p className="text-sm">Mock checkout: replace with your Stripe Payment Link / LemonSqueezy URL and verify server-side.</p><button className="w-full py-2 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600" onClick={()=>{localStorage.setItem('gc-unlocked','1');setPay(false)}}>Simulate purchase</button><button className="text-sm underline" onClick={()=>setPay(false)}>Close</button></div></div>}</main>;
+{pay&&<div className="fixed inset-0 z-30 bg-black/40 grid place-items-center"><div className={card+' p-6 space-y-3 w-80'}><b>Unlock Unlimited — $2 one-time</b><p className="text-sm">Mock checkout: replace with your Stripe Payment Link / LemonSqueezy URL and verify server-side.</p><button className="w-full py-2 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600" onClick={()=>{localStorage.setItem('geocue:v1:unlocked','1');setPay(false)}}>Simulate purchase</button><button className="text-sm underline" onClick={()=>setPay(false)}>Close</button></div></div>}</main>;
 return <main className="min-h-screen flex flex-col justify-center items-center relative px-4 pt-28 pb-20">{Globes}{home}
 <div className="relative z-10 w-full max-w-[1056px] flex flex-col items-center bg-black/35 backdrop-blur-sm border border-white/15 rounded-2xl p-6 shadow-xl">
 <div className="w-full flex justify-between text-2xl font-bold mb-4 px-5 py-2 rounded-2xl bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border border-[#E5E5E0] dark:border-neutral-700 text-neutral-900 dark:text-white"><span>{fmt(DUR-elapsed)}</span><span>{score.toLocaleString()} pts</span></div>
@@ -159,7 +161,8 @@ return <main className="min-h-screen flex flex-col justify-center items-center r
 {zoom&&<div className="fixed inset-0 z-30 bg-black/80 grid place-items-center cursor-zoom-out" onClick={()=>setZoom('')}><img src={zoom} className={`max-h-[90vh] max-w-[90vw] rounded-2xl ${zoom===round?.sign?'w-[640px]':''}`} alt=""/></div>}
 {phase==='done'&&C&&<div className="fixed inset-0 z-40 bg-black/40 grid place-items-center p-4"><div className={card+' p-6 w-full max-w-md max-h-[85vh] !overflow-y-auto space-y-3'}>
 <div className="text-center"><div className="text-5xl">{C.flag}</div><h2 className="text-2xl font-bold">{won?C.name:`It was ${C.name}`}</h2><p className="text-sm text-neutral-500 dark:text-neutral-400">Capital: {C.capital}</p></div>
-<p className="text-center">{final.current.toLocaleString()} pts · ⏱️ {fmt(elapsed)} · {wrong+(won?1:0)} guesses · 💡 {hints}</p>
+<ResultStatus result={{s:final.current,solved:won}}/>
+<p className="text-center text-sm">⏱️ {fmt(elapsed)} · {wrong+(won?1:0)} guesses · 💡 {hints}</p>
 <div className="flex items-end gap-1 h-20">{dist(C).map((v,i)=><div key={i} className={`flex-1 rounded-t ${Math.min(9,Math.floor(final.current/600))===i?'bg-neutral-900 dark:bg-emerald-400':'bg-neutral-300 dark:bg-neutral-600'}`} style={{height:v}}/>)}</div>
 <div className="flex gap-2"><button className="flex-1 py-2 rounded-xl bg-neutral-900 text-white dark:bg-emerald-600" onClick={share}>Share</button><button className="flex-1 py-2 rounded-xl border" onClick={menu}>Menu</button></div>{mode==='test'&&<button className="w-full py-2 rounded-xl border-2 border-dashed" onClick={()=>start('test',(ti+1)%pool.length)}>Next Test Country ({ti+1}/{pool.length}) →</button>}
 {msg&&<p className="text-center text-sm text-neutral-500 dark:text-neutral-400">{msg}</p>}
@@ -167,6 +170,8 @@ return <main className="min-h-screen flex flex-col justify-center items-center r
 <a href={KOFI} target="_blank" rel="noopener noreferrer" className="block text-[10px] text-neutral-400 hover:text-neutral-600">☕ Buy me a coffee</a></div></div>}
 </main>}
 
+function ResultStatus({result}:{result:DailyResult}){
+return <div className="text-center space-y-1"><span className={`inline-block px-3 py-1 rounded-full text-xs font-bold tracking-wider ${result.solved?'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-200':'bg-neutral-200 text-neutral-800 dark:bg-neutral-700 dark:text-neutral-100'}`}>{result.solved?'SOLVED':'MISSED'}</span><p className="text-sm font-medium">{resultNote(result)}</p></div>}
 function DidYouKnow({round:{c,word,signNote,signHidden,seed,avoid}}:{round:Round}){
 const clue=c.wildcardClues[pickVariant(seed,c.wildcardClues.length,avoid)];
 const facts:[string,string,string][]=[
@@ -177,12 +182,12 @@ const facts:[string,string,string][]=[
 return <section className="space-y-2"><h3 className="font-bold">Did you know?</h3>{facts.map(([k,h,x])=><div key={k} className="rounded-xl border border-[#E5E5E0] dark:border-neutral-700 px-3 py-2 text-sm"><p className="text-xs text-neutral-500 dark:text-neutral-400">{k}</p><p className="font-semibold">{h}</p><p>{x}</p></div>)}</section>}
 function HelpButton({onClick}:{onClick:()=>void}){return <button aria-label="How to play" title="How to play" onClick={onClick} className="absolute top-3 left-3 z-10 w-10 h-10 grid place-items-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900 text-lg font-bold">?</button>}
 function ShareButton(){const [txt,setTxt]=useState('');const [ok,setOk]=useState(false);
-async function go(){const t='Guess the country every day in 60 seconds! 🌍 Play GeoCatch: '+window.location.origin;setTxt(t);try{await navigator.clipboard.writeText(t);setOk(true)}catch{setOk(false)}}
+async function go(){const t='Guess the country every day in 60 seconds! 🌍 Play GeoCue: '+window.location.origin;setTxt(t);try{await navigator.clipboard.writeText(t);setOk(true)}catch{setOk(false)}}
 const a='underline underline-offset-2';
-return <><button aria-label="Share GeoCatch" title="Share" onClick={go} className="absolute top-3 right-3 z-10 w-10 h-10 grid place-items-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+return <><button aria-label="Share GeoCue" title="Share" onClick={go} className="absolute top-3 right-3 z-10 w-10 h-10 grid place-items-center rounded-full border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
 {txt&&<div role="status" className="absolute top-14 right-3 left-3 z-10 rounded-xl border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900 p-3 text-sm shadow-lg space-y-2"><p className="font-semibold">{ok?'Copied!':'Copy this message:'}</p>{!ok&&<p className="select-all break-words">{txt}</p>}<div className="flex flex-wrap justify-center gap-4"><a className={a} target="_blank" rel="noopener noreferrer" href={'https://wa.me/?text='+encodeURIComponent(txt)}>WhatsApp</a><a className={a} target="_blank" rel="noopener noreferrer" href="https://discord.com/channels/@me">Discord (paste it)</a>{'share' in navigator&&<button className={a} onClick={()=>navigator.share({text:txt}).catch(()=>{})}>More…</button>}<button className={a} onClick={()=>setTxt('')}>Close</button></div></div>}</>}
 function Countdown(){const [s,set]=useState(0);useEffect(()=>{const f=()=>{const n=new Date;set((Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()+1)-n.getTime())/1000)};f();const i=setInterval(f,1000);return()=>clearInterval(i)},[]);const p=(x:number)=>String(Math.floor(x)).padStart(2,'0');return <>{p(s/3600)}:{p(s%3600/60)}:{p(s%60)}</>}
 function Volume(){const [v,setV]=useState(.5);const [pm,setPm]=useState(.5);
-useEffect(()=>{const s=localStorage.getItem('geocatch_volume');if(s!==null){setV(+s);setVolume(+s)}const go=()=>{startAmbient();window.removeEventListener('pointerdown',go)};window.addEventListener('pointerdown',go);return()=>window.removeEventListener('pointerdown',go)},[]);
-const set=(x:number)=>{setV(x);setVolume(x);localStorage.setItem('geocatch_volume',String(x));if(x>0)setPm(x)};
+useEffect(()=>{const s=localStorage.getItem('geocue:v1:volume');if(s!==null){setV(+s);setVolume(+s)}const go=()=>{startAmbient();window.removeEventListener('pointerdown',go)};window.addEventListener('pointerdown',go);return()=>window.removeEventListener('pointerdown',go)},[]);
+const set=(x:number)=>{setV(x);setVolume(x);localStorage.setItem('geocue:v1:volume',String(x));if(x>0)setPm(x)};
 return <div className="fixed bottom-4 right-4 z-40 flex items-center gap-2 bg-white/85 dark:bg-neutral-900/85 backdrop-blur-sm border border-neutral-300 dark:border-neutral-700 px-3 py-2 rounded-full shadow-sm text-neutral-900 dark:text-white"><button aria-label="Mute" onClick={()=>set(v>0?0:pm)}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/>{v===0?<path d="m22 9-6 6M16 9l6 6"/>:<><path d="M15.5 8.5a5 5 0 0 1 0 7"/>{v>=.5&&<path d="M19 5a10 10 0 0 1 0 14"/>}</>}</svg></button><input type="range" min="0" max="1" step="0.05" value={v} onChange={e=>set(+e.target.value)} className="w-24 accent-neutral-900 dark:accent-white"/></div>}
