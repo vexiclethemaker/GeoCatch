@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 3 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+21. Bolivia (bo)
+- Variant 1:
+  - 60s-30s: Hosts the world's largest salt flat, which turns into a giant mirror reflecting the sky during wet season.
+  - 30s-15s: Its highest navigable lake sits straddling a high Andean plateau above 3,800 meters.
+  - <=15s: Landlocked South American nation known for Salar de Uyuni and Lake Titicaca.
+- Variant 2:
+  - 60s-30s: Contains an infamous cliffside mountain road once nicknamed "Death Road" by cyclists and truckers.
+  - 30s-15s: Its silver-rich colonial mountain once supplied a huge share of global bullion.
+  - <=15s: High-altitude Andean country bordering Peru, Chile, Brazil, Paraguay, and Argentina.
+- Variant 3:
+  - 60s-30s: Features flamingo-dotted lagoons stained red and green by minerals and algae.
+  - 30s-15s: Home to a sprawling limestone-walled cliff bearing thousands of dinosaur footprints.
+  - <=15s: South American nation with dramatic Altiplano scenery and Potosí.
+
+22. Bosnia and Herzegovina (ba)
+- Variant 1:
+  - 60s-30s: Famous for a single-arch 16th-century Ottoman bridge that was rebuilt in 2004 after wartime destruction.
+  - 30s-15s: Has one of the shortest coastlines in the world, stretching roughly 20 kilometers along the Adriatic.
+  - <=15s: Balkan nation bordering Croatia, Serbia, and Montenegro.
+- Variant 2:
+  - 60s-30s: Hosted the 1984 Winter Olympics in a bowl-shaped mountain basin ringed by ski slopes.
+  - 30s-15s: Its rivers cut deep emerald gorges through rugged Dinaric Alps karst terrain.
+  - <=15s: Southeastern European country known for Mostar and the Neretva River.
+- Variant 3:
+  - 60s-30s: Contains thousands of mysterious medieval monolithic tombstones carved with symbols and figures.
+  - 30s-15s: Known for copper-pot coffee rituals, grilled minced-meat kebabs, and layered phyllo pies.
+  - <=15s: Western Balkan country wedged between Croatia and Montenegro.
+
+23. Botswana (bw)
+- Variant 1:
+  - 60s-30s: Contains an inland delta where a major river fans out into lagoons and reed islands instead of reaching the sea.
+  - 30s-15s: Holds the largest remaining elephant population on Earth and strict anti-poaching conservation zones.
+  - <=15s: Southern African nation famous for the Okavango Delta and Chobe National Park.
+- Variant 2:
+  - 60s-30s: Dominated in the center by vast salt pans where ancient baobab groves stand like monuments.
+  - 30s-15s: One of the world's top producers of gem-quality diamonds by value.
+  - <=15s: Landlocked Southern African country north of South Africa.
+- Variant 3:
+  - 60s-30s: Its name derives from the majority ethnic group, and its national currency is named after "rain."
+  - 30s-15s: Features a stark black-and-white striped coat of arms supported by two zebras.
+  - <=15s: Kalahari Desert nation bordering Namibia, Zambia, Zimbabwe, and South Africa.
+
+24. Brazil (br)
+- Variant 1:
+  - 60s-30s: Contains the largest tropical rainforest on Earth and a river system carrying roughly a fifth of global river discharge.
+  - 30s-15s: Famous for massive pre-Lent street parades, samba percussion, and coastal beach-footvolley culture.
+  - <=15s: Largest country in South America, home to the Amazon and Rio de Janeiro.
+- Variant 2:
+  - 60s-30s: Features a vast inland wetland plain that floods seasonally into one of the best wildlife-spotting habitats on Earth.
+  - 30s-15s: Its modernist planned interior city was laid out from scratch in the shape of an airplane or bird.
+  - <=15s: South American giant known for Iguazu Falls, Copacabana, and coffee exports.
+- Variant 3:
+  - 60s-30s: Hosts a granite harbor monoliths-and-bay landscape topped by an Art Deco hilltop statue.
+  - 30s-15s: Has won more men's World Cup football titles than any other nation.
+  - <=15s: South American nation bordering almost every other country on the continent.
+
+25. Brunei (bn)
+- Variant 1:
+  - 60s-30s: Its territory is split into two enclaves surrounded by a single neighboring country on Borneo.
+  - 30s-15s: Built immense wealth from offshore oil and liquefied natural gas reserves.
+  - <=15s: Tiny sultanate on the northern coast of Borneo.
+- Variant 2:
+  - 60s-30s: Home to one of the largest traditional stilt-house water settlements in Southeast Asia.
+  - 30s-15s: Protects a large share of pristine equatorial rainforest with canopy walkways in its eastern half.
+  - <=15s: Small Southeast Asian monarchy bordered entirely by Malaysia and the South China Sea.
+- Variant 3:
+  - 60s-30s: Its flag features a yellow field crossed by diagonal black and white stripes with a red crest.
+  - 30s-15s: Known for opulent gilded domes, strict sharia-influenced laws, and royal ceremonial barges.
+  - <=15s: Borneo microstate south of the Philippines and north of Sarawak.
+
+26. Bulgaria (bg)
+- Variant 1:
+  - 60s-30s: Produces the vast majority of the world's rose oil in a sheltered valley of fragrant blooms.
+  - 30s-15s: Birthplace of the Cyrillic script, which originated in its medieval literary schools.
+  - <=15s: Balkan nation on the Black Sea coast, south of Romania.
+- Variant 2:
+  - 60s-30s: Home to the oldest worked gold treasure ever discovered, dating back over 6,000 years near the coast.
+  - 30s-15s: Famous for a specific bacterium used in traditional yogurt and a cliffside medieval rock monastery.
+  - <=15s: Southeastern European country featuring the Balkan and Rila mountains.
+- Variant 3:
+  - 60s-30s: Nods for "no" and shakes the head for "yes," flipping a common Mediterranean gesture.
+  - 30s-15s: Features seven glacial mountain lakes arranged like steps in a high alpine cirque.
+  - <=15s: Borders Greece, Turkey, North Macedonia, Serbia, and Romania.
+
+27. Burkina Faso (bf)
+- Variant 1:
+  - 60s-30s: Its current name translates roughly to "Land of Incorruptible People," adopted in 1984.
+  - 30s-15s: Hosts a major biennial pan-African cinema and television festival that draws filmmakers across the continent.
+  - <=15s: Landlocked West African nation south of Mali and north of Côte d'Ivoire.
+- Variant 2:
+  - 60s-30s: Features dramatic sandstone dome peaks rising out of the Sahelian savanna in its southwest.
+  - 30s-15s: Known for mud-brick mosques, shea butter production, and cotton exports.
+  - <=15s: West African country bordering six neighbors: Mali, Niger, Benin, Togo, Ghana, and Côte d'Ivoire.
+- Variant 3:
+  - 60s-30s: Its flag is a bold red-and-green horizontal bicolor charged with a five-pointed yellow star.
+  - 30s-15s: Home to a historic bronze-casting craft quarter known for intricate lost-wax sculptures.
+  - <=15s: Sahelian nation in West Africa, north of Ghana.
+
+28. Burundi (bi)
+- Variant 1:
+  - 60s-30s: Famous for sacred royal drum ensembles whose booming rhythms are recognized as intangible heritage.
+  - 30s-15s: Sits along the northeastern shore of one of the deepest freshwater lakes on Earth.
+  - <=15s: Small landlocked East African nation bordering Lake Tanganyika.
+- Variant 2:
+  - 60s-30s: Its hilly terrain is carpeted in terraced tea and coffee plantations along the Congo-Nile divide.
+  - 30s-15s: Features a tricolor flag divided by a white saltire bearing three six-pointed stars.
+  - <=15s: Compact Great Lakes country wedged between Rwanda, Tanzania, and the DRC.
+- Variant 3:
+  - 60s-30s: One of the most densely populated countries in Africa, with most residents living as smallholder farmers.
+  - 30s-15s: Contains a forested national park famous for chimpanzees, colobus monkeys, and mountain ridges.
+  - <=15s: East African highland nation just south of Rwanda.
+
+29. Cabo Verde (cv)
+- Variant 1:
+  - 60s-30s: A volcanic Atlantic archipelago famous for melancholic port-side acoustic music known as *morna*.
+  - 30s-15s: Features an active stratovolcano rising abruptly from the center of a circular caldera island.
+  - <=15s: Island nation off West Africa, west of Senegal.
+- Variant 2:
+  - 60s-30s: Its flag swaps the usual green-and-gold pan-African look for deep blue, white, red, and a ring of ten stars.
+  - 30s-15s: Home to salt pans harvested inside an extinct volcanic crater and vast wind-swept dunes.
+  - <=15s: Macaronesian archipelagic state off the coast of Senegal.
+- Variant 3:
+  - 60s-30s: Historically served as a crucial Atlantic provisioning stop for sailing ships and transatlantic cables.
+  - 30s-15s: Combines rugged hiking peaks on Santo Antão with flat resort beaches on Sal and Boa Vista.
+  - <=15s: Ten-island Atlantic nation in West Africa.
+
+30. Cambodia (kh)
+- Variant 1:
+  - 60s-30s: Home to the largest religious monument complex in the world, originally built as a Hindu temple and later Buddhist.
+  - 30s-15s: Features a massive freshwater lake that reverses its flow direction each monsoon season.
+  - <=15s: Mainland Southeast Asian nation famous for Angkor Wat and the Mekong basin.
+- Variant 2:
+  - 60s-30s: Its national flag is the only one in the world that depicts a building—a three-towered temple silhouette.
+  - 30s-15s: Known for checkered *krama* scarves, silk weaving, and Kampot pepper.
+  - <=15s: Borders Thailand, Laos, and Vietnam along the Gulf of Thailand.
+- Variant 3:
+  - 60s-30s: Contains jungle-strangled sandstone ruins where silk-cotton tree roots grip ancient lintels.
+  - 30s-15s: Celebrates its new year in April with water fights, games, and temple offerings.
+  - <=15s: Southeast Asian kingdom centered on Tonlé Sap and Siem Reap.

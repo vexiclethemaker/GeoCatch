@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 18 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+171. Timor-Leste (tl)
+- Variant 1:
+  - 60s-30s: Steep sandalwood ridges, coral drop-offs, and mountain coffee farms.
+  - 30s-15s: Half-island republic sharing a border with West Timor.
+  - <=15s: Southeast Asian nation east of Java.
+- Variant 2:
+  - 60s-30s: White-washed hillside statues and Ombai Strait whale routes.
+  - 30s-15s: Uses the US dollar on the eastern end of an archipelago.
+  - <=15s: Island country north of Australia.
+- Variant 3:
+  - 60s-30s: Red field with yellow and black hoist triangles and a star.
+  - 30s-15s: Savanna coasts and rugged interior tracks.
+  - <=15s: Lesser Sunda nation in Maritime Southeast Asia.
+
+172. Togo (tg)
+- Variant 1:
+  - 60s-30s: Palm-lined lagoons, phosphate cliffs, and highland coffee towns.
+  - 30s-15s: Narrow West African strip wedged between Ghana and Benin.
+  - <=15s: Gulf of Guinea nation with a short southern coastline.
+- Variant 2:
+  - 60s-30s: Mud-towered savanna compounds and market arcades.
+  - 30s-15s: Country bordering Burkina Faso to the north.
+  - <=15s: Compact republic on the Bight of Benin.
+- Variant 3:
+  - 60s-30s: Five alternating green-and-yellow stripes with a red canton star.
+  - 30s-15s: Dry northern plains and coastal surf breaks.
+  - <=15s: West African country west of Nigeria.
+
+173. Tonga (to)
+- Variant 1:
+  - 60s-30s: Coral blowholes, humpback breeding waters, and royal tombs.
+  - 30s-15s: Only Pacific island kingdom never annexed as a colony.
+  - <=15s: Polynesian archipelago south of Samoa.
+- Variant 2:
+  - 60s-30s: Raised limestone caves and three main island groups.
+  - 30s-15s: Kingdom west of Niue and east of Fiji.
+  - <=15s: South Pacific monarchy near the International Date Line.
+- Variant 3:
+  - 60s-30s: Crimson field with a white canton holding a red cross.
+  - 30s-15s: Calm reef lagoons and volcanic outliers.
+  - <=15s: Island state in western Polynesia.
+
+174. Trinidad and Tobago (tt)
+- Variant 1:
+  - 60s-30s: Steelpan bands, carnival parades, and natural pitch lakes.
+  - 30s-15s: Dual-island state near the Orinoco river mouth.
+  - <=15s: Southernmost Caribbean nation off Venezuela.
+- Variant 2:
+  - 60s-30s: Leatherback nesting coves, hummingbird valleys, and LNG hubs.
+  - 30s-15s: Energy-rich republic south of Grenada.
+  - <=15s: Two-island nation in the Lesser Antilles.
+- Variant 3:
+  - 60s-30s: Red field with a diagonal black band edged in white.
+  - 30s-15s: Mangrove swamps and rainforest ridges.
+  - <=15s: Caribbean nation east of the Gulf of Paria.
+
+175. Tunisia (tn)
+- Variant 1:
+  - 60s-30s: Roman amphitheaters, desert salt flats, and white-blue cliff towns.
+  - 30s-15s: Northernmost country in Africa on the Mediterranean.
+  - <=15s: Maghreb republic between Algeria and Libya.
+- Variant 2:
+  - 60s-30s: Troglodyte courtyard homes, olive groves, and coastal forts.
+  - 30s-15s: Ancient Punic harbor ruins on the Mediterranean coast.
+  - <=15s: North African nation across from Sicily.
+- Variant 3:
+  - 60s-30s: Red field with a white disc holding a red crescent and star.
+  - 30s-15s: Sahara dunes meeting cork-oak hills.
+  - <=15s: Mediterranean country east of Constantine.
+
+176. Turkey (tr)
+- Variant 1:
+  - 60s-30s: Fairy-chimney valleys, balloon dawns, and strait-spanning bridges.
+  - 30s-15s: Transcontinental country linking Anatolia to Thrace.
+  - <=15s: Republic bordering Greece, Bulgaria, Georgia, Iran, Iraq, and Syria.
+- Variant 2:
+  - 60s-30s: Terraced white travertine pools, bazaar domes, and Aegean coves.
+  - 30s-15s: Controls Bosphorus and Dardanelles shipping lanes.
+  - <=15s: Eurasian nation between the Black and Mediterranean seas.
+- Variant 3:
+  - 60s-30s: Crimson field with a white crescent and five-pointed star.
+  - 30s-15s: High Anatolian plateau and Taurus mountain passes.
+  - <=15s: Country west of Armenia and Azerbaijan.
+
+177. Turkmenistan (tm)
+- Variant 1:
+  - 60s-30s: Burning desert crater, marble boulevards, and Akhal-Teke horses.
+  - 30s-15s: Arid Central Asian republic along the Caspian Sea.
+  - <=15s: Country bordering Kazakhstan, Uzbekistan, Iran, and Afghanistan.
+- Variant 2:
+  - 60s-30s: Karakum sand seas, silk-carpet looms, and gas fields.
+  - 30s-15s: Permanent neutrality status in Central Asia.
+  - <=15s: Landlocked nation north of Khorasan.
+- Variant 3:
+  - 60s-30s: Emerald field with a vertical carpet stripe, crescent, and stars.
+  - 30s-15s: Kopet Dag foothills and Amu Darya riverbanks.
+  - <=15s: Desert state south of the Aral basin.
+
+178. Tuvalu (tv)
+- Variant 1:
+  - 60s-30s: Narrow coral atolls, lagoon airstrips, and king-tide alerts.
+  - 30s-15s: Polynesian nation with one of the smallest populations on Earth.
+  - <=15s: South Pacific country north of Fiji.
+- Variant 2:
+  - 60s-30s: Coconut-palm islets, reef channels, and `.tv` domain fame.
+  - 30s-15s: Low-lying archipelago east of the Solomon Islands.
+  - <=15s: Commonwealth realm in Oceania.
+- Variant 3:
+  - 60s-30s: Sky-blue ensign with the Union Jack and nine yellow stars.
+  - 30s-15s: Outer reef motus and traditional meeting houses.
+  - <=15s: Microstate west of Tokelau.
+
+179. Uganda (ug)
+- Variant 1:
+  - 60s-30s: Mist-shrouded gorilla hills, crater lakes, and Nile headwaters.
+  - 30s-15s: Landlocked East African country straddling the equator.
+  - <=15s: Nation bordering Kenya, South Sudan, DRC, Rwanda, and Tanzania.
+- Variant 2:
+  - 60s-30s: Tree-climbing lions, tea estates, and papyrus wetlands.
+  - 30s-15s: Major shoreline along Lake Victoria.
+  - <=15s: Great Lakes republic north of Bukoba.
+- Variant 3:
+  - 60s-30s: Six black, yellow, and red stripes with a crested crane emblem.
+  - 30s-15s: Rwenzori snow peaks and savanna reserves.
+  - <=15s: East-Central African country west of Mount Elgon.
+
+180. Ukraine (ua)
+- Variant 1:
+  - 60s-30s: Golden-domed monasteries, sunflower steppes, and Black Sea ports.
+  - 30s-15s: Second-largest country in Europe by area.
+  - <=15s: Nation bordering Poland, Slovakia, Hungary, Romania, Moldova, and Russia.
+- Variant 2:
+  - 60s-30s: Fertile chernozem plains, Carpathian ridges, and Dnipro dams.
+  - 30s-15s: Major grain and metallurgy exporter in Eastern Europe.
+  - <=15s: Republic north of the Black Sea.
+- Variant 3:
+  - 60s-30s: Simple horizontal blue-over-yellow bicolour.
+  - 30s-15s: Cossack citadels and river-delta estuaries.
+  - <=15s: Eastern European state south of Belarus.

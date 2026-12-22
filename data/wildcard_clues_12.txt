@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 12 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+111. Micronesia (fm)
+- Variant 1:
+  - 60s-30s: Ancient basalt city built on artificial coral islets.
+  - 30s-15s: Stone money disks used historically on Yap.
+  - <=15s: Pacific island nation across four states.
+- Variant 2:
+  - 60s-30s: Lagoon wrecks and lush volcanic peaks.
+  - 30s-15s: Compact association with the US dollar.
+  - <=15s: Caroline Islands republic east of Palau.
+- Variant 3:
+  - 60s-30s: Light-blue flag with four white stars in a ring.
+  - 30s-15s: Remote reef chains in the western Pacific.
+  - <=15s: Pacific federation north of Papua New Guinea.
+
+112. Moldova (md)
+- Variant 1:
+  - 60s-30s: Vast underground wine cellars stretching for miles.
+  - 30s-15s: Rolling hills between the Dniester and Prut rivers.
+  - <=15s: Landlocked Eastern European nation between Romania and Ukraine.
+- Variant 2:
+  - 60s-30s: Monasteries carved into limestone cliffs.
+  - 30s-15s: Vineyard country with a breakaway eastern strip.
+  - <=15s: Small republic north of the Danube delta.
+- Variant 3:
+  - 60s-30s: Blue, yellow, and red tricolor with an eagle crest.
+  - 30s-15s: Sunflower fields and orchard valleys.
+  - <=15s: Eastern European state bordering Romania.
+
+113. Monaco (mc)
+- Variant 1:
+  - 60s-30s: Tight street circuit winding past harbors and casinos.
+  - 30s-15s: Second-smallest independent state on Earth.
+  - <=15s: Cliffside Riviera principality surrounded by France.
+- Variant 2:
+  - 60s-30s: Oceanfront rock fortress and yacht marina.
+  - 30s-15s: Ultra-dense Mediterranean tax haven.
+  - <=15s: Tiny monarchy on the Riviera coast.
+- Variant 3:
+  - 60s-30s: Red-and-white bicolour matching Indonesia's palette.
+  - 30s-15s: Steep terraced buildings above the Med.
+  - <=15s: Microstate east of Nice.
+
+114. Mongolia (mn)
+- Variant 1:
+  - 60s-30s: Vast unfenced steppe dotted with white gers.
+  - 30s-15s: Flaming sandstone cliffs where dinosaur nests were found.
+  - <=15s: Sparse East/Central Asian nation between Russia and China.
+- Variant 2:
+  - 60s-30s: Horse-racing, wrestling, and archery summer games.
+  - 30s-15s: Coldest national capital by winter averages.
+  - <=15s: Landlocked steppe country south of Siberia.
+- Variant 3:
+  - 60s-30s: Red-blue-red bands with a soyombo flame emblem.
+  - 30s-15s: Gobi dunes, Altai peaks, and Bactrian camels.
+  - <=15s: Heartland of Genghis Khan's vast empire.
+
+115. Montenegro (me)
+- Variant 1:
+  - 60s-30s: Deep fjord-like bay framed by steep karst walls.
+  - 30s-15s: Walled medieval towns along the Adriatic.
+  - <=15s: Rugged Balkan nation south of Bosnia.
+- Variant 2:
+  - 60s-30s: Canyon river gorges and mountain national parks.
+  - 30s-15s: Fortified islet village linked by a causeway.
+  - <=15s: Adriatic country bordering Croatia and Albania.
+- Variant 3:
+  - 60s-30s: Red flag with a gold border and double-headed eagle.
+  - 30s-15s: Limestone peaks dropping straight to the coast.
+  - <=15s: Small Balkan republic south of Serbia.
+
+116. Morocco (ma)
+- Variant 1:
+  - 60s-30s: Labyrinthine medinas, tanneries, and mosaic courtyards.
+  - 30s-15s: High Atlas snow peaks above desert kasbahs.
+  - <=15s: Northwest African kingdom across from Spain.
+- Variant 2:
+  - 60s-30s: Blue-washed hillside alleys in the Rif range.
+  - 30s-15s: Sahara dunes and Atlantic surf towns.
+  - <=15s: Maghreb country bordering Algeria.
+- Variant 3:
+  - 60s-30s: Red field with a green five-pointed pentagram.
+  - 30s-15s: Spice souks, argan groves, and Strait of Gibraltar.
+  - <=15s: North African monarchy on two seas.
+
+117. Mozambique (mz)
+- Variant 1:
+  - 60s-30s: Long Indian Ocean coast and coral archipelagos.
+  - 30s-15s: Massive Zambezi delta and savanna reserves.
+  - <=15s: Southern African nation south of Tanzania.
+- Variant 2:
+  - 60s-30s: Piri-piri grilled chicken and coastal forts.
+  - 30s-15s: Island fortress linked to early ocean trade.
+  - <=15s: Country bordering South Africa and Zimbabwe.
+- Variant 3:
+  - 60s-30s: Flag features an AK-47, hoe, book, and star.
+  - 30s-15s: Channel separating it from Madagascar.
+  - <=15s: Southeast African republic on the Indian Ocean.
+
+118. Myanmar (mm)
+- Variant 1:
+  - 60s-30s: Plains packed with thousands of brick stupas.
+  - 30s-15s: Gold-leaf pagoda crowning a central hill.
+  - <=15s: Southeast Asian nation on the Bay of Bengal.
+- Variant 2:
+  - 60s-30s: Leg-rowing fishermen on a high-altitude lake.
+  - 30s-15s: Irrawaddy river valleys and jade mines.
+  - <=15s: Country bordering India, China, and Thailand.
+- Variant 3:
+  - 60s-30s: Yellow, green, and red stripes with a white star.
+  - 30s-15s: Teak bridges and monsoon hill stations.
+  - <=15s: Mainland Southeast Asian nation west of Thailand.
+
+119. Namibia (na)
+- Variant 1:
+  - 60s-30s: Towering red dunes meeting cold Atlantic fog.
+  - 30s-15s: Salt pan wildlife plains and desert-adapted lions.
+  - <=15s: Arid Southern African nation north of South Africa.
+- Variant 2:
+  - 60s-30s: Skeleton Coast shipwrecks and canyon gorges.
+  - 30s-15s: Sparse population density across vast plateaus.
+  - <=15s: Country bordering Botswana, Angola, and Zambia.
+- Variant 3:
+  - 60s-30s: Diagonal blue, red, and green bands with a sun.
+  - 30s-15s: Diamond-rich deserts and Caprivi strip.
+  - <=15s: Southwest African nation on the Atlantic.
+
+120. Nauru (nr)
+- Variant 1:
+  - 60s-30s: World's smallest island republic by area.
+  - 30s-15s: Interior reshaped by decades of phosphate mining.
+  - <=15s: Single-island Pacific nation south of the Marshall Islands.
+- Variant 2:
+  - 60s-30s: Ring road circles the entire coast in minutes.
+  - 30s-15s: No official capital city, only districts.
+  - <=15s: Tiny Micronesian oval near the equator.
+- Variant 3:
+  - 60s-30s: Royal-blue field with a gold equator line and star.
+  - 30s-15s: Fringing coral reef and raised limestone plateau.
+  - <=15s: Microstate with no formal capital.

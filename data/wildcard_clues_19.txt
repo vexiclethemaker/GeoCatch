@@ -1,0 +1,212 @@
+# GeoCatch Wildcard Clues — Batch 19 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+181. United Arab Emirates (ae)
+- Variant 1:
+  - 60s-30s: Supertall desert towers, indoor ski slopes, and desert safaris.
+  - 30s-15s: Seven emirates united along the Gulf coast.
+  - <=15s: Arabian Peninsula federation south of Iran.
+- Variant 2:
+  - 60s-30s: Palm-shaped islands, creek abra ferries, and grand mosques.
+  - 30s-15s: Global aviation hub bordering Oman and Saudi Arabia.
+  - <=15s: Gulf union east of Qatar.
+- Variant 3:
+  - 60s-30s: Green, white, and black stripes with a red hoist bar.
+  - 30s-15s: Hajar mountain wadis and free-zone ports.
+  - <=15s: Middle Eastern federation in the Gulf.
+
+182. United Kingdom (gb)
+- Variant 1:
+  - 60s-30s: Double-decker buses, limestone dry-stone walls, and rainy moors.
+  - 30s-15s: Island kingdom spanning four home nations.
+  - <=15s: European monarchy west of the North Sea.
+- Variant 2:
+  - 60s-30s: Chalk cliffs, highland lochs, and maritime dockyards.
+  - 30s-15s: Shares a land border only on the island of Ireland.
+  - <=15s: Union northwest of France.
+- Variant 3:
+  - 60s-30s: Overlaid red, white, and blue crosses on a navy field.
+  - 30s-15s: Green-belt suburbs and Pennine ridges.
+  - <=15s: Island state across the Channel from Belgium.
+
+183. United States (us)
+- Variant 1:
+  - 60s-30s: Canyon rim highways, prairie grids, and coast-to-coast interstates.
+  - 30s-15s: Federal republic of fifty states across North America.
+  - <=15s: Nation between Canada and Mexico.
+- Variant 2:
+  - 60s-30s: Great Lakes freighters, redwood groves, and desert basins.
+  - 30s-15s: Spans six primary time zones plus Pacific islands.
+  - <=15s: Continental superpower bordering both oceans.
+- Variant 3:
+  - 60s-30s: Thirteen red-and-white stripes with fifty stars in a navy canton.
+  - 30s-15s: Appalachian ridges and Mississippi river deltas.
+  - <=15s: North American federation.
+
+184. Uruguay (uy)
+- Variant 1:
+  - 60s-30s: Wide estuary beaches, cattle ranches, and mate-flask promenades.
+  - 30s-15s: Compact Southern Cone republic between Brazil and Argentina.
+  - <=15s: South American nation on the Rio de la Plata.
+- Variant 2:
+  - 60s-30s: Pastel coastal quarters, tango roots, and wind-farm ridges.
+  - 30s-15s: Rolling pampas with no towering mountain ranges.
+  - <=15s: Country facing the South Atlantic south of Rio Grande do Sul.
+- Variant 3:
+  - 60s-30s: White-and-blue stripes with a radiant sun canton.
+  - 30s-15s: Lagoon dunes and broad western river borderlands.
+  - <=15s: Second-smallest sovereign nation in South America.
+
+185. Uzbekistan (uz)
+- Variant 1:
+  - 60s-30s: Turquoise-tiled madrasahs, caravan courtyards, and desert fortresses.
+  - 30s-15s: Doubly landlocked Central Asian republic.
+  - <=15s: Nation bordering Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, and Turkmenistan.
+- Variant 2:
+  - 60s-30s: Amu and Syr river oases, cotton plains, and Kyzylkum sands.
+  - 30s-15s: Most populous country in Central Asia.
+  - <=15s: Silk Road state south of the Aral basin.
+- Variant 3:
+  - 60s-30s: Blue, white, and green bands with red fimbriation, crescent, and stars.
+  - 30s-15s: Fergana Valley orchards and high-speed rail corridors.
+  - <=15s: Central Asian republic bordering the Amu Darya.
+
+186. Vanuatu (vu)
+- Variant 1:
+  - 60s-30s: Accessible glowing lava lakes, blue holes, and kava bars.
+  - 30s-15s: Y-shaped Melanesian archipelago in the South Pacific.
+  - <=15s: Island nation west of Fiji.
+- Variant 2:
+  - 60s-30s: Land-diving towers, volcanic ash plains, and reef wrecks.
+  - 30s-15s: Spans over eighty islands across a humid belt.
+  - <=15s: Republic southeast of the Solomon Islands.
+- Variant 3:
+  - 60s-30s: Red and green panels with a black Y-band and boar-tusk emblem.
+  - 30s-15s: Rainforest ridges and calm anchorage bays.
+  - <=15s: Pacific state north of New Caledonia.
+
+187. Vatican City (va)
+- Variant 1:
+  - 60s-30s: Colonnaded piazza, frescoed vault ceilings, and Renaissance dome.
+  - 30s-15s: World's smallest sovereign state by area and population.
+  - <=15s: Walled enclave within a major European city.
+- Variant 2:
+  - 60s-30s: Swiss Guard posts, manuscript archives, and marble stairs.
+  - 30s-15s: Issues its own euro coins and postage stamps.
+  - <=15s: Ecclesiastical city-state west of the Tiber.
+- Variant 3:
+  - 60s-30s: Vertical yellow-and-white bicolour with crossed keys and tiara.
+  - 30s-15s: Surrounded entirely by Italy.
+  - <=15s: Microstate enclave in central Italy.
+
+188. Venezuela (ve)
+- Variant 1:
+  - 60s-30s: Flat-topped tepui mesas, plunging waterfalls, and Orinoco plains.
+  - 30s-15s: Caribbean coast nation bordering Colombia, Brazil, and Guyana.
+  - <=15s: Northern South American republic.
+- Variant 2:
+  - 60s-30s: Lake Maracaibo basins, Andes cloud forests, and delta mangroves.
+  - 30s-15s: Massive crude-oil reserves along the northern shelf.
+  - <=15s: Country south of Trinidad and Tobago.
+- Variant 3:
+  - 60s-30s: Yellow, blue, and red tricolor with an arc of white stars.
+  - 30s-15s: Gran Sabana highlands and coastal cordilleras.
+  - <=15s: South American nation on the Caribbean Sea.
+
+189. Vietnam (vn)
+- Variant 1:
+  - 60s-30s: Limestone karsts in emerald bays, lantern towns, and motorbikes.
+  - 30s-15s: Long S-shaped country on the South China Sea.
+  - <=15s: Southeast Asian nation bordering China, Laos, and Cambodia.
+- Variant 2:
+  - 60s-30s: Flooded Mekong rice deltas, terraced hills, and coffee highlands.
+  - 30s-15s: Stretches across over fifteen degrees of latitude.
+  - <=15s: Indochinese republic east of the Gulf of Thailand.
+- Variant 3:
+  - 60s-30s: Solid crimson field with a centered five-pointed gold star.
+  - 30s-15s: Tunnel networks and bustling street-side noodle stools.
+  - <=15s: Mainland Southeast Asian state south of Guangxi.
+
+190. Yemen (ye)
+- Variant 1:
+  - 60s-30s: Tower-house mud cities, terraced coffee slopes, and dragon's-blood trees.
+  - 30s-15s: Southern tip of the Arabian Peninsula guarding a strait.
+  - <=15s: Country bordering Saudi Arabia and Oman.
+- Variant 2:
+  - 60s-30s: Red Sea islands, desert canyons, and ancient incense routes.
+  - 30s-15s: Faces Djibouti and Eritrea across the Bab el-Mandeb.
+  - <=15s: Arab republic between two seas.
+- Variant 3:
+  - 60s-30s: Plain red, white, and black horizontal tricolor.
+  - 30s-15s: High Sarawat ridges and Rub' al Khali margins.
+  - <=15s: Southwestern Arabian nation.
+
+191. Zambia (zm)
+- Variant 1:
+  - 60s-30s: Thundering gorge waterfalls, canoe safaris, and copperbelt towns.
+  - 30s-15s: Landlocked Southern African nation sharing a famous river border.
+  - <=15s: Country bordering Angola, DRC, Tanzania, Malawi, Mozambique, Zimbabwe, Botswana, and Namibia.
+- Variant 2:
+  - 60s-30s: Flooded savanna plains, emerald mines, and Lake Tanganyika tips.
+  - 30s-15s: Plateau republic north of the Zambezi.
+  - <=15s: Central-Southern African nation east of Angola.
+- Variant 3:
+  - 60s-30s: Green field with an eagle over orange, red, and black stripes.
+  - 30s-15s: Kafue wetlands and escarpment game parks.
+  - <=15s: Landlocked republic south of Katanga.
+
+192. Zimbabwe (zw)
+- Variant 1:
+  - 60s-30s: Massive dry-stone ruins, balancing granite rocks, and river gorges.
+  - 30s-15s: Highveld plateaus and rhino-patrolled bush reserves.
+  - <=15s: Landlocked Southern African nation between the Zambezi and Limpopo.
+- Variant 2:
+  - 60s-30s: Tobacco auctions, mist-spray rainbows, and eastern highland forests.
+  - 30s-15s: Country bordering South Africa, Botswana, Zambia, and Mozambique.
+  - <=15s: Southern African republic north of Messina.
+- Variant 3:
+  - 60s-30s: Seven horizontal stripes with a hoist triangle, bird, and star.
+  - 30s-15s: Lake Kariba shores and miombo woodlands.
+  - <=15s: Interior nation west of Manica.
+
+193. Kosovo (xk)
+- Variant 1:
+  - 60s-30s: Ottoman stone bridges, mountain ski bowls, and bustling espresso squares.
+  - 30s-15s: Landlocked Balkan territory bordered by Serbia, North Macedonia, Albania, and Montenegro.
+  - <=15s: Southeastern European state north of Sharr ridges.
+- Variant 2:
+  - 60s-30s: Medieval frescoed monasteries, river gorges, and vineyard hills.
+  - 30s-15s: Uses the euro as its de facto currency.
+  - <=15s: Republic south of central Serbia.
+- Variant 3:
+  - 60s-30s: Royal-blue field with a gold map outline and six white stars.
+  - 30s-15s: High plains framed by Accursed Mountains.
+  - <=15s: Western Balkan entity east of Prokletije.
+
+194. Palestine (ps)
+- Variant 1:
+  - 60s-30s: Olive-terraced hills, limestone old quarters, and desert cliffs.
+  - 30s-15s: Two separated territories in the southern Levant.
+  - <=15s: Eastern Mediterranean territory between the Jordan River and the sea.
+- Variant 2:
+  - 60s-30s: Ancient caravan cities, Dead Sea shores, and coastal fishing harbors.
+  - 30s-15s: Historic homeland spanning highland ridges and a narrow strip.
+  - <=15s: Levant territory bordering Israel, Jordan, and Egypt.
+- Variant 3:
+  - 60s-30s: Black, white, and green bands with a red hoist triangle.
+  - 30s-15s: Fig orchards, refugee camps, and domed shrines.
+  - <=15s: Territory west of the Jordan River and beside the Mediterranean.
+
+195. Taiwan (tw)
+- Variant 1:
+  - 60s-30s: Mist-draped mountain railways, night-market stalls, and steep gorges.
+  - 30s-15s: Semiconductor hubs on a rugged East Asian island.
+  - <=15s: Island across a strait southeast of Fujian.
+- Variant 2:
+  - 60s-30s: Hot-spring valleys, tea terraces, and bamboo-towered skyscrapers.
+  - 30s-15s: Straddles the Tropic of Cancer in the western Pacific.
+  - <=15s: Maritime territory north of the Philippines.
+- Variant 3:
+  - 60s-30s: Crimson field with a navy canton holding a twelve-rayed white sun.
+  - 30s-15s: Volcanic offshore islets and Pacific surf cliffs.
+  - <=15s: East Asian island west of Yonaguni.

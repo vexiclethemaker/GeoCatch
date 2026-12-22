@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 7 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+61. France (fr)
+- Variant 1:
+  - 60s-30s: Surprisingly shares its longest international land border with Brazil via an overseas South American territory.
+  - 30s-15s: Spans 12 time zones across the globe—more than any other nation—thanks to scattered islands and departments.
+  - <=15s: Western European nation known for the Eiffel Tower, the Alps, and the Louvre.
+- Variant 2:
+  - 60s-30s: Birthplace of cinema, the hot-air balloon, and the metric system of measurement.
+  - 30s-15s: Its iconic three-week summer bicycle race winds across brutal mountain passes every July.
+  - <=15s: Hexagonal European country famous for croissants, vineyards, and a legendary yellow-jersey cycling race.
+- Variant 3:
+  - 60s-30s: Contains an elaborate limestone cave system adorned with 17,000-year-old painted bulls and horses.
+  - 30s-15s: Known for medieval abbey islands rising dramatically out of massive tidal sand flats.
+  - <=15s: Famous for Mont Saint-Michel, Provence lavender fields, and the Riviera.
+
+62. Gabon (ga)
+- Variant 1:
+  - 60s-30s: Roughly 88% of its land is blanketed by dense equatorial rainforest, making it one of the greenest nations on Earth.
+  - 30s-15s: Famous for "surfing hippos" spotted occasionally wading into the Atlantic surf along its untouched beaches.
+  - <=15s: Central African nation straddling the equator on the Atlantic coast.
+- Variant 2:
+  - 60s-30s: In 2002, it converted over 10% of its entire landmass into 13 national parks in a single sweeping decree.
+  - 30s-15s: Contains rich manganese and offshore oil deposits supporting one of Central Africa's highest incomes per capita.
+  - <=15s: Borders Equatorial Guinea, Cameroon, and the Republic of the Congo.
+- Variant 3:
+  - 60s-30s: Hosts Loango National Park, where forest elephants, gorillas, and sea turtles share the shoreline.
+  - 30s-15s: Its flag is a clean horizontal tricolor of green, yellow, and blue with no emblem.
+  - <=15s: West-Central African nation home to Lopé National Park and vast jungles.
+
+63. Gambia (gm)
+- Variant 1:
+  - 60s-30s: The smallest country on mainland Africa, snaking inland as a narrow ribbon tracing the curves of a single river.
+  - 30s-15s: Almost completely enveloped by one neighboring country except for a brief Atlantic coastline.
+  - <=15s: Tiny West African nation surrounded by Senegal.
+- Variant 2:
+  - 60s-30s: Famous among birdwatchers for packing over 550 bird species into a tiny, easy-to-navigate corridor.
+  - 30s-15s: Known for historic riverside trading posts linked to the Atlantic slave trade, including Kunta Kinteh Island.
+  - <=15s: Narrow West African country named after the river that bisects it.
+- Variant 3:
+  - 60s-30s: Its flag uses horizontal bands of red, blue, and green separated by thin white stripes.
+  - 30s-15s: Features sacred stone circles along its riverbanks built over a thousand years ago.
+  - <=15s: Compact coastal nation in West Africa bordered entirely on land by Senegal.
+
+64. Georgia (ge)
+- Variant 1:
+  - 60s-30s: Credited with an 8,000-year-old winemaking tradition fermented underground inside giant buried clay vessels called qvevri.
+  - 30s-15s: Contains two of the deepest known caves on Earth hidden beneath its rugged limestone mountain ranges.
+  - <=15s: Transcontinental Caucasus nation on the eastern coast of the Black Sea.
+- Variant 2:
+  - 60s-30s: Features dramatic medieval stone watchtowers clustered in remote high-altitude valleys.
+  - 30s-15s: Famous for boat-shaped cheese flatbread topped with butter and a runny egg yolk.
+  - <=15s: Mountainous country between Russia, Turkey, Armenia, and Azerbaijan.
+- Variant 3:
+  - 60s-30s: Its flag displays a bold red cross on white with four smaller red crosses in each corner.
+  - 30s-15s: Known for polyphonic folk singing traditions and ancient cliffside cave monasteries.
+  - <=15s: Home to the Greater Caucasus peaks, Svaneti towers, and khachapuri.
+
+65. Germany (de)
+- Variant 1:
+  - 60s-30s: Contains over 20,000 castles and palaces, plus a famous highway network with long stretches lacking a speed limit.
+  - 30s-15s: Birthplace of the printing press, the automobile, and the classic fairytale brothers.
+  - <=15s: Central European powerhouse known for the Autobahn, pretzels, and Oktoberfest.
+- Variant 2:
+  - 60s-30s: Features a dense folklore-filled evergreen mountain range that inspired the name of a famous cherry layer cake.
+  - 30s-15s: Ranks near the top globally for bread varieties—numbering in the hundreds—and historic beer purity laws.
+  - <=15s: Home to the Black Forest, Neuschwanstein Castle, and the Rhine River.
+- Variant 3:
+  - 60s-30s: Its modern history was defined for decades by a concrete barrier bisecting its largest city until 1989.
+  - 30s-15s: Borders nine European neighbors—more than almost any other country on the continent.
+  - <=15s: Major EU nation famous for precision engineering, currywurst, and the Alps.
+
+66. Ghana (gh)
+- Variant 1:
+  - 60s-30s: Home to one of the largest man-made lakes on Earth by surface area, formed by a massive hydroelectric dam.
+  - 30s-15s: Famous for brightly colored woven kente cloth strips where every geometric pattern carries a symbolic meaning.
+  - <=15s: West African nation on the Gulf of Guinea between Côte d'Ivoire and Togo.
+- Variant 2:
+  - 60s-30s: Known worldwide for custom-built fantasy coffins shaped like fish, cars, airplanes, or peppers.
+  - 30s-15s: One of the world's top producers of both cocoa beans and mined gold—earning its historic "Gold Coast" nickname.
+  - <=15s: West African country featuring Lake Volta and a black star on its flag.
+- Variant 3:
+  - 60s-30s: Contains historic whitewashed coastal stone forts overlooking the Atlantic surf.
+  - 30s-15s: Became the first sub-Saharan African colony to gain independence from European rule in 1957.
+  - <=15s: Borders Burkina Faso to the north along the Gulf of Guinea.
+
+67. Greece (gr)
+- Variant 1:
+  - 60s-30s: Features roughly 6,000 islands and islets scattered across turquoise seas, though only around 227 are inhabited.
+  - 30s-15s: Birthplace of the ancient Olympic Games, Western drama, and classical democratic assemblies.
+  - <=15s: Southern European nation home to the Parthenon, Santorini, and the Aegean Sea.
+- Variant 2:
+  - 60s-30s: Contains towering sandstone rock pillars topped with centuries-old cliffside monasteries.
+  - 30s-15s: Roughly 80% of its landmass is mountainous, dropping sharply into one of Europe's longest coastlines.
+  - <=15s: Mediterranean country famous for feta cheese, olives, and white-and-blue island villages.
+- Variant 3:
+  - 60s-30s: Its flag alternates nine blue and white horizontal stripes with a white cross in the upper hoist.
+  - 30s-15s: Renowned for ancient marble amphitheaters, Crete's Minoan ruins, and olive groves.
+  - <=15s: Balkan peninsula nation bordering Albania, North Macedonia, Bulgaria, and Turkey.
+
+68. Grenada (gd)
+- Variant 1:
+  - 60s-30s: Nicknamed the "Isle of Spice" because it is one of the world's top producers of nutmeg, mace, and cinnamon.
+  - 30s-15s: Features the world's first underwater sculpture park, doubling as an artificial coral reef off its coast.
+  - <=15s: Small southern Caribbean island nation north of Trinidad and Tobago.
+- Variant 2:
+  - 60s-30s: Its colorful red-yellow-green flag even includes a tiny illustration of a split nutmeg pod on the left.
+  - 30s-15s: Composed of a lush volcanic main island plus the smaller Grenadine islands of Carriacou and Petite Martinique.
+  - <=15s: Eastern Caribbean nation famous for Grand Anse Beach and spice plantations.
+- Variant 3:
+  - 60s-30s: Home to crater lakes hidden inside misty rainforest ridges and rum distilleries using ancient waterwheels.
+  - 30s-15s: Located at the southern tip of the Windward Islands chain.
+  - <=15s: Caribbean island country known for nutmeg, cloves, and turquoise bays.
+
+69. Guatemala (gt)
+- Variant 1:
+  - 60s-30s: Home to the ancient Maya ruined city of Tikal, whose towering stepped pyramids pierce the jungle canopy.
+  - 30s-15s: Features a stunning highland volcanic crater lake ringed by steep cones and indigenous lakeside villages.
+  - <=15s: Central American nation just south of Mexico.
+- Variant 2:
+  - 60s-30s: Its national bird is the resplendent quetzal, whose shimmering emerald tail feathers also name its currency.
+  - 30s-15s: Known for vibrant hand-woven textiles, colonial cobblestone streets, and active smoking volcanoes.
+  - <=15s: Home to Lake Atitlán, Antigua, and Tikal ruins.
+- Variant 3:
+  - 60s-30s: Believed to be the birthplace of ancient chocolate drinks and home to instant coffee innovation.
+  - 30s-15s: Borders Belize, Honduras, and El Salvador with coasts on both the Pacific and Caribbean.
+  - <=15s: Mountainous Central American country famed for Maya heritage.
+
+70. Guinea (gn)
+- Variant 1:
+  - 60s-30s: Often called the "water tower of West Africa" because several major regional rivers—including the Niger—originate in its highlands.
+  - 30s-15s: Holds the world's largest reserves of bauxite, the primary ore used to produce aluminum.
+  - <=15s: West African Atlantic-coast nation bordering Sierra Leone, Liberia, and Mali.
+- Variant 2:
+  - 60s-30s: Contains the dramatic Fouta Djallon sandstone plateau carved by steep waterfalls and deep canyons.
+  - 30s-15s: Borders Mount Nimba, a biodiversity hotspot shared with two neighbors and famous for tool-using chimpanzees.
+  - <=15s: West African country bordering six nations, including Mali, Senegal, and Côte d'Ivoire.
+- Variant 3:
+  - 60s-30s: Its flag is a red-yellow-green vertical tricolor matching Mali's colors in reverse order.
+  - 30s-15s: Known historically for vibrant percussion traditions centered on the carved wooden djembe drum.
+  - <=15s: Atlantic-facing West African nation whose name is shared in part by two other countries.

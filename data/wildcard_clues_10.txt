@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 10 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+91. Kyrgyzstan (kg)
+- Variant 1:
+  - 60s-30s: High-altitude alpine lake surrounded by snowy mountain peaks.
+  - 30s-15s: Nomadic yurt camps and felt-carpet craft traditions.
+  - <=15s: Mountainous Central Asian republic by China and Kazakhstan.
+- Variant 2:
+  - 60s-30s: Epic oral horse-mounted poem longer than the Iliad.
+  - 30s-15s: Silk Road caravanserai ruins in remote passes.
+  - <=15s: Landlocked Tien Shan nation west of China.
+- Variant 3:
+  - 60s-30s: Red flag with a yellow sun and stylized yurt crown.
+  - 30s-15s: Fermented mare's milk and horse-game festivals.
+  - <=15s: Central Asian country bordering Tajikistan and Uzbekistan.
+
+92. Laos (la)
+- Variant 1:
+  - 60s-30s: Only landlocked country in Southeast Asia.
+  - 30s-15s: Mysterious valley of giant stone jars on plateaus.
+  - <=15s: Mekong River nation between Thailand and Vietnam.
+- Variant 2:
+  - 60s-30s: Limestone karst towers framing emerald river bends.
+  - 30s-15s: Colonial-era villas mixed with gilded stupas.
+  - <=15s: Indochinese country bordering China, Myanmar, and Cambodia.
+- Variant 3:
+  - 60s-30s: Flag pairs red and blue bands with a white disc.
+  - 30s-15s: Cascading turquoise pools and sticky-rice baskets.
+  - <=15s: Landlocked Southeast Asian republic along the Mekong.
+
+93. Latvia (lv)
+- Variant 1:
+  - 60s-30s: Dense Art Nouveau facades in its historic port core.
+  - 30s-15s: Wide sandy Baltic beaches lined with pine dunes.
+  - <=15s: Baltic state between Estonia and Lithuania.
+- Variant 2:
+  - 60s-30s: Europe's widest waterfall by width, though quite short.
+  - 30s-15s: Midsummer solstice bonfires and oak-leaf crowns.
+  - <=15s: Northern European nation on an eastern Baltic gulf.
+- Variant 3:
+  - 60s-30s: Maroon-white-maroon horizontal flag with a narrow center stripe.
+  - 30s-15s: Wooden housing districts and amber coastal trails.
+  - <=15s: Baltic republic bordering Belarus and Russia.
+
+94. Lebanon (lb)
+- Variant 1:
+  - 60s-30s: Ancient cedar groves surviving on high mountain slopes.
+  - 30s-15s: Phoenician port cities with thousands of years of trade.
+  - <=15s: Eastern Mediterranean nation by Syria and Israel.
+- Variant 2:
+  - 60s-30s: Massive Roman temple columns in the Bekaa Valley.
+  - 30s-15s: Mezze tables, mountain terraces, and coastal cliffs.
+  - <=15s: Small Levant country on the Mediterranean.
+- Variant 3:
+  - 60s-30s: Red-white-red bands framing a green cedar tree.
+  - 30s-15s: Ski slopes overlooking the sea in winter.
+  - <=15s: Cedar-flag nation south of Syria.
+
+95. Lesotho (ls)
+- Variant 1:
+  - 60s-30s: Entire country sits above 1,000 meters in elevation.
+  - 30s-15s: Only independent state wholly above that altitude threshold.
+  - <=15s: Enclave kingdom inside South Africa.
+- Variant 2:
+  - 60s-30s: Ponies climb steep basalt passes in snow and mist.
+  - 30s-15s: Wool blankets worn as everyday outerwear.
+  - <=15s: High-altitude Southern African monarchy.
+- Variant 3:
+  - 60s-30s: Blue, white, and green bands with a black mokorotlo hat.
+  - 30s-15s: Maloti and Drakensberg mountain headwaters.
+  - <=15s: Landlocked nation completely surrounded by South Africa.
+
+96. Liberia (lr)
+- Variant 1:
+  - 60s-30s: Founded in connection with resettled freed Americans.
+  - 30s-15s: World's largest shipping registry by tonnage.
+  - <=15s: West African nation on the Atlantic coast.
+- Variant 2:
+  - 60s-30s: Upper Guinean rainforest harboring pygmy hippos.
+  - 30s-15s: Historic rubber plantations along its coastal plain.
+  - <=15s: Borders Sierra Leone, Guinea, and Côte d'Ivoire.
+- Variant 3:
+  - 60s-30s: Stars-and-stripes flag with a single canton star.
+  - 30s-15s: Uses its own dollar alongside the US dollar.
+  - <=15s: Coastal West African republic south of Sierra Leone.
+
+97. Libya (ly)
+- Variant 1:
+  - 60s-30s: Massive preserved Roman ruins right beside the sea.
+  - 30s-15s: Sahara dunes and rock art in the southwest.
+  - <=15s: North African nation on the Mediterranean.
+- Variant 2:
+  - 60s-30s: Deep fossil-water aquifer feeding desert pipelines.
+  - 30s-15s: Holds Africa's largest proven crude oil reserves.
+  - <=15s: Borders Tunisia, Algeria, Niger, Chad, Sudan, and Egypt.
+- Variant 3:
+  - 60s-30s: Plain solid-green flag was used for decades until 2011.
+  - 30s-15s: Ancient Cyrenaica cliffs and Gulf of Sidra coast.
+  - <=15s: Arid Maghreb country between Egypt and Tunisia.
+
+98. Liechtenstein (li)
+- Variant 1:
+  - 60s-30s: Doubly landlocked Alpine principality along the Rhine.
+  - 30s-15s: Once shared the exact same flag as Haiti until 1937.
+  - <=15s: Tiny nation between Switzerland and Austria.
+- Variant 2:
+  - 60s-30s: Prince's hilltop castle overlooks the valley floor.
+  - 30s-15s: Precision micro-engineering and postage-stamp collectors.
+  - <=15s: Alpine microstate ruled by a reigning prince.
+- Variant 3:
+  - 60s-30s: Blue-and-red flag with a gold princely crown.
+  - 30s-15s: Ski trails and hiking ridges in the Rhaetian Alps.
+  - <=15s: Rhine-valley principality bordering Swiss cantons.
+
+99. Lithuania (lt)
+- Variant 1:
+  - 60s-30s: Hill of Crosses covered in thousands of tributes.
+  - 30s-15s: Shifting sand dunes along the Curonian Spit.
+  - <=15s: Southernmost Baltic state.
+- Variant 2:
+  - 60s-30s: Island castle set in a glacial lake near the old capital.
+  - 30s-15s: Amber craft and basketball obsession.
+  - <=15s: Borders Latvia, Belarus, Poland, and Kaliningrad.
+- Variant 3:
+  - 60s-30s: Yellow, green, and red horizontal tricolor.
+  - 30s-15s: Forests, wetlands, and Baltic coast.
+  - <=15s: Baltic republic north of Poland.
+
+100. Luxembourg (lu)
+- Variant 1:
+  - 60s-30s: Deep wooded gorges cutting straight through its capital.
+  - 30s-15s: First country to make all public transit free nationwide.
+  - <=15s: Small EU grand duchy bordering Belgium, France, and Germany.
+- Variant 2:
+  - 60s-30s: Ardennes castles, vineyards along the Moselle river.
+  - 30s-15s: Major European fund-domicile and banking hub.
+  - <=15s: Tiny Western European monarchy.
+- Variant 3:
+  - 60s-30s: Red, white, and pale-blue horizontal tricolor.
+  - 30s-15s: Schengen agreement named after a village inside its borders.
+  - <=15s: Benelux country south of Belgium.

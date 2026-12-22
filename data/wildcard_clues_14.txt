@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 14 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+131. Palau (pw)
+- Variant 1:
+  - 60s-30s: Mushroom-shaped limestone islets and marine-life-rich lagoons.
+  - 30s-15s: Famous jellyfish lake tucked inside a forested rock island.
+  - <=15s: Western Pacific republic in free association with the US.
+- Variant 2:
+  - 60s-30s: Shark sanctuary reefs and WWII wreck dive sites.
+  - 30s-15s: Uses the US dollar across scattered coral islands.
+  - <=15s: Micronesian nation southwest of Guam.
+- Variant 3:
+  - 60s-30s: Sky-blue field with an off-center golden disc.
+  - 30s-15s: Barrier reefs framing clear turquoise channels.
+  - <=15s: Pacific island country east of the Philippines.
+
+132. Panama (pa)
+- Variant 1:
+  - 60s-30s: Lock chambers lifting ships between oceans through jungle cuts.
+  - 30s-15s: Cloud-forest coffee highlands and coral archipelagos.
+  - <=15s: Narrowest link connecting Central and South America.
+- Variant 2:
+  - 60s-30s: Glassy high-rise skyline beside cobblestone old quarters.
+  - 30s-15s: Dual-dollar monetary system and flag-of-convenience fleet.
+  - <=15s: Isthmian country bordering Costa Rica and Colombia.
+- Variant 3:
+  - 60s-30s: Quartered white, red, and blue flag with two stars.
+  - 30s-15s: Darien rainforest frontier on the southeast edge.
+  - <=15s: Transcontinental nation straddling the divide.
+
+133. Papua New Guinea (pg)
+- Variant 1:
+  - 60s-30s: Bird-of-paradise plumes, highland valleys, and rugged jungle trails.
+  - 30s-15s: Hundreds of distinct clan cultures across steep terrain.
+  - <=15s: Half of a huge tropical island, plus many offshore isles.
+- Variant 2:
+  - 60s-30s: Sepik river carvings, volcanic arcs, and WWII ridge battles.
+  - 30s-15s: Gold, copper, and LNG exports from remote ranges.
+  - <=15s: Melanesian country north of Queensland.
+- Variant 3:
+  - 60s-30s: Diagonal crimson-and-black flag with a yellow bird and stars.
+  - 30s-15s: Coral Sea diving and cloud-draped cordilleras.
+  - <=15s: Pacific nation bordering Indonesia.
+
+134. Paraguay (py)
+- Variant 1:
+  - 60s-30s: Massive hydroelectric dam spanning a border river gorge.
+  - 30s-15s: Indigenous and mestizo heritage, harp music, and bitter-herb tea gourds.
+  - <=15s: Landlocked South American nation between Brazil and Argentina.
+- Variant 2:
+  - 60s-30s: Flat thorn-scrub Chaco plains contrasted with eastern forests.
+  - 30s-15s: Jesuit mission ruins and river-port trade.
+  - <=15s: Country bordering Bolivia to the northwest.
+- Variant 3:
+  - 60s-30s: Red-white-blue stripes with different emblems on each side.
+  - 30s-15s: Subtropical wetlands beside a broad north-south river.
+  - <=15s: Interior Southern Cone republic.
+
+135. Peru (pe)
+- Variant 1:
+  - 60s-30s: High-altitude stone citadel perched above a cloud-forest gorge.
+  - 30s-15s: Desert geoglyphs etched into a dry coastal plateau.
+  - <=15s: Andean Pacific nation south of Ecuador.
+- Variant 2:
+  - 60s-30s: Rainbow-striped mountain ridges, alpaca herds, and terraced valleys.
+  - 30s-15s: Cold Humboldt current fueling anchovy fisheries and ceviche.
+  - <=15s: Country bordering Chile, Bolivia, and Brazil.
+- Variant 3:
+  - 60s-30s: Vertical red-white-red bands with a central coat of arms.
+  - 30s-15s: Upper Amazon headwaters east of the snow line.
+  - <=15s: Western South American republic.
+
+136. Philippines (ph)
+- Variant 1:
+  - 60s-30s: Over seven thousand islands, jeepneys, and volcanic cones.
+  - 30s-15s: Two-thousand-year-old carved hillside rice terraces.
+  - <=15s: Southeast Asian archipelago in the western Pacific.
+- Variant 2:
+  - 60s-30s: Underground river caves, chocolate hills, and typhoon belts.
+  - 30s-15s: Spanish colonial plazas and American-era grid avenues.
+  - <=15s: Island nation south of Taiwan.
+- Variant 3:
+  - 60s-30s: Blue-and-red bands with a white hoist triangle and sun.
+  - 30s-15s: Sulu and Celebes seas framing coral atolls.
+  - <=15s: Maritime republic north of Borneo.
+
+137. Poland (pl)
+- Variant 1:
+  - 60s-30s: Brick-Gothic castles, amber coast dunes, and Baltic ports.
+  - 30s-15s: Rebuilt historic squares and Tatra mountain trails.
+  - <=15s: Central European nation on the Baltic Sea.
+- Variant 2:
+  - 60s-30s: Bison-roaming primeval forest and lakeland mazes.
+  - 30s-15s: Pierogi kitchens and Vistula river crossings.
+  - <=15s: Country bordering Germany, Czechia, and Ukraine.
+- Variant 3:
+  - 60s-30s: Plain white-over-red horizontal bicolour.
+  - 30s-15s: Flat plains stretching between the Oder and Bug rivers.
+  - <=15s: EU nation south of the Baltic.
+
+138. Portugal (pt)
+- Variant 1:
+  - 60s-30s: Azulejo tile facades, tram hills, and Atlantic cliff breakwaters.
+  - 30s-15s: Terraced Douro wine valleys and cork oak groves.
+  - <=15s: Westernmost nation on mainland Europe.
+- Variant 2:
+  - 60s-30s: Age-of-sail caravels, fado halls, and sardines in tins.
+  - 30s-15s: Atlantic archipelagos of Madeira and the Azores.
+  - <=15s: Iberian country bordered only by Spain and the ocean.
+- Variant 3:
+  - 60s-30s: Green-and-red split flag with an armillary sphere emblem.
+  - 30s-15s: Golden Algarve coves and pine-backed beaches.
+  - <=15s: Southwest European republic.
+
+139. Qatar (qa)
+- Variant 1:
+  - 60s-30s: Desert dunes meeting a low peninsula in the Persian Gulf.
+  - 30s-15s: Falconry souks, dhow harbors, and LNG terminals.
+  - <=15s: Gulf emirate sharing a border only with Saudi Arabia.
+- Variant 2:
+  - 60s-30s: Futuristic museum geometry and artificial island marinas.
+  - 30s-15s: Pearl-diving history turned sovereign wealth hub.
+  - <=15s: Peninsula state south of Bahrain.
+- Variant 3:
+  - 60s-30s: Maroon field with a serrated white hoist band.
+  - 30s-15s: Flat limestone desert and summer heat extremes.
+  - <=15s: Arabian Gulf monarchy.
+
+140. Romania (ro)
+- Variant 1:
+  - 60s-30s: Carpathian castles, painted monasteries, and forested passes.
+  - 30s-15s: Second-largest river delta in Europe meeting the Black Sea.
+  - <=15s: Southeastern European nation north of Bulgaria.
+- Variant 2:
+  - 60s-30s: Fortified Saxon villages and high-altitude switchback roads.
+  - 30s-15s: Moldovan-bordering hills and Danube iron gates.
+  - <=15s: Country bordering Ukraine, Hungary, and Serbia.
+- Variant 3:
+  - 60s-30s: Vertical blue, yellow, and red tricolor with no emblem.
+  - 30s-15s: Sunflower plains and Black Sea resort coast.
+  - <=15s: Balkan-Carpathian republic.

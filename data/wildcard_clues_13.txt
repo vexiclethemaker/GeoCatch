@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 13 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+121. Nepal (np)
+- Variant 1:
+  - 60s-30s: Non-rectangular crimson pennant flag with two stacked triangles.
+  - 30s-15s: High-altitude trekking trails circling the highest massif on Earth.
+  - <=15s: Himalayan nation wedged between India and China.
+- Variant 2:
+  - 60s-30s: Tiered pagoda temples in historic valley squares.
+  - 30s-15s: Terai subtropical plains rising sharply to glaciated peaks.
+  - <=15s: Landlocked South Asian country north of Bihar.
+- Variant 3:
+  - 60s-30s: Sherpa mountaineering heritage and prayer-flag passes.
+  - 30s-15s: Deep gorge rivers carving south from the main range.
+  - <=15s: Mountainous kingdom south of Tibet.
+
+122. Netherlands (nl)
+- Variant 1:
+  - 60s-30s: Reclaimed polders, canal rings, and brick dikes below sea level.
+  - 30s-15s: Cycling lanes outnumbering cars in dense historic centers.
+  - <=15s: Low-lying Western European nation on the North Sea.
+- Variant 2:
+  - 60s-30s: Geometric tulip fields and historic drainage windmills.
+  - 30s-15s: Deltaic estuaries where the Rhine meets the sea.
+  - <=15s: Benelux country bordering Germany and Belgium.
+- Variant 3:
+  - 60s-30s: Red-white-blue horizontal stripes and a royal orange motif.
+  - 30s-15s: Flat coastal dunes and island barriers.
+  - <=15s: European kingdom across the Channel from England.
+
+123. New Zealand (nz)
+- Variant 1:
+  - 60s-30s: Geothermal mud pools, geysers, and volcanic cones.
+  - 30s-15s: Steep glaciated fjords along a rugged southwest coast.
+  - <=15s: Two-main-island nation southeast of Australia.
+- Variant 2:
+  - 60s-30s: Silver-fern rugby culture and flightless forest birds.
+  - 30s-15s: Southern Alps dividing tussock grasslands from rainforest.
+  - <=15s: Remote South Pacific country in the Tasman Sea.
+- Variant 3:
+  - 60s-30s: Deep-blue ensign with the Southern Cross in red stars.
+  - 30s-15s: Rolling sheep pastures and coastal volcanic harbors.
+  - <=15s: Island country south of Fiji and Tonga.
+
+124. Nicaragua (ni)
+- Variant 1:
+  - 60s-30s: Twin-peaked volcanic island rising from a massive freshwater lake.
+  - 30s-15s: Chain of active cones running parallel to the Pacific coast.
+  - <=15s: Largest country by area in Central America.
+- Variant 2:
+  - 60s-30s: Colonial pastel facades and caldera crater lagoons.
+  - 30s-15s: Wide Caribbean mosquito coast and rainforest reserves.
+  - <=15s: Isthmian republic between Honduras and Costa Rica.
+- Variant 3:
+  - 60s-30s: Blue-white-blue stripes with a triangular crest on the center band.
+  - 30s-15s: Coffee highlands and surf breaks on warm swells.
+  - <=15s: Central American nation linking both oceans.
+
+125. Niger (ne)
+- Variant 1:
+  - 60s-30s: Sandstone arches and desert mesas in the Tenere erg.
+  - 30s-15s: Riverbend wetlands contrasting with vast arid dunes.
+  - <=15s: Landlocked West African nation named for a major river.
+- Variant 2:
+  - 60s-30s: Caravan salt routes and mud-brick desert mosques.
+  - 30s-15s: Sahelian scrubland bordering the southern Sahara.
+  - <=15s: Country bordering Nigeria, Mali, and Chad.
+- Variant 3:
+  - 60s-30s: Orange, white, and green horizontal bands with an orange disc.
+  - 30s-15s: Giraffe herds in dry savanna pockets near the capital corridor.
+  - <=15s: West African state north of Benin.
+
+126. Nigeria (ng)
+- Variant 1:
+  - 60s-30s: Megacity lagoons, mangrove creeks, and a massive river delta.
+  - 30s-15s: Sandstone monoliths and savanna plateaus in the interior.
+  - <=15s: Most populous nation in Africa.
+- Variant 2:
+  - 60s-30s: Nollywood film output, Afrobeats hubs, and bustling markets.
+  - 30s-15s: Confluence of two great rivers cutting through the center.
+  - <=15s: Gulf of Guinea nation bordering Benin and Cameroon.
+- Variant 3:
+  - 60s-30s: Vertical green-white-green tricolor with no center emblem.
+  - 30s-15s: Cocoa belts in the southwest and dry plains up north.
+  - <=15s: West African giant east of Togo and Benin.
+
+127. North Macedonia (mk)
+- Variant 1:
+  - 60s-30s: Deep tectonic lake shared with Albania and ringed by monasteries.
+  - 30s-15s: Marble-columned ruins and mountain-ringed basins.
+  - <=15s: Landlocked Balkan country north of Greece.
+- Variant 2:
+  - 60s-30s: River gorges lined with limestone cliffs just outside the center.
+  - 30s-15s: Pepper-drying courtyards and Balkan highland pastures.
+  - <=15s: Country bordering Kosovo, Serbia, and Bulgaria.
+- Variant 3:
+  - 60s-30s: Red field with a stylized golden rising sun and rays.
+  - 30s-15s: Vineyard valleys along the Vardar corridor.
+  - <=15s: Former Yugoslav republic south of Serbia.
+
+128. Norway (no)
+- Variant 1:
+  - 60s-30s: Steep U-shaped fjords, waterfalls, and wooden stave churches.
+  - 30s-15s: Arctic archipelagos with midnight sun and polar nights.
+  - <=15s: Long, narrow Nordic country on the western Scandinavian coast.
+- Variant 2:
+  - 60s-30s: Electric ferries, subsea tunnels, and coastal island bridges.
+  - 30s-15s: High tundra plateaus dropping straight into icy sounds.
+  - <=15s: Country bordering Sweden, Finland, and Russia.
+- Variant 3:
+  - 60s-30s: Red Nordic cross outlined in white with a navy inner cross.
+  - 30s-15s: Cold-water salmon rivers and offshore energy rigs.
+  - <=15s: Scandinavian monarchy on the Atlantic coast.
+
+129. Oman (om)
+- Variant 1:
+  - 60s-30s: Frankincense desert wadis, stone forts, and date palm oases.
+  - 30s-15s: Dramatic canyon rims and terraced mountain villages.
+  - <=15s: Arabian Peninsula sultanate on the Indian Ocean.
+- Variant 2:
+  - 60s-30s: Traditional wooden dhows and coastal turtle beaches.
+  - 30s-15s: Exclave guarding a narrow strait across from Iran.
+  - <=15s: Country bordering Saudi Arabia, UAE, and Yemen.
+- Variant 3:
+  - 60s-30s: White, red, and green bands with a vertical crimson hoist bar.
+  - 30s-15s: Rolling sand seas meeting warm Arabian Sea swells.
+  - <=15s: Gulf sultanate southeast of the Emirates.
+
+130. Pakistan (pk)
+- Variant 1:
+  - 60s-30s: Karakoram ice giants, high passes, and truck-art highways.
+  - 30s-15s: Fertile river basin irrigated for centuries by a single great system.
+  - <=15s: South Asian nation bordering India, Iran, and Afghanistan.
+- Variant 2:
+  - 60s-30s: Ancient mound ruins, Mughal courtyards, and desert forts.
+  - 30s-15s: Arid highlands in the west meeting coastal cliffs in the south.
+  - <=15s: Country stretching from the Arabian Sea to the Himalayas.
+- Variant 3:
+  - 60s-30s: Deep-green field with a white hoist band, crescent, and star.
+  - 30s-15s: Monsoon deltas and terraced northern valleys.
+  - <=15s: Nuclear-armed republic northwest of India.

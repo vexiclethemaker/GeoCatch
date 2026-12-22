@@ -1,0 +1,142 @@
+# GeoCatch Wildcard Clues — Batch 1 (No Capitals / No Languages)
+# Format: 3 distinct variants per country, each with 3 timed tiers (60s-30s | 30s-15s | <=15s)
+
+1. Afghanistan (af)
+- Variant 1:
+  - 60s-30s: Home to an ancient blue mineral mined here for over 6,000 years and ground into Renaissance paint pigment.
+  - 30s-15s: Famous for buzkashi, a traditional horseback sport, and a historic mountain pass linking South and Central Asia.
+  - <=15s: Source of lapis lazuli; sits between Iran and Pakistan, with the Hindu Kush mountains.
+- Variant 2:
+  - 60s-30s: Once home to giant cliff-carved Buddha statues standing over 50 meters tall in a central valley.
+  - 30s-15s: Produces the vast majority of the world's finest saffron rivals and wild-growing pistachio forests.
+  - <=15s: Landlocked nation crossed by the ancient Silk Road, featuring the Band-e-Amir lakes.
+- Variant 3:
+  - 60s-30s: Its easternmost border forms a narrow, 350-km-long panhandle created as a 19th-century buffer strip.
+  - 30s-15s: Known for hand-knotted red rugs and a bright blue-tiled shrine city in the north.
+  - <=15s: Has the Wakhan Corridor touching China's border.
+
+2. Albania (al)
+- Variant 1:
+  - 60s-30s: Dotted with hundreds of thousands of concrete Cold War bunkers built between the 1960s and 1980s.
+  - 30s-15s: Nodding your head means "no" here, while shaking it side to side means "yes."
+  - <=15s: Adriatic Balkan country whose flag features a black double-headed eagle on red.
+- Variant 2:
+  - 60s-30s: A mountain nation home to an ancient lakeside city known as the "City of a Thousand Windows."
+  - 30s-15s: Its coastline includes a dramatic turquoise stretch dubbed the "Riviera" opposite Corfu.
+  - <=15s: Sits directly north of Greece along the Adriatic and Ionian seas.
+- Variant 3:
+  - 60s-30s: Once declared itself the world's first officially atheist state during the Cold War.
+  - 30s-15s: Famous for a traditional polyphonic folk singing style recognized by UNESCO.
+  - <=15s: Home to Lake Shkodër and the Accursed Mountains in the Balkans.
+
+3. Algeria (dz)
+- Variant 1:
+  - 60s-30s: The fennec fox is its national animal, and it is home to the Tassili n'Ajjer prehistoric rock art.
+  - 30s-15s: Largest country in Africa by land area; over 80% of it is covered by desert.
+  - <=15s: North African nation on the Mediterranean Sea, bordering Morocco and Tunisia.
+- Variant 2:
+  - 60s-30s: Contains Timgad, a remarkably preserved grid-planned Roman ruined city built in 100 AD.
+  - 30s-15s: Its southern mountain range features dark volcanic peaks rising sharply from red sand dunes.
+  - <=15s: Dominated by the Sahara Desert and the Atlas Mountains in North Africa.
+- Variant 3:
+  - 60s-30s: Features an ancient hilltop town built out of seven fortified desert oases with strict radial architecture.
+  - 30s-15s: One of the world's largest exporters of natural gas via pipelines crossing the Mediterranean.
+  - <=15s: Known for Raï music and a vast desert interior spanning over 2 million square kilometers.
+
+4. Andorra (ad)
+- Variant 1:
+  - 60s-30s: One of the only countries with two foreign co-princes sharing the head-of-state title.
+  - 30s-15s: Has no airport or train station and relies heavily on alpine ski tourism.
+  - <=15s: Tiny Pyrenees microstate wedged between France and Spain.
+- Variant 2:
+  - 60s-30s: A historic duty-free shopping haven whose parliament meets inside a 16th-century stone manor house.
+  - 30s-15s: Almost the entire country sits above 900 meters elevation, with mountain peaks topping 2,900 meters.
+  - <=15s: Landlocked European microstate famous for Grandvalira ski slopes.
+- Variant 3:
+  - 60s-30s: Its name may derive from a pre-Roman word meaning "shrub-covered land."
+  - 30s-15s: Uses the euro despite not being a formal member of the European Union.
+  - <=15s: Sixth-smallest nation in Europe, tucked in the high Pyrenees.
+
+5. Angola (ao)
+- Variant 1:
+  - 60s-30s: Its national emblem features a machete, a cogwheel, and a star—and it's home to the rare giant sable antelope.
+  - 30s-15s: A major oil and diamond producer that includes a detached coastal exclave separated by a river mouth.
+  - <=15s: Southern African nation on the Atlantic coast, bordering Namibia and the DRC.
+- Variant 2:
+  - 60s-30s: Features a massive horseshoe-shaped waterfall dropping over 100 meters into a misty canyon.
+  - 30s-15s: Birthplace of kizomba, a slow, rhythmic partner dance and music genre spread worldwide.
+  - <=15s: Known for Kalandula Falls and a long South Atlantic coastline.
+- Variant 3:
+  - 60s-30s: Contains an otherworldly red sandstone ridge eroded by wind into towering moon-like pillars.
+  - 30s-15s: Its northern Cabinda province is separated from the rest of the country by the Congo River corridor.
+  - <=15s: Southwest African country featuring Miradouro da Lua cliffs.
+
+6. Antigua and Barbuda (ag)
+- Variant 1:
+  - 60s-30s: Boasts "a beach for every day of the year"—365 of them across its coastline.
+  - 30s-15s: A twin-island nation whose historic Nelson's Dockyard is a preserved Georgian naval base.
+  - <=15s: Small Caribbean nation famous for pink-sand beaches and sailing regattas.
+- Variant 2:
+  - 60s-30s: One of its two main islands is ringed by coral reefs and home to one of the largest frigatebird colonies.
+  - 30s-15s: Hosts one of the world's premier annual yacht racing weeks every spring.
+  - <=15s: Eastern Caribbean island pair situated between Saint Kitts and Guadeloupe.
+- Variant 3:
+  - 60s-30s: Its flag displays a rising golden sun over a blue band and a black-and-red V shape.
+  - 30s-15s: Named after a cathedral in Seville, Spain, and the word for "bearded" referring to local fig trees.
+  - <=15s: Twin-island Caribbean country known for English Harbour.
+
+7. Argentina (ar)
+- Variant 1:
+  - 60s-30s: Home to both the highest peak in the Western Hemisphere and the southernmost city on Earth.
+  - 30s-15s: Famous for a late-night dining culture, mate tea, and a dramatic partner dance born in port neighborhoods.
+  - <=15s: Tango, Patagonia, and Aconcagua.
+- Variant 2:
+  - 60s-30s: Paleontologists here uncovered some of the largest dinosaurs to ever walk the Earth.
+  - 30s-15s: Shares one of the widest, most powerful waterfall systems in the world on its northeastern border.
+  - <=15s: South American nation home to Iguazu Falls and the Pampas grasslands.
+- Variant 3:
+  - 60s-30s: Contains an advancing glacier that regularly calves massive ice towers into a turquoise lake.
+  - 30s-15s: Iconic for its cowboy-like gaucho heritage and high-altitude Mendoza wine region.
+  - <=15s: Features the Perito Moreno Glacier and Tierra del Fuego.
+
+8. Armenia (am)
+- Variant 1:
+  - 60s-30s: Has the world's oldest known leather shoe (5,500 years old) and makes chess a mandatory school subject.
+  - 30s-15s: Its historic skyline is dominated by Mount Ararat, even though the peak sits across the border today.
+  - <=15s: Landlocked South Caucasus nation known for ancient cliffside monasteries.
+- Variant 2:
+  - 60s-30s: Home to one of the oldest surviving winemaking facilities, discovered inside a mountain cave.
+  - 30s-15s: Its historic buildings are often carved from rose-tinted volcanic tuff stone.
+  - <=15s: Features Lake Sevan, one of the largest high-altitude freshwater lakes in Eurasia.
+- Variant 3:
+  - 60s-30s: Was the first state in the world to adopt Christianity as its official religion in 301 AD.
+  - 30s-15s: Known for intricate carved stone cross monuments called khachkars.
+  - <=15s: Caucasus nation nestled between Georgia, Azerbaijan, Iran, and Turkey.
+
+9. Australia (au)
+- Variant 1:
+  - 60s-30s: Once fought a bizarre 1932 "war" against large flightless birds—and effectively lost.
+  - 30s-15s: Contains the world's largest coral reef system and a red sandstone monolith that glows at sunset.
+  - <=15s: The Great Barrier Reef, Uluru, and kangaroos.
+- Variant 2:
+  - 60s-30s: Home to the world's longest continuous fence, built to protect sheep flocks from wild dogs.
+  - 30s-15s: Contains an underground opal-mining town where residents live in dugout caves to beat the heat.
+  - <=15s: Continent-country famous for the Outback and the Sydney Opera House.
+- Variant 3:
+  - 60s-30s: Has a higher proportion of egg-laying mammals than anywhere else on Earth, including the platypus.
+  - 30s-15s: Its vast interior hosts giant bright pink salt lakes colored by algae.
+  - <=15s: Home to koalas, wombats, and the Tasmanian devil.
+
+10. Austria (at)
+- Variant 1:
+  - 60s-30s: Birthplace of the snow globe, the Red Bull energy drink, and a famous white horse riding school.
+  - 30s-15s: Synonymous with classical music heavyweights, coffeehouse culture, and Mozart.
+  - <=15s: Landlocked Alpine nation in Central Europe between Germany and Italy.
+- Variant 2:
+  - 60s-30s: Home to the world's oldest continuously operating giant Ferris wheel, built in 1897.
+  - 30s-15s: Features the world's largest ice cave system and a storybook lakeside village built on prehistoric salt mines.
+  - <=15s: Famous for Hallstatt, the Tyrolean Alps, and skiing.
+- Variant 3:
+  - 60s-30s: Its national flag—a simple red-white-red horizontal triband—is one of the oldest still in use.
+  - 30s-15s: Known for ornate Baroque palaces, crystal glassmakers, and alpine yodeling traditions.
+  - <=15s: Central European nation crossed by the Danube River and the Eastern Alps.

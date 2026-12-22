@@ -1,0 +1,61 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{background:#bfe0f5}
+body{color:#222;min-height:100vh;isolation:isolate}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.shake{animation:shake .3s}
+@keyframes pulse2{50%{filter:drop-shadow(0 0 12px #10b981);fill-opacity:.7}}
+.glow{fill:#10b981;fill-opacity:.95;animation:pulse2 1.8s ease-in-out infinite}
+/* Ring marker for countries too small to see on the menu globe */
+@keyframes ring2{50%{transform:scale(1.25);stroke-opacity:.5}}
+.glow-ring{fill:none;stroke:#10b981;stroke-width:2.2;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 3px #10b981);animation:ring2 1.8s ease-in-out infinite}
+html.dark,.dark body{background:#18181B}
+.dark body{color:#f1f5f9}
+
+/* Clue card flip: back (sketched globe) -> front */
+.flip-scene{perspective:1000px;width:320px;max-width:100%;height:280px}
+.flip-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:none}
+.flip-scene.is-up .flip-inner{transform:rotateY(180deg);transition-property:transform;transition-duration:.5s;transition-timing-function:cubic-bezier(.4,.2,.2,1)}
+.flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:1rem}
+.flip-front{transform:rotateY(180deg);pointer-events:none}
+.flip-scene.is-up .flip-front{pointer-events:auto}
+.card-back{background:repeating-linear-gradient(45deg,rgba(52,72,60,.07) 0 2px,transparent 2px 10px),#f3ead2;color:#34483c;border:2px solid #34483c}
+.dark .card-back{background:repeating-linear-gradient(45deg,rgba(203,213,192,.07) 0 2px,transparent 2px 10px),#1f2a2e;color:#cbd5c0;border-color:#cbd5c0}
+@media (prefers-reduced-motion:reduce){.flip-scene.is-up .flip-inner{transition-duration:.01s}}
+
+/* Wildcard clue card (front face): paper/ink tones that pair with .card-back, light + dark */
+.wc-card{background:#f8f2de;color:#243329;border-radius:1rem;display:flex;flex-direction:column;overflow:hidden}
+.dark .wc-card{background:#1f2a2e;color:#e6ecdc}
+/* Shared trio treatment for the Wildcard, Word and Plate cards: one hairline border + one soft shadow; each card keeps its own background. */
+.clue-card{border:1px solid rgba(52,72,60,.38);box-shadow:0 1px 2px rgba(20,30,25,.08),0 6px 16px -4px rgba(20,30,25,.16);border-radius:1rem;overflow:hidden}
+.dark .clue-card{border-color:rgba(203,213,192,.38);box-shadow:0 1px 2px rgba(0,0,0,.4),0 6px 16px -4px rgba(0,0,0,.5)}
+.word-card{background:#f7f6f1;color:#1e1e1e;display:flex;flex-direction:column}
+.dark .word-card{background:#1c1c1f;color:#f1f5f9}
+.word-body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 .75rem}
+.plate-card{position:relative;background:#6b7280}
+/* Same label as .wc-head (position, size, weight, tracking); light ink so it stays crisp on the slate plate background */
+.plate-card .wc-head{position:absolute;top:0;left:0;right:0;z-index:1;pointer-events:none;color:#f3f4f6;border-bottom-color:rgba(255,255,255,.4)}
+.dark .plate-card .wc-head{color:#f3f4f6;border-bottom-color:rgba(255,255,255,.4)}
+.wc-head{display:flex;align-items:center;justify-content:space-between;padding:.55rem .9rem .4rem;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#4a5f50;border-bottom:1px dashed rgba(52,72,60,.45)}
+.dark .wc-head{color:#aebba7;border-bottom-color:rgba(203,213,192,.4)}
+.wc-pips{display:flex;gap:.28rem}
+.wc-pip{width:.5rem;height:.5rem;border-radius:9999px;border:1.5px solid currentColor;opacity:.55}
+.wc-pip.on{background:currentColor;opacity:1}
+.wc-body{flex:1;min-height:0;overflow-y:auto;padding:.65rem .9rem .75rem;display:flex;flex-direction:column;justify-content:center;gap:.6rem}
+.wc-tier{margin:0;padding-left:.7rem;border-left:3px solid rgba(52,72,60,.55);line-height:1.38;font-weight:600;overflow-wrap:anywhere}
+.dark .wc-tier{border-left-color:rgba(203,213,192,.55)}
+.wc-tier.t3{border-left-color:#b45309;font-weight:700}
+.dark .wc-tier.t3{border-left-color:#fbbf24}
+.wc-badge{display:inline-block;margin-right:.4rem;padding:.02rem .42rem;border-radius:9999px;background:#34483c;color:#f8f2de;font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:.12em}
+.dark .wc-badge{background:#cbd5c0;color:#1f2a2e}
+@keyframes wcIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wc-reveal{animation:wcIn .45s ease-out both}
+@media (prefers-reduced-motion:reduce){.wc-reveal{animation:none}}
+
+/* GeoRush (v18): ready banner, auto-hint reveal, result auto-advance bar */
+@keyframes rushLead{0%{opacity:0;transform:scale(.94)}12%{opacity:1;transform:none}60%{opacity:1}100%{opacity:0}}
+.rush-lead{animation:rushLead 2s ease-out both}
+@keyframes rushHint{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.rush-hint-in{animation:rushHint .35s ease-out both}
+@keyframes rushNext{from{width:0}to{width:100%}}
+.rush-next{animation:rushNext 2.4s linear both}
+@media (prefers-reduced-motion:reduce){.rush-lead,.rush-hint-in{animation:none}}
