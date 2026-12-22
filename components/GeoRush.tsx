@@ -1,6 +1,7 @@
 'use client';
+import {storageKey} from '@/lib/launch';
 // GeoRush (v18): 10 rounds x 20s, 20,000 starting score. Self-contained: it never touches standard-mode storage
-// (gc-streak, gc-done-*, dailyStartTime:*, gc-run-*) or Game.tsx state. Its only persistence is `geocatch_rush_best`.
+// (streak, done:*, start:*, run:*) or Game.tsx state. Its only persistence is `storageKey("rush_best")`.
 //
 // Structure: <GeoRush> owns the run (10 rounds, results, recap). Each round is a <RushRound key=...> child that owns ALL
 // per-round state (lead-in timeout, flip timeout, 50ms ticker, wrong guesses, input text, arrow-key selection, hints).
@@ -20,7 +21,7 @@ import {ROUNDS,LIMIT,LEAD,START,ROUND_MAX,DRAIN,PEN,COOLDOWN,MIN_SOLVE,OUTLINE_A
 // --- format: constants live in lib/rushRules.ts (shared with the practice round) --------------------------------------
 const FLIP_AT=LEAD-(2*STAG+FLIP);                   // start flipping so the last card lands exactly as the 2s buffer ends
 const NEXT_AUTO=2400;                               // result banner auto-advances (Enter / button skips the wait)
-const BEST_KEY='geocatch_rush_best';
+const BEST_KEY=storageKey('rush_best');
 
 type RushRound={c:Country;word:Word;sign:string;seed:number};
 type Outcome='solved'|'timeout'|'skipped';
@@ -110,7 +111,7 @@ function RushRoundView({n,round,bankedBefore,onFinish,onNext}:{n:number;round:Ru
   return <div className="relative z-10 w-full max-w-[1056px] flex flex-col items-center bg-black/35 backdrop-blur-sm border border-white/15 rounded-2xl p-6 shadow-xl">
     <div className={card+' w-full mb-4 px-5 py-2'}>
       <div className="flex items-center justify-between text-2xl font-bold"><span className="tabular-nums w-20" aria-label="Time left">{clock(secs)}</span>
-        <span className="text-base sm:text-lg tracking-wide">⚡ Round {n+1} / {ROUNDS}</span><span className="tabular-nums">{score.toLocaleString()} pts</span></div>
+        <span className="flex flex-col items-center gap-0.5 text-base sm:text-lg tracking-wide"><span className="rounded-full bg-red-700 px-2 py-0.5 text-[10px] font-extrabold tracking-wide text-white">HARD</span><span>⚡ Round {n+1} / {ROUNDS}</span></span><span className="tabular-nums">{score.toLocaleString()} pts</span></div>
       <div className="mt-2 h-1.5 rounded-full bg-neutral-200 dark:bg-neutral-700 overflow-hidden"><div className={`h-full ${bar}`} style={{width:`${remaining/LIMIT*100}%`}}/></div></div>
     <svg width="0" height="0" className="absolute" aria-hidden="true"><filter id="gc-sketch"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter></svg>
 

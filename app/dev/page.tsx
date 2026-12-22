@@ -39,7 +39,6 @@ function PlatePreview({id,name,roll}:{id:string;name:string;roll:number}){
 }
 
 export default function DevPage(){
-  if(process.env.NODE_ENV==='production')return <div className="p-8">Dev route disabled</div>;
   return <DevQA/>;
 }
 
